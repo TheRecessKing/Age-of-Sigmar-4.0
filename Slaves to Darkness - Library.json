@@ -1242,73 +1242,6 @@
             "selectionEntries": [
               {
                 "name": "CHAOS CHOSEN",
-                "id": "mdl-14723675",
-                "collective": false,
-                "defaultAmount": 1,
-                "hidden": false,
-                "import": true,
-                "type": "model",
-                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "infoLinks": [{"name": "Champion", "id": "badge-98837522", "hidden": false, "targetId": "role-92382253", "type": "infoGroup"}],
-                "selectionEntries": [
-                  {
-                    "name": "Soul Splitter",
-                    "id": "wpn-05530087",
-                    "collective": true,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                  }
-                ],
-                "selectionEntryGroups": [
-                  {
-                    "name": "COMMAND MODELS",
-                    "id": "cmd-88836390",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "constraints": [
-                      {"id": "cmin-31515707", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
-                      {"id": "cmax-55233552", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "selectionEntries": [
-                      {
-                        "name": "Champion",
-                        "id": "cmo-77911633",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [{"id": "cmaxo-52211402", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                      },
-                      {
-                        "name": "Musician",
-                        "id": "cmo-09589737",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [{"id": "cmaxo-85778665", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                      },
-                      {
-                        "name": "Standard Bearer",
-                        "id": "cmo-00702295",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [{"id": "cmaxo-83149090", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "CHAOS CHOSEN",
                 "id": "mdl-27065667",
                 "collective": false,
                 "defaultAmount": 1,
@@ -1316,7 +1249,6 @@
                 "import": true,
                 "type": "model",
                 "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "infoLinks": [{"name": "Musician", "id": "badge-70643019", "hidden": false, "targetId": "role-04880883", "type": "infoGroup"}],
                 "selectionEntries": [
                   {
                     "name": "Soul Splitter",
@@ -1368,139 +1300,6 @@
                         "import": true,
                         "type": "upgrade",
                         "constraints": [{"id": "cmaxo-66438462", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "CHAOS CHOSEN",
-                "id": "mdl-12710571",
-                "collective": false,
-                "defaultAmount": 1,
-                "hidden": false,
-                "import": true,
-                "type": "model",
-                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "infoLinks": [{"name": "Standard Bearer", "id": "badge-23471372", "hidden": false, "targetId": "role-70599803", "type": "infoGroup"}],
-                "selectionEntries": [
-                  {
-                    "name": "Soul Splitter",
-                    "id": "wpn-29790753",
-                    "collective": true,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                  }
-                ],
-                "selectionEntryGroups": [
-                  {
-                    "name": "COMMAND MODELS",
-                    "id": "cmd-86823286",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "constraints": [
-                      {"id": "cmin-61632381", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
-                      {"id": "cmax-64013512", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "selectionEntries": [
-                      {
-                        "name": "Champion",
-                        "id": "cmo-13355770",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [{"id": "cmaxo-68766701", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                      },
-                      {
-                        "name": "Musician",
-                        "id": "cmo-00857140",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [{"id": "cmaxo-18734669", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                      },
-                      {
-                        "name": "Standard Bearer",
-                        "id": "cmo-33213790",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [{"id": "cmaxo-15336261", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "CHAOS CHOSEN",
-                "id": "mdl-74051410",
-                "collective": false,
-                "defaultAmount": 2,
-                "hidden": false,
-                "import": true,
-                "type": "model",
-                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "selectionEntries": [
-                  {
-                    "name": "Soul Splitter",
-                    "id": "wpn-73446308",
-                    "collective": true,
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                  }
-                ],
-                "selectionEntryGroups": [
-                  {
-                    "name": "COMMAND MODELS",
-                    "id": "cmd-25244793",
-                    "collective": false,
-                    "hidden": false,
-                    "import": true,
-                    "constraints": [
-                      {"id": "cmin-77563741", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
-                      {"id": "cmax-79944872", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
-                    ],
-                    "selectionEntries": [
-                      {
-                        "name": "Champion",
-                        "id": "cmo-51350701",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [{"id": "cmaxo-69228230", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                      },
-                      {
-                        "name": "Musician",
-                        "id": "cmo-70699545",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [{"id": "cmaxo-52822016", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
-                      },
-                      {
-                        "name": "Standard Bearer",
-                        "id": "cmo-04781141",
-                        "collective": false,
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [{"id": "cmaxo-22658670", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
                         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
                       }
                     ]
@@ -1853,7 +1652,6 @@
                 "import": true,
                 "type": "model",
                 "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "infoLinks": [{"name": "Champion", "id": "badge-04194094", "hidden": false, "targetId": "role-92382253", "type": "infoGroup"}],
                 "selectionEntries": [
                   {
                     "name": "Cursed Lance",
@@ -1920,7 +1718,6 @@
                 "import": true,
                 "type": "model",
                 "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "infoLinks": [{"name": "Musician", "id": "badge-38193746", "hidden": false, "targetId": "role-04880883", "type": "infoGroup"}],
                 "selectionEntries": [
                   {
                     "name": "Cursed Lance",
@@ -1987,7 +1784,6 @@
                 "import": true,
                 "type": "model",
                 "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "infoLinks": [{"name": "Standard Bearer", "id": "badge-76071536", "hidden": false, "targetId": "role-70599803", "type": "infoGroup"}],
                 "selectionEntries": [
                   {
                     "name": "Cursed Lance",
@@ -3102,7 +2898,6 @@
                 "import": true,
                 "type": "model",
                 "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "infoLinks": [{"name": "Champion", "id": "badge-63726422", "hidden": false, "targetId": "role-92382253", "type": "infoGroup"}],
                 "selectionEntries": [
                   {
                     "name": "Rune-etched Weapons",
@@ -3169,7 +2964,6 @@
                 "import": true,
                 "type": "model",
                 "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "infoLinks": [{"name": "Musician", "id": "badge-75056828", "hidden": false, "targetId": "role-04880883", "type": "infoGroup"}],
                 "selectionEntries": [
                   {
                     "name": "Rune-etched Weapons",
@@ -3236,7 +3030,6 @@
                 "import": true,
                 "type": "model",
                 "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-                "infoLinks": [{"name": "Standard Bearer", "id": "badge-61261610", "hidden": false, "targetId": "role-70599803", "type": "infoGroup"}],
                 "selectionEntries": [
                   {
                     "name": "Rune-etched Weapons",
