@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 4,
+    "revision": 5,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "55b7-a727-f171-6b04", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -96,7 +96,7 @@
           {"name": "CHAOS", "id": "79dc-92ec-feb2-bb4f", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DAEMON", "id": "9a53-56f1-6cb4-e8d8", "hidden": false, "primary": false, "targetId": "b017-7b5d-bf29-eed1"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "0ae7-31a6-6263-30b9", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
-          {"name": "INFANTRY", "id": "ff5a-8028-233a-caa2", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "INFANTRY", "id": "ff5a-8028-233a-caa2", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "WARD (6+)", "id": "7e07-86f1-a8f8-8bd8", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
@@ -227,7 +227,7 @@
           {"name": "DAEMON", "id": "6e17-19b8-f4f9-de1e", "hidden": false, "primary": false, "targetId": "b017-7b5d-bf29-eed1"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "0b5b-859e-a7e5-c011", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "FLY", "id": "5a20-17db-e87f-bdae", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
-          {"name": "WAR MACHINE", "id": "0e09-33b4-f927-7c2f", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"},
+          {"name": "WAR MACHINE", "id": "0e09-33b4-f927-7c2f", "hidden": false, "primary": true, "targetId": "62c8-e44f-5381-1f5a"},
           {"name": "WARD (6+)", "id": "ff0c-80b8-2165-2698", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
@@ -495,7 +495,7 @@
         "categoryLinks": [
           {"name": "CHAOS", "id": "cd91-9553-b337-5ad0", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "4a43-48ab-3156-d04b", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
-          {"name": "BEAST", "id": "c7c9-0ca9-747e-6de8", "hidden": false, "primary": false, "targetId": "524c-97d4-e14b-5b4a"}
+          {"name": "BEAST", "id": "c7c9-0ca9-747e-6de8", "hidden": false, "primary": true, "targetId": "524c-97d4-e14b-5b4a"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 60}],
         "profiles": [
@@ -783,7 +783,7 @@
           {"name": "DAEMON", "id": "70b3-3506-da5d-5cf4", "hidden": false, "primary": false, "targetId": "b017-7b5d-bf29-eed1"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "dc71-22d9-b100-7839", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "CHAMPION", "id": "e4d3-a374-ce71-3b60", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
-          {"name": "INFANTRY", "id": "2272-cbda-5ef4-0eae", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "INFANTRY", "id": "2272-cbda-5ef4-0eae", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "UNIQUE", "id": "48f2-530a-9965-d81a", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
           {"name": "WARD (6+)", "id": "1e06-0951-42a7-a890", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"},
           {"name": "WIZARD (1)", "id": "bbb3-56cd-12d0-ba36", "hidden": false, "primary": false, "targetId": "8988-deda-377a-f5ea"},
@@ -906,7 +906,7 @@
           {"name": "DAEMON", "id": "2ec9-c59c-8cd5-57ea", "hidden": false, "primary": false, "targetId": "b017-7b5d-bf29-eed1"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "4293-dc7f-b1aa-ed5e", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "FLY", "id": "da2f-75be-28ce-4bd8", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
-          {"name": "INFANTRY", "id": "b5cb-bd00-6515-a611", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "INFANTRY", "id": "b5cb-bd00-6515-a611", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "WARD (6+)", "id": "8b4c-800c-9722-7e82", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
@@ -1018,7 +1018,7 @@
           {"name": "CHAOS", "id": "6dc1-5979-2d37-6b2a", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "3b24-e529-48c7-15bb", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "CHAMPION", "id": "47e0-29b3-3c1a-6fbe", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
-          {"name": "INFANTRY", "id": "315a-b214-58b0-34e0", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "INFANTRY", "id": "315a-b214-58b0-34e0", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "UNIQUE", "id": "d4c7-e966-52b8-20c1", "hidden": false, "primary": false, "targetId": "125d-c652-da07-23c6"},
           {"name": "LEGENDS", "id": "eace-d709-61ed-b668", "hidden": false, "primary": false, "targetId": "a6f5-d643-a6dc-bc15"}
         ],
@@ -1470,7 +1470,7 @@
           {"name": "DISCIPLES OF TZEENTCH", "id": "1072-b6d2-95d6-badc", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "CHAMPION", "id": "3d6b-087d-f6ac-d7ef", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
           {"name": "FLY", "id": "8969-2570-f221-e22c", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
-          {"name": "INFANTRY", "id": "828b-342e-899f-fe28", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "INFANTRY", "id": "828b-342e-899f-fe28", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "WARD (6+)", "id": "99e7-445e-21e3-38e0", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
@@ -1997,7 +1997,7 @@
           {"name": "CHAOS", "id": "9c38-2f4f-3c51-8c02", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "6219-cbad-3857-bd67", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "CHAMPION (1/9)", "id": "25f9-f938-cfdc-743a", "hidden": false, "primary": false, "targetId": "e9cf-6bdb-29a8-a051"},
-          {"name": "INFANTRY", "id": "1fd8-47ac-933e-de89", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+          {"name": "INFANTRY", "id": "1fd8-47ac-933e-de89", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 100}],
         "profiles": [
@@ -2136,7 +2136,7 @@
           {"name": "CHAOS", "id": "4cde-cf01-e4f9-76be", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "d222-bd1d-0a0a-6e74", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "CHAMPION", "id": "b2d8-9f92-46cc-d1bc", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
-          {"name": "INFANTRY", "id": "dfb5-518a-06af-0d84", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+          {"name": "INFANTRY", "id": "dfb5-518a-06af-0d84", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 90}],
         "profiles": [
@@ -2926,7 +2926,7 @@
           {"name": "DAEMON", "id": "97ab-65c8-16c9-29e8", "hidden": false, "primary": false, "targetId": "b017-7b5d-bf29-eed1"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "d6c5-0364-2022-8fb1", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "CHAMPION", "id": "6e36-abeb-580e-060d", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
-          {"name": "INFANTRY", "id": "fccd-7a66-0a01-a2e2", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "INFANTRY", "id": "fccd-7a66-0a01-a2e2", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "MUSICIAN (1/10)", "id": "ebf9-0ed2-e969-2f2e", "hidden": false, "primary": false, "targetId": "b9f3-5229-9e73-c95a"},
           {"name": "STANDARD BEARER (1/10)", "id": "3634-c667-fef7-49b5", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"},
           {"name": "WARD (6+)", "id": "9ba0-5aef-679d-256e", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
@@ -3161,7 +3161,7 @@
           {"name": "HUMAN", "id": "21ab-eda2-8ad1-4680", "hidden": false, "primary": false, "targetId": "3c3e-990e-d244-efb6"},
           {"name": "PYROFANE", "id": "2c27-6a39-9b9b-da07", "hidden": false, "primary": false, "targetId": "55c9-dccc-3dfc-8e58"},
           {"name": "CHAMPION", "id": "b698-a2f9-94e5-a657", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
-          {"name": "INFANTRY", "id": "b957-1f98-6410-f710", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "INFANTRY", "id": "b957-1f98-6410-f710", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "STANDARD BEARER (1/10)", "id": "54ee-2d90-5454-0a3d", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
@@ -3330,7 +3330,7 @@
           {"name": "DISCIPLES OF TZEENTCH", "id": "688f-c38a-a1fd-23e9", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "HUMAN", "id": "1f64-1029-216e-7cc5", "hidden": false, "primary": false, "targetId": "3c3e-990e-d244-efb6"},
           {"name": "PYROFANE", "id": "ffdb-14c4-974a-fbe5", "hidden": false, "primary": false, "targetId": "55c9-dccc-3dfc-8e58"},
-          {"name": "WAR MACHINE", "id": "c782-944c-4119-24fe", "hidden": false, "primary": false, "targetId": "62c8-e44f-5381-1f5a"}
+          {"name": "WAR MACHINE", "id": "c782-944c-4119-24fe", "hidden": false, "primary": true, "targetId": "62c8-e44f-5381-1f5a"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 130}],
         "profiles": [
@@ -3458,7 +3458,7 @@
           {"name": "DISCIPLES OF TZEENTCH", "id": "eac0-0608-71fe-e885", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "PYROFANE", "id": "63b8-a209-d93a-a9f9", "hidden": false, "primary": false, "targetId": "55c9-dccc-3dfc-8e58"},
           {"name": "CHAMPION", "id": "9acf-d30e-b46e-720b", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
-          {"name": "INFANTRY", "id": "8ddf-3f47-211b-e8a0", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "INFANTRY", "id": "8ddf-3f47-211b-e8a0", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "MUSICIAN (1/10)", "id": "a947-6fc3-320b-952c", "hidden": false, "primary": false, "targetId": "b9f3-5229-9e73-c95a"},
           {"name": "STANDARD BEARER (1/10)", "id": "6c29-a923-006c-0bb7", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
         ],
@@ -3669,7 +3669,7 @@
           {"name": "CHAOS", "id": "df7a-df14-d9cd-581d", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DAEMON", "id": "3019-bdbb-8ccf-86ce", "hidden": false, "primary": false, "targetId": "b017-7b5d-bf29-eed1"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "c0e9-8cae-36ad-c406", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
-          {"name": "BEAST", "id": "38df-55ad-696b-6806", "hidden": false, "primary": false, "targetId": "524c-97d4-e14b-5b4a"},
+          {"name": "BEAST", "id": "38df-55ad-696b-6806", "hidden": false, "primary": true, "targetId": "524c-97d4-e14b-5b4a"},
           {"name": "FLY", "id": "817b-f57d-ccce-9ae2", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
           {"name": "WARD (6+)", "id": "7dcc-8e10-296e-30c8", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
         ],
@@ -3781,7 +3781,7 @@
           {"name": "CHAOS", "id": "f299-f627-1e02-8c2e", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "1770-bf75-2605-5f9f", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "CHAMPION", "id": "0d69-0c62-ca58-0313", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
-          {"name": "INFANTRY", "id": "d3d0-be03-f59f-1bbd", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+          {"name": "INFANTRY", "id": "d3d0-be03-f59f-1bbd", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
         "profiles": [
@@ -4010,7 +4010,7 @@
           {"name": "CHAOS", "id": "1476-06e8-4628-c374", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DAEMON", "id": "d514-bfc2-5d3e-52ff", "hidden": false, "primary": false, "targetId": "b017-7b5d-bf29-eed1"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "6dd2-8c0f-f9e0-70fd", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
-          {"name": "BEAST", "id": "a3ed-a09d-eaa6-7f59", "hidden": false, "primary": false, "targetId": "524c-97d4-e14b-5b4a"},
+          {"name": "BEAST", "id": "a3ed-a09d-eaa6-7f59", "hidden": false, "primary": true, "targetId": "524c-97d4-e14b-5b4a"},
           {"name": "FLY", "id": "2d3b-2cb4-6d9f-9940", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
           {"name": "WARD (6+)", "id": "56d7-78e5-bc42-dffa", "hidden": false, "primary": false, "targetId": "539a-5072-a1fe-4fa3"}
         ],
@@ -4473,7 +4473,7 @@
           {"name": "CHAOS", "id": "e669-9746-9dae-c3c2", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "f004-06d3-a291-2ca1", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "WARFLOCK", "id": "4194-e7fd-ff55-5832", "hidden": false, "primary": false, "targetId": "b7c2-6fb8-8d61-ece3"},
-          {"name": "CAVALRY", "id": "6f20-20e4-d78f-0e75", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "CAVALRY", "id": "6f20-20e4-d78f-0e75", "hidden": false, "primary": true, "targetId": "e92b-1985-d6a8-f4ee"},
           {"name": "CHAMPION", "id": "56b8-25ef-8d30-6ffb", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
           {"name": "FLY", "id": "a139-fa42-9ba8-ffd4", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"}
         ],
@@ -4592,7 +4592,7 @@
           {"name": "DISCIPLES OF TZEENTCH", "id": "6ba3-df82-933c-ecf1", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "WARFLOCK", "id": "e9bd-fe85-3916-223d", "hidden": false, "primary": false, "targetId": "b7c2-6fb8-8d61-ece3"},
           {"name": "CHAMPION", "id": "0ba0-9b80-5889-b6d2", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
-          {"name": "INFANTRY", "id": "dc93-3270-b141-4a78", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"}
+          {"name": "INFANTRY", "id": "dc93-3270-b141-4a78", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
         "profiles": [
@@ -4802,7 +4802,7 @@
           {"name": "CHAOS", "id": "7b45-eba0-0411-87f8", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "DISCIPLES OF TZEENTCH", "id": "e17e-aa30-09df-c995", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "WARFLOCK", "id": "48bf-10d6-c6dc-1877", "hidden": false, "primary": false, "targetId": "b7c2-6fb8-8d61-ece3"},
-          {"name": "CAVALRY", "id": "b27d-4062-42c7-72ff", "hidden": false, "primary": false, "targetId": "e92b-1985-d6a8-f4ee"},
+          {"name": "CAVALRY", "id": "b27d-4062-42c7-72ff", "hidden": false, "primary": true, "targetId": "e92b-1985-d6a8-f4ee"},
           {"name": "CHAMPION", "id": "dc3d-ec0d-1627-1aa1", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
           {"name": "FLY", "id": "95b1-e39e-04f3-2412", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"}
         ],
@@ -4950,7 +4950,7 @@
           {"name": "DISCIPLES OF TZEENTCH", "id": "4cda-58b6-54aa-fc9d", "hidden": false, "primary": false, "targetId": "a7a6-1af3-200f-0961"},
           {"name": "WARFLOCK", "id": "da1d-4f10-e6ad-a7f0", "hidden": false, "primary": false, "targetId": "b7c2-6fb8-8d61-ece3"},
           {"name": "CHAMPION", "id": "ad70-c085-891e-13cc", "hidden": false, "primary": false, "targetId": "7921-f2dc-c31d-808f"},
-          {"name": "INFANTRY", "id": "7f32-59c1-0792-4bbc", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
+          {"name": "INFANTRY", "id": "7f32-59c1-0792-4bbc", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "MUSICIAN (1/10)", "id": "12c8-7fa8-fad9-6fc4", "hidden": false, "primary": false, "targetId": "b9f3-5229-9e73-c95a"},
           {"name": "STANDARD BEARER (1/10)", "id": "45ad-0f63-8d62-5843", "hidden": false, "primary": false, "targetId": "a51d-ab05-bdc7-a173"}
         ],
