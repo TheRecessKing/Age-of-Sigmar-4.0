@@ -3,33 +3,21 @@
     "name": "✦ Path to Glory - Ravaged Coast",
     "id": "9449-158c-1315-ceb9",
     "battleScribeVersion": "2.03",
-    "revision": 1,
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 1,
     "library": true,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
-      {
-        "id": "8069-2426-1562-3bb5",
-        "name": "Rules",
-        "targetId": "ef88-047a-3f40-5af2",
-        "type": "catalogue",
-        "importRootEntries": false
-      },
-      {
-        "id": "fd9b-c881-de9b-5730",
-        "name": "❖ Lores",
-        "targetId": "e318-c8db-ac91-40fb",
-        "type": "catalogue",
-        "importRootEntries": false
-      }
+      {"name": "Rules", "id": "8069-2426-1562-3bb5", "importRootEntries": true, "targetId": "ef88-047a-3f40-5af2", "type": "catalogue"},
+      {"name": "❖ Lores", "id": "fd9b-c881-de9b-5730", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}
     ],
     "sharedRules": [
       {
-        "id": "f36f-f47d-4d6e-fd93",
         "name": "✦ Path to Glory - Ravaged Coast Campaign Rules",
-        "hidden": false,
-        "description": "Placeholder container for ✦ Path to Glory - Ravaged Coast battleplans, paths, and Anvil of Apotheosis upgrades."
+        "id": "f36f-f47d-4d6e-fd93",
+        "description": "Placeholder container for ✦ Path to Glory - Ravaged Coast battleplans, paths, and Anvil of Apotheosis upgrades.",
+        "hidden": false
       }
     ]
   }
