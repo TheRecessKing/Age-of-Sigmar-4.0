@@ -3,7 +3,7 @@
     "name": "Age of Sigmar 4.0",
     "id": "sys-d02e-06f1-7615-b586",
     "battleScribeVersion": "2.03",
-    "revision": 11,
+    "revision": 13,
     "type": "gameSystem",
     "categoryEntries": [
       {"name": "Configuration", "id": "1e79-e99a-a7eb-9519", "hidden": false},
@@ -204,7 +204,8 @@
       {"name": "FOREST ELDER", "id": "7248-f0c2-74fb-0271", "hidden": false},
       {"name": "Reference", "id": "b752-1c67-8e61-22ab", "hidden": false},
       {"name": "Army Composition", "id": "a063-ca88-7375-4cfe", "hidden": false},
-      {"name": "Regimental Leader", "id": "9506-9a6e-5c52-bec8", "hidden": false}
+      {"name": "Regimental Leader", "id": "9506-9a6e-5c52-bec8", "hidden": false},
+      {"name": "General", "id": "gen-cat-0000-0000-0001", "hidden": false}
     ],
     "costTypes": [{"name": "pts", "id": "df1c-9cfa-2ada-6b99", "defaultCostLimit": 2000, "hidden": false}],
     "entryLinks": [
@@ -125001,6 +125002,50 @@
                 "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
               }
             ]
+          }
+        ]
+      },
+      {
+        "name": "General",
+        "id": "gen-upg-0000-0000-0001",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "General", "id": "6477-851a-0a75-4452", "hidden": false, "primary": false, "targetId": "gen-cat-0000-0000-0001"}],
+        "constraints": [
+          {
+            "id": "a914-ad57-2e00-43f3",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "percentValue": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          },
+          {
+            "id": "ec0a-2810-e6a8-41a2",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "f7ec-9c3f-1b50-4cda",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "percentValue": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
           }
         ]
       }
