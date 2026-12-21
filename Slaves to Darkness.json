@@ -18,42 +18,6 @@
     ],
     "entryLinks": [
       {
-        "name": "Battle Traits: Slaves to Darkness",
-        "id": "ac12-5eff-2609-6d14",
-        "hidden": false,
-        "import": true,
-        "targetId": "76ad-614a-b689-1e6c",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Reference", "id": "65f7-537c-ea72-3048", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
-      },
-      {
-        "name": "Battle Formation",
-        "id": "a084-aaa9-582d-8005",
-        "hidden": false,
-        "import": true,
-        "targetId": "wrap-ef23-8b6d-d81b-4d3d",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Army Composition", "id": "c325-d317-7bee-dea9", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
-      },
-      {
-        "name": "Manifestation Lore",
-        "id": "0a64-5658-8ded-49a4",
-        "hidden": false,
-        "import": true,
-        "targetId": "wrap-b861-4dba-371b-6a26",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Army Composition", "id": "4ff8-3fbb-f75c-172f", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
-      },
-      {
-        "name": "Spell Lore",
-        "id": "4789-b7c7-a362-0647",
-        "hidden": false,
-        "import": true,
-        "targetId": "wrap-414d-e8e1-7b3a-2f16",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Army Composition", "id": "5636-5bb7-ef66-8821", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
-      },
-      {
         "name": "Abraxia, Spear of the Everchosen",
         "id": "5271-774d-640f-6e14",
         "hidden": false,
@@ -364,7 +328,6 @@
           }
         ]
       },
-      {"name": "Darkfire Daemonrift", "id": "35d2-a80c-7895-4a57", "hidden": false, "import": true, "targetId": "f1c1-d894-5a1b-05e9", "type": "selectionEntry"},
       {
         "name": "Darkoath Chieftain",
         "id": "bdf4-fac4-1329-4791",
@@ -438,7 +401,6 @@
         ]
       },
       {"name": "Darkoath Wilderfiend", "id": "6ab3-c337-2358-4fb7", "hidden": false, "import": true, "targetId": "5f9c-fe7c-abec-810d", "type": "selectionEntry"},
-      {"name": "Eightfold Doom-Sigil", "id": "bfe1-f2a7-6d5e-4d2f", "hidden": false, "import": true, "targetId": "8384-7175-040e-7add", "type": "selectionEntry"},
       {
         "name": "Eternus, Blade of the First Prince",
         "id": "79c0-7b78-019a-4fd9",
@@ -649,36 +611,12 @@
         ]
       },
       {"name": "Screamers of Tzeentch", "id": "37c7-e7ba-406c-43a9", "hidden": false, "import": true, "targetId": "ac17-8327-958c-7fae", "type": "selectionEntry"},
-      {
-        "name": "Singri Brand",
-        "id": "ee15-18d2-321f-4d77",
-        "hidden": false,
-        "import": true,
-        "targetId": "1a46-f615-ad09-e817",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "cb9c-e99c-bfba-4bea", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
       {"name": "Slaughterbrute", "id": "a896-6c17-da3b-48cb", "hidden": false, "import": true, "targetId": "46e8-1c60-5404-9e42", "type": "selectionEntry"},
       {"name": "Soul Grinder", "id": "bff8-118c-eb2e-4ac7", "hidden": false, "import": true, "targetId": "d68e-2c05-45f7-5f82", "type": "selectionEntry"},
       {"name": "Spire Tyrants", "id": "75ac-52ad-692b-4a58", "hidden": false, "import": true, "targetId": "e683-0f2a-4456-7a4b", "type": "selectionEntry"},
       {"name": "Splintered Fang", "id": "3f41-3707-ab07-421f", "hidden": false, "import": true, "targetId": "d797-9bfc-f0f2-420a", "type": "selectionEntry"},
       {"name": "Tarantulos Brood", "id": "bb29-5c19-97a9-4942", "hidden": false, "import": true, "targetId": "f8c5-9cf6-549e-1cf4", "type": "selectionEntry"},
       {"name": "The Gnarlspirit Pack", "id": "7257-8826-a915-4a7f", "hidden": false, "import": true, "targetId": "317a-c638-6b21-4971", "type": "selectionEntry"},
-      {"name": "The Oathsworn Kin", "id": "6cf0-692a-ff92-4db5", "hidden": false, "import": true, "targetId": "faee-8e00-07d9-39a6", "type": "selectionEntry"},
       {"name": "The Unmade", "id": "cba7-9386-f68c-40d5", "hidden": false, "import": true, "targetId": "454a-c382-a15a-2f3d", "type": "selectionEntry"},
       {"name": "Untamed Beasts", "id": "bebc-536c-8765-4dcb", "hidden": false, "import": true, "targetId": "220c-6a4c-3176-7a23", "type": "selectionEntry"},
       {"name": "Varanguard", "id": "3458-e4c0-3ba0-451e", "hidden": false, "import": true, "targetId": "430f-165f-d4cc-6749", "type": "selectionEntry"}
