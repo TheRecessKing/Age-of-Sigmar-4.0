@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 21,
+    "revision": 22,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "0d34-c6fb-4daf-f4a0", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -60,6 +60,7 @@
         "import": true,
         "targetId": "2d82-d073-93c5-7642",
         "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "3e8e-0ed5-899f-215d", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
             "field": "category",
@@ -74,7 +75,1381 @@
             "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
-      }
+      },
+      {
+        "name": "Archaon, the Everchosen",
+        "id": "c789-2974-a5a4-4e47",
+        "hidden": false,
+        "import": true,
+        "targetId": "aa64-2b86-7036-9096",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "148a-6691-26ac-4f30", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Athol Khul",
+        "id": "bf62-2a76-6e59-47c2",
+        "hidden": false,
+        "import": true,
+        "targetId": "2614-5f46-22f4-4494",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "cd56-edb4-be78-4b80", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Be'lakor, the Dark Master",
+        "id": "47db-d724-9df4-43a6",
+        "hidden": false,
+        "import": true,
+        "targetId": "5ebc-7b80-d558-3833",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "c7b0-af0a-573f-4214", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Beasts of Nurgle", "id": "73b4-c4fc-f346-4a98", "hidden": false, "import": true, "targetId": "26c8-43f3-1a14-d4ec", "type": "selectionEntry"},
+      {"name": "Bloodcrushers", "id": "254a-6b8b-0bc8-426d", "hidden": false, "import": true, "targetId": "94fc-c5de-5fce-1131", "type": "selectionEntry"},
+      {"name": "Bloodletters", "id": "9ec1-50a6-7885-43ad", "hidden": false, "import": true, "targetId": "831e-f12f-fb2a-b8e9", "type": "selectionEntry"},
+      {
+        "name": "Centaurion Marshal",
+        "id": "391c-ab20-cd45-4e88",
+        "hidden": false,
+        "import": true,
+        "targetId": "2e04-d58c-c89c-9a50",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "db7b-9f55-9d24-4e5c", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Chaos Chariot", "id": "bdc9-8780-ff56-4370", "hidden": false, "import": true, "targetId": "5539-569b-65fe-d1d3", "type": "selectionEntry"},
+      {"name": "Chaos Chosen", "id": "313c-d7dd-0ac2-4ec7", "hidden": false, "import": true, "targetId": "7d04-10a4-fe2a-a39d", "type": "selectionEntry"},
+      {"name": "Chaos Furies", "id": "a7c5-729f-0a7b-4e1a", "hidden": false, "import": true, "targetId": "86b4-776e-ead9-196f", "type": "selectionEntry"},
+      {"name": "Chaos Knights", "id": "74be-b41b-e5fb-4d51", "hidden": false, "import": true, "targetId": "1b17-a314-f9ba-5fd4", "type": "selectionEntry"},
+      {"name": "Chaos Legionnaires", "id": "0d55-d1f6-a7ce-4c80", "hidden": false, "import": true, "targetId": "2e84-1e8e-e302-648d", "type": "selectionEntry"},
+      {
+        "name": "Chaos Lord",
+        "id": "5e86-2aa8-1048-463e",
+        "hidden": false,
+        "import": true,
+        "targetId": "eada-c67c-5e09-1cd3",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "575f-9e45-dfa5-46f2", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaos Lord on Daemonic Mount",
+        "id": "39db-761f-cc05-4dd4",
+        "hidden": false,
+        "import": true,
+        "targetId": "4e2b-da84-b47d-9274",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "1c6d-282f-e71e-41f6", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaos Lord on Karkadrak",
+        "id": "f139-d43d-f86f-49f9",
+        "hidden": false,
+        "import": true,
+        "targetId": "4262-62c3-9d9f-fd2a",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "295c-3779-5fe6-46ab", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaos Lord on Manticore",
+        "id": "84b2-29ea-9bd1-4b2a",
+        "hidden": false,
+        "import": true,
+        "targetId": "0c33-976a-4288-00f5",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "503a-0d34-0ca6-4be3", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaos Sorcerer Lord",
+        "id": "8ca7-3731-05c5-466d",
+        "hidden": false,
+        "import": true,
+        "targetId": "ca84-7f57-964e-7b64",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "2e27-6aa7-9e72-45d7", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaos Sorcerer Lord on Manticore",
+        "id": "c111-5515-6216-43d1",
+        "hidden": false,
+        "import": true,
+        "targetId": "8052-0342-0f4a-1465",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "0a77-df4a-8505-45c0", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Chaos Spawn", "id": "7197-4da5-7dc3-4a2a", "hidden": false, "import": true, "targetId": "d271-3be0-c5d9-43a3", "type": "selectionEntry"},
+      {"name": "Chaos Warriors", "id": "fb13-24f4-bbb8-4c56", "hidden": false, "import": true, "targetId": "370b-a27b-e7a0-8e05", "type": "selectionEntry"},
+      {
+        "name": "Chaos Warshrine",
+        "id": "8bc7-80f9-654e-4f7c",
+        "hidden": false,
+        "import": true,
+        "targetId": "aec3-8667-4a1e-83df",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "08f8-2baa-2923-4a40", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Corvus Cabal", "id": "44e3-41bc-79ac-4e63", "hidden": false, "import": true, "targetId": "6aad-6273-169a-9656", "type": "selectionEntry"},
+      {"name": "Cypher Lords", "id": "7b30-e1e4-d608-44a1", "hidden": false, "import": true, "targetId": "a6cb-b61d-a4a7-de62", "type": "selectionEntry"},
+      {
+        "name": "Daemon Prince",
+        "id": "4fb8-7567-deae-4be3",
+        "hidden": false,
+        "import": true,
+        "targetId": "07f5-5425-3779-d0fe",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "db24-96d7-6c95-44aa", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Darkfire Daemonrift", "id": "35d2-a80c-7895-4a57", "hidden": false, "import": true, "targetId": "f1c1-d894-5a1b-05e9", "type": "selectionEntry"},
+      {
+        "name": "Darkoath Chieftain",
+        "id": "bdf4-fac4-1329-4791",
+        "hidden": false,
+        "import": true,
+        "targetId": "98f3-9245-3be9-14ca",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "ab62-6ec5-1b51-4c59", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Darkoath Chieftain on Warsteed",
+        "id": "044d-2cd6-97ad-411c",
+        "hidden": false,
+        "import": true,
+        "targetId": "49bc-6aa6-4ff6-bac2",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "c473-2450-12b3-41a2", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Darkoath Fellriders", "id": "221e-0c54-0524-4431", "hidden": false, "import": true, "targetId": "72dc-5d77-6497-0d76", "type": "selectionEntry"},
+      {"name": "Darkoath Marauders", "id": "e752-537a-a86f-497c", "hidden": false, "import": true, "targetId": "1f28-17b5-605e-d07a", "type": "selectionEntry"},
+      {"name": "Darkoath Savagers", "id": "f8d4-0236-7a07-4724", "hidden": false, "import": true, "targetId": "7a32-982d-35f8-7741", "type": "selectionEntry"},
+      {
+        "name": "Darkoath Warqueen",
+        "id": "4fc6-e41a-fa6c-435b",
+        "hidden": false,
+        "import": true,
+        "targetId": "c659-cd0d-6a75-ee59",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "1f11-50ef-d960-44f1", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Darkoath Wilderfiend", "id": "6ab3-c337-2358-4fb7", "hidden": false, "import": true, "targetId": "5f9c-fe7c-abec-810d", "type": "selectionEntry"},
+      {"name": "Eightfold Doom-Sigil", "id": "bfe1-f2a7-6d5e-4d2f", "hidden": false, "import": true, "targetId": "8384-7175-040e-7add", "type": "selectionEntry"},
+      {
+        "name": "Eternus, Blade of the First Prince",
+        "id": "79c0-7b78-019a-4fd9",
+        "hidden": false,
+        "import": true,
+        "targetId": "923a-7a55-32f7-6bba",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "e9f6-48ff-b4d9-4a95", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Exalted Hero of Chaos",
+        "id": "80f1-b97d-9c60-4844",
+        "hidden": false,
+        "import": true,
+        "targetId": "f0c9-cd10-891a-132f",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "d441-648b-177c-4090", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Fiends", "id": "63e8-e1c5-490f-47b2", "hidden": false, "import": true, "targetId": "a6f3-2e73-dd22-5c7e", "type": "selectionEntry"},
+      {"name": "Flamers of Tzeentch", "id": "d0ec-ee72-7622-4384", "hidden": false, "import": true, "targetId": "befa-9407-7ee3-214c", "type": "selectionEntry"},
+      {"name": "Fomoroid Crusher", "id": "b879-87ab-d9b9-47bb", "hidden": false, "import": true, "targetId": "de0a-1ff1-36af-c556", "type": "selectionEntry"},
+      {
+        "name": "Gaunt Summoner",
+        "id": "2d85-658b-b7d7-459a",
+        "hidden": false,
+        "import": true,
+        "targetId": "e25b-06d0-47f1-9281",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "c7de-f68a-53f5-4f96", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gaunt Summoner on Disc of Tzeentch",
+        "id": "65a4-c743-8d58-47e8",
+        "hidden": false,
+        "import": true,
+        "targetId": "eae2-4a2d-5bc4-0d53",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "3862-81f3-bd26-45d4", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Godsworn Hunt", "id": "5c79-70a8-c820-4d4b", "hidden": false, "import": true, "targetId": "c4a7-631d-9968-3335", "type": "selectionEntry"},
+      {"name": "Gorebeast Chariot", "id": "c2ef-0938-7123-4947", "hidden": false, "import": true, "targetId": "c9db-96a5-32bb-df55", "type": "selectionEntry"},
+      {
+        "name": "Gunnar Brand",
+        "id": "9245-c5bc-25d2-4057",
+        "hidden": false,
+        "import": true,
+        "targetId": "1565-022d-365f-6e5e",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "80cf-1286-af28-460a", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Hellflayer", "id": "c1a6-756b-4382-424c", "hidden": false, "import": true, "targetId": "4260-a429-bf51-90f6", "type": "selectionEntry"},
+      {"name": "Horns of Hashut", "id": "db85-f2fb-1b7e-43bf", "hidden": false, "import": true, "targetId": "d680-c9b4-9f3f-ea36", "type": "selectionEntry"},
+      {"name": "Iron Golem", "id": "d441-400c-a325-48d2", "hidden": false, "import": true, "targetId": "d69a-285d-585c-6878", "type": "selectionEntry"},
+      {"name": "Khagra's Ravagers", "id": "037f-0a88-f574-49ff", "hidden": false, "import": true, "targetId": "19df-a103-9c0e-dac8", "type": "selectionEntry"},
+      {"name": "Mindstealer Sphiranx", "id": "3e4e-6373-8d0b-46c6", "hidden": false, "import": true, "targetId": "4b4d-195f-db1f-8aa5", "type": "selectionEntry"},
+      {"name": "Mutalith Vortex Beast", "id": "83b6-6d62-f0cd-4f4b", "hidden": false, "import": true, "targetId": "49e8-20b9-0ae7-5c04", "type": "selectionEntry"},
+      {"name": "Nexus Chaotica", "id": "1775-7d1f-a09a-4576", "hidden": false, "import": true, "targetId": "eb61-7ee7-35cd-9830", "type": "selectionEntry"},
+      {
+        "name": "Ogroid Myrmidon",
+        "id": "8b1a-9b12-c575-407b",
+        "hidden": false,
+        "import": true,
+        "targetId": "89c9-40d4-0143-2ddd",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "46b4-ece8-6cec-41de", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Ogroid Theridons", "id": "5941-b83a-2193-47e0", "hidden": false, "import": true, "targetId": "9b0c-759c-8c20-69ac", "type": "selectionEntry"},
+      {"name": "Plaguebearers", "id": "6d9d-b22d-302f-42f9", "hidden": false, "import": true, "targetId": "0591-73cd-736e-b8a5", "type": "selectionEntry"},
+      {"name": "Raptoryx", "id": "163d-ee5a-cad0-46ae", "hidden": false, "import": true, "targetId": "ea3d-7676-758a-c4eb", "type": "selectionEntry"},
+      {"name": "Realmscourge Rupture", "id": "2466-4d1d-cc47-4c4a", "hidden": false, "import": true, "targetId": "f453-fa80-d5e3-3a1b", "type": "selectionEntry"},
+      {"name": "Scions of the Flame", "id": "eb1f-3e18-a427-431b", "hidden": false, "import": true, "targetId": "3644-4633-5b0b-04cf", "type": "selectionEntry"},
+      {
+        "name": "Scourge of Aqshy Chaos Lord on Karkadrak",
+        "id": "d72e-d3d4-527d-466c",
+        "hidden": false,
+        "import": true,
+        "targetId": "3674-1def-1292-463d",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "8419-bccc-c913-4e41", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Chaos Warriors",
+        "id": "0987-d655-ca71-4132",
+        "hidden": false,
+        "import": true,
+        "targetId": "dc9c-8e9a-fa64-7aee",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Scourge of Ghyran Abraxia, Spear of the Everchosen",
+        "id": "6448-d9e5-d5cd-404f",
+        "hidden": false,
+        "import": true,
+        "targetId": "9a97-c6c7-ffbb-9f8b",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "aa0a-f234-894f-4d2e", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Screamers of Tzeentch", "id": "37c7-e7ba-406c-43a9", "hidden": false, "import": true, "targetId": "ac17-8327-958c-7fae", "type": "selectionEntry"},
+      {
+        "name": "Singri Brand",
+        "id": "ee15-18d2-321f-4d77",
+        "hidden": false,
+        "import": true,
+        "targetId": "1a46-f615-ad09-e817",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "cb9c-e99c-bfba-4bea", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f497-dfa8-fe5f-2668",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Slaughterbrute", "id": "a896-6c17-da3b-48cb", "hidden": false, "import": true, "targetId": "46e8-1c60-5404-9e42", "type": "selectionEntry"},
+      {"name": "Soul Grinder", "id": "bff8-118c-eb2e-4ac7", "hidden": false, "import": true, "targetId": "d68e-2c05-45f7-5f82", "type": "selectionEntry"},
+      {"name": "Spire Tyrants", "id": "75ac-52ad-692b-4a58", "hidden": false, "import": true, "targetId": "e683-0f2a-4456-7a4b", "type": "selectionEntry"},
+      {"name": "Splintered Fang", "id": "3f41-3707-ab07-421f", "hidden": false, "import": true, "targetId": "d797-9bfc-f0f2-420a", "type": "selectionEntry"},
+      {"name": "Tarantulos Brood", "id": "bb29-5c19-97a9-4942", "hidden": false, "import": true, "targetId": "f8c5-9cf6-549e-1cf4", "type": "selectionEntry"},
+      {"name": "The Gnarlspirit Pack", "id": "7257-8826-a915-4a7f", "hidden": false, "import": true, "targetId": "317a-c638-6b21-4971", "type": "selectionEntry"},
+      {"name": "The Oathsworn Kin", "id": "6cf0-692a-ff92-4db5", "hidden": false, "import": true, "targetId": "faee-8e00-07d9-39a6", "type": "selectionEntry"},
+      {"name": "The Unmade", "id": "cba7-9386-f68c-40d5", "hidden": false, "import": true, "targetId": "454a-c382-a15a-2f3d", "type": "selectionEntry"},
+      {"name": "Untamed Beasts", "id": "bebc-536c-8765-4dcb", "hidden": false, "import": true, "targetId": "220c-6a4c-3176-7a23", "type": "selectionEntry"},
+      {"name": "Varanguard", "id": "3458-e4c0-3ba0-451e", "hidden": false, "import": true, "targetId": "430f-165f-d4cc-6749", "type": "selectionEntry"}
     ],
     "sharedSelectionEntries": [
       {
