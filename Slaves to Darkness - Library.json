@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 12,
+    "revision": 13,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "8920-2cf0-bf8c-a65a", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -1220,16 +1220,6 @@
               }
             ],
             "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 250}]
-          },
-          {
-            "name": "Reinforced",
-            "id": "reinf-33558163",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [{"id": "reinfmax-72648381", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 250}]
           }
         ],
         "selectionEntryGroups": [
@@ -1244,11 +1234,69 @@
                 "name": "CHAOS CHOSEN",
                 "id": "mdl-27065667",
                 "collective": false,
-                "defaultAmount": 1,
+                "defaultAmount": 5,
                 "hidden": false,
                 "import": true,
                 "type": "model",
+                "constraints": [
+                  {
+                    "id": "cmin-mdl-27065667",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 5
+                  },
+                  {
+                    "id": "cmax-mdl-27065667",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 5
+                  }
+                ],
                 "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "modifiers": [
+                  {
+                    "field": "cmin-mdl-27065667",
+                    "type": "increment",
+                    "value": 5,
+                    "conditions": [
+                      {
+                        "childId": "2557-b745-0683-f8bf",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "cmax-mdl-27065667",
+                    "type": "increment",
+                    "value": 5,
+                    "conditions": [
+                      {
+                        "childId": "2557-b745-0683-f8bf",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
                 "selectionEntries": [
                   {
                     "name": "Soul Splitter",
