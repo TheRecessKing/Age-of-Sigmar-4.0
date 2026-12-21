@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "409a-c304-4ef2-5786", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -31,1633 +31,247 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "34f3-5420-96b5-7c71", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
+      {"name": "Aethervoid Pendulum", "id": "cdaa-75ed-e2f1-4f3b", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
+      {"name": "Chronomantic Cogs", "id": "0ee1-f782-be37-4712", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
+      {"name": "Emerald Lifeswarm", "id": "224c-2aff-0d92-4856", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
+      {"name": "Geminids of Uhl-Gysh", "id": "6580-c7bf-e6bc-467e", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
+      {"name": "Horrorghast", "id": "7f9a-cda4-c986-432d", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
       {
-        "name": "Ancient Ghyrochs",
-        "id": "11b3-fdf6-37a2-c84a",
+        "name": "Krondspine Incarnate of Ghur",
+        "id": "c78f-b8de-01db-4d34",
         "hidden": false,
         "import": true,
-        "targetId": "7171-f18f-b60a-f1bd",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Beast", "id": "635f-3733-ee06-f55e", "hidden": false, "primary": true, "targetId": "524c-97d4-e14b-5b4a"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
-          }
-        ]
+        "targetId": "4dd8-2bda-13bf-d356",
+        "type": "selectionEntry"
       },
+      {"name": "Lauchon the Soulseeker", "id": "5370-37dc-a678-46a9", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
+      {"name": "Malevolent Maelstrom", "id": "f380-8447-c760-4343", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
+      {"name": "Prismatic Palisade", "id": "3688-2cfa-1b8c-41ec", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
+      {"name": "Purple Sun of Shyish", "id": "6ec2-dc70-6b8b-47c7", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
+      {"name": "Quicksilver Swords", "id": "09fa-f5bf-49f5-4d34", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
+      {"name": "Ravenak's Gnashing Jaws", "id": "c124-aec5-1aec-4823", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
+      {"name": "Shards of Valagharr", "id": "1352-9eab-62a2-4412", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
+      {"name": "Soulscream Bridge", "id": "bc96-815d-3715-4325", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
+      {"name": "Soulsnare Shackles", "id": "5331-abd0-dc03-4bd2", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
+      {"name": "Suffocating Gravetide", "id": "a437-18a0-2f11-482b", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
+      {"name": "The Burning Head", "id": "4a11-1328-3b3e-47e3", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
+      {"name": "Umbral Spellportal", "id": "2bce-8da6-6b37-4fe2", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
+      {"name": "Ancient Ghyrochs", "id": "1e14-fe13-8c19-4f68", "hidden": false, "import": true, "targetId": "7171-f18f-b60a-f1bd", "type": "selectionEntry"},
       {
         "name": "Beast-smasher Mega-Gargant",
-        "id": "4fb3-ba1f-7398-74c3",
+        "id": "c12b-7bb5-7a5c-4da1",
         "hidden": false,
         "import": true,
         "targetId": "e178-ba3b-1b60-d353",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regimental Leader", "id": "03b2-d01e-a0af-4177", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
-        "entryLinks": [{"name": "General", "id": "c4b9-c6aa-068b-49e3", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}]
-      },
-      {
-        "name": "Beast-smasher Mega-Gargant",
-        "id": "aa87-2ee1-7dda-3008",
-        "hidden": false,
-        "import": true,
-        "targetId": "e178-ba3b-1b60-d353",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Hero", "id": "f628-c9bc-b2c1-50e3", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [{"name": "General", "id": "acb2-ffb2-4078-436f", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       },
-      {
-        "name": "Boss-Stompers",
-        "id": "a88d-fcc1-8b18-0811",
-        "hidden": false,
-        "import": true,
-        "targetId": "4d44-c6e3-d2ba-77a1",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Monster", "id": "7735-c547-5b72-3b7c", "hidden": false, "primary": true, "targetId": "cdb6-30a5-5bcc-2026"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
+      {"name": "Boss-Stompers", "id": "3ead-d37c-5f34-4b74", "hidden": false, "import": true, "targetId": "4d44-c6e3-d2ba-77a1", "type": "selectionEntry"},
       {
         "name": "Gatebreaker Mega-Gargant",
-        "id": "5488-2955-290b-2800",
+        "id": "32a8-0697-ad7b-4626",
         "hidden": false,
         "import": true,
         "targetId": "21ec-f7cf-51c2-1518",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regimental Leader", "id": "4f46-0723-d2db-9412", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
-        "entryLinks": [{"name": "General", "id": "cc5c-7f1e-1203-487d", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}]
-      },
-      {
-        "name": "Gatebreaker Mega-Gargant",
-        "id": "1ddc-9445-af9d-e66e",
-        "hidden": false,
-        "import": true,
-        "targetId": "21ec-f7cf-51c2-1518",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Hero", "id": "cfb8-8aad-79c0-79e5", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [{"name": "General", "id": "45cb-94da-230a-4fe7", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       },
       {
         "name": "King Brodd",
-        "id": "2cec-4f84-d619-2c31",
+        "id": "5fa0-331e-ad62-49c8",
         "hidden": false,
         "import": true,
         "targetId": "9b3e-9178-be82-13a4",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regimental Leader", "id": "e338-58f0-1c08-9fd5", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
-        "entryLinks": [{"name": "General", "id": "9422-db4f-1b4e-4253", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}]
-      },
-      {
-        "name": "King Brodd",
-        "id": "b3a8-1995-dad4-3a93",
-        "hidden": false,
-        "import": true,
-        "targetId": "9b3e-9178-be82-13a4",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Hero", "id": "558d-077b-dcc6-7e46", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [{"name": "General", "id": "9058-db01-36e9-4212", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       },
       {
         "name": "Kragnos, the End of Empires",
-        "id": "8ee5-03d0-eaa1-1899",
+        "id": "e4a7-3626-57d2-4e80",
         "hidden": false,
         "import": true,
         "targetId": "1b11-32c5-d708-8015",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regimental Leader", "id": "7202-8163-c2aa-a277", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
-        "entryLinks": [{"name": "General", "id": "c3fd-6bf7-2f2e-4d35", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}]
-      },
-      {
-        "name": "Kragnos, the End of Empires",
-        "id": "a6c7-a358-201a-2f8d",
-        "hidden": false,
-        "import": true,
-        "targetId": "1b11-32c5-d708-8015",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Hero", "id": "d9e3-6d80-36d6-117b", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [{"name": "General", "id": "5eee-d8a4-0af0-4c4d", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       },
       {
         "name": "Kraken-eater Mega-Gargant",
-        "id": "449f-0a23-67d2-9b42",
+        "id": "efb8-ea66-0b9e-41c8",
         "hidden": false,
         "import": true,
         "targetId": "ceec-ec0a-aec4-000b",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regimental Leader", "id": "4213-801f-c896-60b5", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
-        "entryLinks": [{"name": "General", "id": "a3e7-c6d1-07b2-4c2e", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}]
-      },
-      {
-        "name": "Kraken-eater Mega-Gargant",
-        "id": "c954-5e45-7e08-021e",
-        "hidden": false,
-        "import": true,
-        "targetId": "ceec-ec0a-aec4-000b",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Hero", "id": "129b-9c4e-b222-d47a", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [{"name": "General", "id": "0f4e-04c6-3101-4158", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       },
       {
         "name": "Ma Maegran, Chooser Of The Mighty",
-        "id": "105a-422a-804d-73f1",
+        "id": "11d4-ade5-17ae-428a",
         "hidden": false,
         "import": true,
         "targetId": "8291-5274-17ca-4353",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regimental Leader", "id": "0be5-f519-8c1e-f364", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
-        "entryLinks": [{"name": "General", "id": "91d9-3ac3-65b6-4ade", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}]
-      },
-      {
-        "name": "Ma Maegran, Chooser Of The Mighty",
-        "id": "733c-8961-eb69-6d94",
-        "hidden": false,
-        "import": true,
-        "targetId": "8291-5274-17ca-4353",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Hero", "id": "3448-6eb0-d77d-76c0", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [{"name": "General", "id": "e0f5-0d22-674b-4ff8", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       },
-      {
-        "name": "Mancrusher Gargant",
-        "id": "1609-4095-fdcc-5cd9",
-        "hidden": false,
-        "import": true,
-        "targetId": "4a2a-0eee-10fa-832b",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Monster", "id": "b195-4719-179d-5b2e", "hidden": false, "primary": true, "targetId": "cdb6-30a5-5bcc-2026"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Rock-hurlers",
-        "id": "7a84-6656-7cf7-2094",
-        "hidden": false,
-        "import": true,
-        "targetId": "52e0-df1b-92bd-f614",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Monster", "id": "e533-fd15-e19e-ddef", "hidden": false, "primary": true, "targetId": "cdb6-30a5-5bcc-2026"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
+      {"name": "Mancrusher Gargant", "id": "dc8a-fcec-0896-4c8a", "hidden": false, "import": true, "targetId": "4a2a-0eee-10fa-832b", "type": "selectionEntry"},
+      {"name": "Rock-hurlers", "id": "b9d9-ac3d-faee-4be9", "hidden": false, "import": true, "targetId": "52e0-df1b-92bd-f614", "type": "selectionEntry"},
       {
         "name": "Scourge of Aqshy Gatebreaker Mega-Gargant",
-        "id": "c603-29d3-e61a-f292",
+        "id": "4d57-7e0a-43ba-4f42",
         "hidden": false,
         "import": true,
         "targetId": "0539-fb2e-5547-86b3",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regimental Leader", "id": "cdb6-b035-2d1d-697c", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
-        "entryLinks": [{"name": "General", "id": "1c01-32bd-85a1-495b", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}]
-      },
-      {
-        "name": "Scourge of Aqshy Gatebreaker Mega-Gargant",
-        "id": "8e72-5010-79d9-5265",
-        "hidden": false,
-        "import": true,
-        "targetId": "0539-fb2e-5547-86b3",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Hero", "id": "5c20-9288-3fc4-bfc7", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [{"name": "General", "id": "caf1-6dd9-b9b1-4d03", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       },
       {
         "name": "Scourge of Aqshy Mancrusher Gargant",
-        "id": "08a7-1883-7bcd-a1b7",
+        "id": "5572-b045-a590-4b73",
         "hidden": false,
         "import": true,
         "targetId": "e49d-b823-2de5-e11b",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Monster", "id": "c0ea-44ae-45c5-bbb2", "hidden": false, "primary": true, "targetId": "cdb6-30a5-5bcc-2026"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
-          }
-        ]
+        "type": "selectionEntry"
       },
       {
         "name": "Scourge of Ghyran Kraken-eater Mega-Gargant",
-        "id": "d7da-b0bb-3d1e-b87b",
+        "id": "309f-88d6-be09-4e86",
         "hidden": false,
         "import": true,
         "targetId": "2c75-ea0e-fd9c-94a3",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regimental Leader", "id": "d05f-024b-6098-5e5d", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
-        "entryLinks": [{"name": "General", "id": "73a8-462e-bf2c-44fc", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}]
-      },
-      {
-        "name": "Scourge of Ghyran Kraken-eater Mega-Gargant",
-        "id": "1d2f-b327-f435-a542",
-        "hidden": false,
-        "import": true,
-        "targetId": "2c75-ea0e-fd9c-94a3",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Hero", "id": "b7de-bba1-15f7-6996", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [{"name": "General", "id": "ec99-ee1d-0bfb-443a", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       },
       {
         "name": "Warstomper Mega-Gargant",
-        "id": "b1ed-d98c-cd02-5c37",
+        "id": "351b-d068-35b2-4c37",
         "hidden": false,
         "import": true,
         "targetId": "7b43-b6c5-03d4-280e",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Regimental Leader", "id": "dfb4-de2d-b6f2-ab89", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}],
-        "entryLinks": [{"name": "General", "id": "d37c-fbb8-ffc2-4432", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}]
-      },
-      {
-        "name": "Warstomper Mega-Gargant",
-        "id": "5955-b964-4cda-e71d",
-        "hidden": false,
-        "import": true,
-        "targetId": "7b43-b6c5-03d4-280e",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Hero", "id": "efad-c7a1-2197-5fd8", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
+        "entryLinks": [{"name": "General", "id": "5782-a90e-e8c6-473b", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "f497-dfa8-fe5f-2668",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "8298-14e0-2c56-2789",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "867f-2b0c-923d-b774",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "b3cc-73c2-51ca-0478",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a748-634f-aa9f-95ea",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "1960-27cf-1d2b-77e3",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "02dc-4428-3a7c-3f3a",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "9506-9a6e-5c52-bec8",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "equalTo",
-                    "value": 0
-                  }
-                ]
-              }
-            ]
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
       }

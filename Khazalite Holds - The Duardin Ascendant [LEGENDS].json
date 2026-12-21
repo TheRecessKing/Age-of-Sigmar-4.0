@@ -6,12 +6,590 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "421c-cd87-5919-b2b4", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
       {"name": "Khazalite Holds - Library", "id": "199b-456d-886b-6e8f", "importRootEntries": false, "targetId": "4ea6-3951-b0b7-ec8d", "type": "catalogue"},
       {"name": "þ The Duardin Ascendant [LEGENDS]", "id": "d05a-9f23-4d24-1c03", "importRootEntries": true, "targetId": "49d2-3a7d-6b07-0987", "type": "catalogue"}
+    ],
+    "entryLinks": [
+      {"name": "Aethervoid Pendulum", "id": "5070-0671-4471-4d0c", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
+      {"name": "Chronomantic Cogs", "id": "4fc3-f703-a60c-4a47", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
+      {"name": "Emerald Lifeswarm", "id": "cf96-6f71-c962-48ae", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
+      {"name": "Geminids of Uhl-Gysh", "id": "c670-60cc-272c-4586", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
+      {"name": "Horrorghast", "id": "712e-9cab-e3f0-4d54", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
+      {
+        "name": "Krondspine Incarnate of Ghur",
+        "id": "39d3-7815-d9a4-4283",
+        "hidden": false,
+        "import": true,
+        "targetId": "4dd8-2bda-13bf-d356",
+        "type": "selectionEntry"
+      },
+      {"name": "Lauchon the Soulseeker", "id": "e523-be8c-44ec-481b", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
+      {"name": "Malevolent Maelstrom", "id": "70cb-2dc9-1517-455c", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
+      {"name": "Prismatic Palisade", "id": "b7b8-6669-c6f0-4653", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
+      {"name": "Purple Sun of Shyish", "id": "68fa-c629-0f5f-4589", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
+      {"name": "Quicksilver Swords", "id": "de05-22e2-a53a-41af", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
+      {"name": "Ravenak's Gnashing Jaws", "id": "fb0c-a9d8-7762-4e9c", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
+      {"name": "Shards of Valagharr", "id": "d587-43de-8683-4771", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
+      {"name": "Soulscream Bridge", "id": "9bc6-27d3-9775-4bfa", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
+      {"name": "Soulsnare Shackles", "id": "c18f-ec03-705a-4880", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
+      {"name": "Suffocating Gravetide", "id": "eaaa-f8bc-5e2c-47e0", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
+      {"name": "The Burning Head", "id": "7976-7444-30ae-4b91", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
+      {"name": "Umbral Spellportal", "id": "45a7-3aca-465d-4812", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
+      {
+        "name": "Auric Flamekeeper",
+        "id": "ab80-28b7-1673-4b1f",
+        "hidden": false,
+        "import": true,
+        "targetId": "1b77-9b11-8cb2-6387",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "bbef-1576-002a-4a67", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Auric Hearthguard", "id": "62d5-4f8a-79d8-47b0", "hidden": false, "import": true, "targetId": "fd0f-d067-f420-8d51", "type": "selectionEntry"},
+      {
+        "name": "Auric Runefather",
+        "id": "e33b-9006-bae9-4346",
+        "hidden": false,
+        "import": true,
+        "targetId": "00ed-9b5c-dfbe-d996",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "fedb-6d6b-a96d-47bf", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Auric Runefather on Magmadroth",
+        "id": "47b8-4720-7fb3-4cd6",
+        "hidden": false,
+        "import": true,
+        "targetId": "bbf8-159a-edd4-1a99",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "a1de-bce9-875a-4951", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Auric Runemaster",
+        "id": "9883-6362-c0ef-442c",
+        "hidden": false,
+        "import": true,
+        "targetId": "1d23-86c1-4c64-1389",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "4caf-58db-f917-4277", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Auric Runesmiter",
+        "id": "462b-03e1-1f5a-4764",
+        "hidden": false,
+        "import": true,
+        "targetId": "d573-f675-cb0f-3e7b",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "1c08-9126-1710-4106", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Auric Runesmiter on Magmadroth",
+        "id": "cbb8-fb12-a57f-4eee",
+        "hidden": false,
+        "import": true,
+        "targetId": "82f8-6dc8-a8cd-ce11",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "1f31-b66c-51e2-4ce4", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Auric Runeson",
+        "id": "3b65-a75c-c4c2-4498",
+        "hidden": false,
+        "import": true,
+        "targetId": "41a3-084d-6465-6d74",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "2ed9-23bd-c757-4a75", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Auric Runeson on Magmadroth",
+        "id": "d032-647a-67da-4919",
+        "hidden": false,
+        "import": true,
+        "targetId": "541a-baec-4967-a3e1",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "bf91-4a21-b99c-4345", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Battlesmith",
+        "id": "82af-6028-9cab-4b03",
+        "hidden": false,
+        "import": true,
+        "targetId": "a46d-b86c-453a-44b9",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "3f09-c47c-74f5-49c0", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Clangunners with Thrundok Rifles",
+        "id": "6c66-c563-0cc7-4c33",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d32-22a2-8a68-5bee",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Clangunners with Thrundrin Shotcannons",
+        "id": "71cb-a04c-dee2-44b5",
+        "hidden": false,
+        "import": true,
+        "targetId": "522a-f45f-436c-34ac",
+        "type": "selectionEntry"
+      },
+      {"name": "Clanshields", "id": "0a51-f4d9-be17-4f69", "hidden": false, "import": true, "targetId": "490e-decc-8e3c-af9e", "type": "selectionEntry"},
+      {
+        "name": "Doomseeker",
+        "id": "50a9-a611-a6f3-4b36",
+        "hidden": false,
+        "import": true,
+        "targetId": "d433-155f-4db2-6401",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "9eca-ea8d-9b24-4efe", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Gholems of Gazul", "id": "4645-05ac-c143-4407", "hidden": false, "import": true, "targetId": "0f29-0312-09ad-689f", "type": "selectionEntry"},
+      {"name": "Gholems of Valaya", "id": "de6b-7f97-b399-4580", "hidden": false, "import": true, "targetId": "853e-93dc-93f4-0067", "type": "selectionEntry"},
+      {
+        "name": "Gotrek Gurnisson",
+        "id": "1527-8f7c-ecc1-4103",
+        "hidden": false,
+        "import": true,
+        "targetId": "938c-4e63-d8e7-3fc6",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "8edf-0bae-45b9-4b59", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Grimhold Exile",
+        "id": "16e1-b02d-39d2-483c",
+        "hidden": false,
+        "import": true,
+        "targetId": "4cf8-6d8d-138f-c745",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "552e-da1d-89ce-4e17", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Grimwrath Berzerker",
+        "id": "15a2-2887-434e-4462",
+        "hidden": false,
+        "import": true,
+        "targetId": "d277-1742-e873-97f3",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "f0f4-8153-d598-4a5b", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Hearthguard Berzerkers", "id": "628a-e36b-0994-4bfe", "hidden": false, "import": true, "targetId": "e471-bdf2-db42-17ea", "type": "selectionEntry"},
+      {
+        "name": "High Kyng Valankrom",
+        "id": "e2ba-417d-7d67-4098",
+        "hidden": false,
+        "import": true,
+        "targetId": "e15b-c3f7-b6f4-95e0",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "114c-0687-61cb-4c10", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Hjulda Drakkblud",
+        "id": "20fb-8ed3-5cf8-4a94",
+        "hidden": false,
+        "import": true,
+        "targetId": "9dfd-96b9-2619-8c4b",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "903d-d614-e1cf-4090", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Magmic Battleforge", "id": "2b05-3b2b-0123-49ef", "hidden": false, "import": true, "targetId": "af12-6beb-ceb9-f3d9", "type": "selectionEntry"},
+      {"name": "Molten Infernoth", "id": "4a6a-b710-f017-48a5", "hidden": false, "import": true, "targetId": "81dd-0524-fd7b-eef3", "type": "selectionEntry"},
+      {"name": "Oathkeeper Cannon", "id": "cf16-d26f-6de5-4d21", "hidden": false, "import": true, "targetId": "773d-8df6-f631-9649", "type": "selectionEntry"},
+      {
+        "name": "Ormyr and Ashtongue",
+        "id": "af5c-5999-5fc7-460f",
+        "hidden": false,
+        "import": true,
+        "targetId": "3ec2-c333-37f8-bcf2",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "d194-a025-f183-41ac", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Runewright",
+        "id": "6fb2-8052-8fa0-49dc",
+        "hidden": false,
+        "import": true,
+        "targetId": "8bcb-d059-16e4-59ef",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "66ca-d737-099e-47d4", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Runic Fyrewall", "id": "cb74-e32d-cf0d-4c38", "hidden": false, "import": true, "targetId": "e2f2-c3eb-7ec0-1d40", "type": "selectionEntry"},
+      {
+        "name": "Scourge of Aqshy Auric Runeson on Magmadroth",
+        "id": "97a0-03d9-4194-4b49",
+        "hidden": false,
+        "import": true,
+        "targetId": "7188-36bd-206f-bc04",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "04c0-8673-bfde-4dc2", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Vulkyn Flameseekers",
+        "id": "28a2-d603-53dc-46c3",
+        "hidden": false,
+        "import": true,
+        "targetId": "1e5f-32c5-f2a5-c285",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Scourge of Ghyran Auric Runeson on Magmadroth",
+        "id": "e7af-eff6-2f8f-403c",
+        "hidden": false,
+        "import": true,
+        "targetId": "f770-9bee-2fde-7679",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "7aec-c0ed-165c-4e49", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Stonebreaker Mortar", "id": "2dc5-0603-e3e5-4580", "hidden": false, "import": true, "targetId": "0726-6da5-bbb6-e849", "type": "selectionEntry"},
+      {
+        "name": "Thrynn",
+        "id": "27b3-c347-ab3c-4734",
+        "hidden": false,
+        "import": true,
+        "targetId": "4e12-478c-3437-55d5",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "fd6b-a713-68e5-419c", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Thrynn On War Throne",
+        "id": "a7d9-55a8-ac57-41d5",
+        "hidden": false,
+        "import": true,
+        "targetId": "e10d-7f26-3240-8401",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "97a6-cf08-cd48-43e5", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Valayan Guardians with Rune Axe and Shields",
+        "id": "448d-b213-3a28-4851",
+        "hidden": false,
+        "import": true,
+        "targetId": "bfc7-cdab-a598-1545",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Valayan Guardians with Runic Halberds",
+        "id": "f14d-d0e2-e08d-4085",
+        "hidden": false,
+        "import": true,
+        "targetId": "ffcd-f512-f800-b57b",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Vulkite Berzerkers with Bladed Slingshields",
+        "id": "ba0e-10ed-c449-47db",
+        "hidden": false,
+        "import": true,
+        "targetId": "4ecb-9eef-6a7c-56ee",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Vulkite Berzerkers with Fyresteel Weapons",
+        "id": "7dae-3b72-090e-4cc0",
+        "hidden": false,
+        "import": true,
+        "targetId": "ba73-ee11-e9b9-4fe3",
+        "type": "selectionEntry"
+      },
+      {"name": "Vulkyn Flameseekers", "id": "c71d-635f-8519-4ad5", "hidden": false, "import": true, "targetId": "030c-86aa-d664-8530", "type": "selectionEntry"},
+      {"name": "Zharrgron Flame-spitter", "id": "0821-5493-4dc7-49f5", "hidden": false, "import": true, "targetId": "7710-ed1b-c25a-76fd", "type": "selectionEntry"}
     ]
   }
 }

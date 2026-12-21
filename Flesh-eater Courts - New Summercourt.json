@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "6d81-86a5-e9d7-7d3c", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -21,7 +21,471 @@
         "targetId": "a3bb-8082-d82d-acca",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Reference", "id": "d143-46b8-db6c-310b", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
-      }
+      },
+      {"name": "Aethervoid Pendulum", "id": "4c12-b876-8b0c-4351", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
+      {"name": "Chronomantic Cogs", "id": "0bed-3108-69d9-46a9", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
+      {"name": "Emerald Lifeswarm", "id": "927f-fd12-8a6e-4c27", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
+      {"name": "Geminids of Uhl-Gysh", "id": "f1ef-79d3-ff2d-468d", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
+      {"name": "Horrorghast", "id": "1a78-6685-699d-4471", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
+      {
+        "name": "Krondspine Incarnate of Ghur",
+        "id": "b2c5-2773-3c63-4687",
+        "hidden": false,
+        "import": true,
+        "targetId": "4dd8-2bda-13bf-d356",
+        "type": "selectionEntry"
+      },
+      {"name": "Lauchon the Soulseeker", "id": "f551-9c01-d113-459f", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
+      {"name": "Malevolent Maelstrom", "id": "138b-272c-23fd-4b75", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
+      {"name": "Prismatic Palisade", "id": "8f22-2bba-5561-47b4", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
+      {"name": "Purple Sun of Shyish", "id": "3b3f-1d8d-c5bb-4071", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
+      {"name": "Quicksilver Swords", "id": "4b11-e608-3add-4c52", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
+      {"name": "Ravenak's Gnashing Jaws", "id": "89d3-ffdb-6aa9-4b67", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
+      {"name": "Shards of Valagharr", "id": "4a9a-319c-3333-4b98", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
+      {"name": "Soulscream Bridge", "id": "a5fc-9b05-45b2-47dc", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
+      {"name": "Soulsnare Shackles", "id": "2bc0-183a-6862-4198", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
+      {"name": "Suffocating Gravetide", "id": "b70e-bef6-f927-45d0", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
+      {"name": "The Burning Head", "id": "320b-a59c-8af1-4106", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
+      {"name": "Umbral Spellportal", "id": "4cca-ca2b-44f3-4437", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
+      {
+        "name": "Abhorrant Archregent",
+        "id": "9bde-7bc0-2f5f-4fca",
+        "hidden": false,
+        "import": true,
+        "targetId": "2337-4570-3a0a-0705",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "14e3-9a6e-08ec-4f06", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Abhorrant Cardinal",
+        "id": "97c9-c0c8-e6d1-4fb0",
+        "hidden": false,
+        "import": true,
+        "targetId": "79b2-0580-c8cf-1c26",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "a136-1fed-a30c-483f", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Abhorrant Ghoul King",
+        "id": "268d-b82f-a5f4-4097",
+        "hidden": false,
+        "import": true,
+        "targetId": "710f-0aec-2443-8891",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "ae7b-6a15-a827-4a61", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Abhorrant Ghoul King on Royal Terrorgheist",
+        "id": "438a-03db-4a80-4dff",
+        "hidden": false,
+        "import": true,
+        "targetId": "33cb-84ac-a3b1-4e01",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "b3b9-3a70-65bc-4ab6", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Abhorrant Ghoul King on Royal Zombie Dragon",
+        "id": "2586-a060-369d-45bc",
+        "hidden": false,
+        "import": true,
+        "targetId": "c549-c7d9-d81d-9925",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "bf6b-9038-abd9-4bee", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Abhorrant Gorewarden",
+        "id": "90ca-681c-5f65-4586",
+        "hidden": false,
+        "import": true,
+        "targetId": "03af-0901-be4d-50fc",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "2912-4b17-2c02-4061", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Cadaverous Barricade", "id": "4dad-78ea-df7a-45e0", "hidden": false, "import": true, "targetId": "f3d0-4c8b-1c5b-7335", "type": "selectionEntry"},
+      {"name": "Chalice of Ushoran", "id": "be38-8dd1-0396-46f5", "hidden": false, "import": true, "targetId": "d30c-d856-b4b0-71cb", "type": "selectionEntry"},
+      {"name": "Charnel Throne", "id": "db51-ff49-71c4-4401", "hidden": false, "import": true, "targetId": "84f3-f87c-c8f5-66f2", "type": "selectionEntry"},
+      {"name": "Corpsemare Stampede", "id": "7bd3-0ed2-e863-4c95", "hidden": false, "import": true, "targetId": "7e92-71de-26f0-c58f", "type": "selectionEntry"},
+      {"name": "Crypt Flayers", "id": "2d15-a0ac-cb9a-4095", "hidden": false, "import": true, "targetId": "c565-e848-ebc5-7876", "type": "selectionEntry"},
+      {"name": "Crypt Flayers (2 models)", "id": "a0f6-2d65-4200-4523", "hidden": false, "import": true, "targetId": "0c5b-8790-5d1b-e5ae", "type": "selectionEntry"},
+      {
+        "name": "Crypt Ghast Courtier",
+        "id": "7470-d0dd-38b9-40a8",
+        "hidden": false,
+        "import": true,
+        "targetId": "1e6c-3428-6203-c871",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "a713-ead3-c6bf-4e18", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Crypt Ghouls", "id": "1ddb-2d56-5e17-4127", "hidden": false, "import": true, "targetId": "4006-5d8f-2437-4794", "type": "selectionEntry"},
+      {
+        "name": "Crypt Haunter Courtier",
+        "id": "467b-e9f5-ed58-491e",
+        "hidden": false,
+        "import": true,
+        "targetId": "81b7-abaa-51f6-fb59",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "b08d-4f1a-0e22-4136", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Crypt Horrors", "id": "dd8c-79de-86bf-436a", "hidden": false, "import": true, "targetId": "6d1e-1877-52a4-3597", "type": "selectionEntry"},
+      {"name": "Crypt Horrors (2 models)", "id": "e18f-7c17-03e2-4bae", "hidden": false, "import": true, "targetId": "f8f3-f54c-a3e7-abb2", "type": "selectionEntry"},
+      {
+        "name": "Crypt Infernal Courtier",
+        "id": "5156-bdb1-845f-484b",
+        "hidden": false,
+        "import": true,
+        "targetId": "a804-06fe-0880-2e5d",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "4b8d-c9f9-756e-4e32", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Cryptguard", "id": "0d11-0a56-1292-44f3", "hidden": false, "import": true, "targetId": "ecfa-3b17-66b5-cf4d", "type": "selectionEntry"},
+      {
+        "name": "Grand Justice Gormayne",
+        "id": "fafa-38a0-5152-49f6",
+        "hidden": false,
+        "import": true,
+        "targetId": "8f21-301d-a1dd-f6db",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "934a-679b-0d25-4654", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "High Falconer Felgryn",
+        "id": "db24-f6ac-ac46-48f8",
+        "hidden": false,
+        "import": true,
+        "targetId": "00dd-1145-0ee6-e191",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "5c92-45d1-b278-4753", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Marrowscroll Herald",
+        "id": "a1e1-5bc2-2434-4b4d",
+        "hidden": false,
+        "import": true,
+        "targetId": "6b42-f384-8c81-29bf",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "0efa-5a09-db10-4ed3", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Morbheg Knights", "id": "b469-d660-5910-43a5", "hidden": false, "import": true, "targetId": "34fc-641f-6f21-d1b0", "type": "selectionEntry"},
+      {
+        "name": "Nagash, Supreme Lord of the Undead",
+        "id": "fa3c-a324-bb8d-49ba",
+        "hidden": false,
+        "import": true,
+        "targetId": "c471-8c7e-1f7f-f3a3",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "639e-d9d7-8801-4cf2", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Royal Beastflayers", "id": "6edd-8d98-f3a3-413c", "hidden": false, "import": true, "targetId": "79e1-e3df-5fe4-ce13", "type": "selectionEntry"},
+      {
+        "name": "Royal Decapitator",
+        "id": "404f-b6c5-49fa-4797",
+        "hidden": false,
+        "import": true,
+        "targetId": "8d1a-f44b-9e09-360f",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "dc3e-2d39-cbc9-416a", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Royal Terrorgheist", "id": "a1c2-e588-3e48-4827", "hidden": false, "import": true, "targetId": "c81c-bb63-1a0d-d6fa", "type": "selectionEntry"},
+      {"name": "Royal Zombie Dragon", "id": "0ff1-6524-8c9c-4d88", "hidden": false, "import": true, "targetId": "7ee4-a26a-4851-f079", "type": "selectionEntry"},
+      {
+        "name": "Scourge of Aqshy Royal Decapitator",
+        "id": "3aac-3c1f-af75-4559",
+        "hidden": false,
+        "import": true,
+        "targetId": "ffab-e209-9160-233d",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "6a99-4fb5-8511-4e81", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Aqshy Varghulf Courtier",
+        "id": "376e-fba5-f365-40ef",
+        "hidden": false,
+        "import": true,
+        "targetId": "278f-34a3-c5e9-d37b",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Scourge of Ghyran Abhorrant Ghoul King",
+        "id": "b019-8de3-97f9-4f7a",
+        "hidden": false,
+        "import": true,
+        "targetId": "03cc-5469-1fc4-efc8",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "ee60-c6e6-68f5-4ef2", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Scourge of Ghyran Abhorrant Gorewarden",
+        "id": "287d-bda3-112e-465f",
+        "hidden": false,
+        "import": true,
+        "targetId": "32eb-aa2b-9bb4-a1b8",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "4e8b-100e-905a-4915", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "The Grymwatch", "id": "d8fa-f5c1-c40d-4a43", "hidden": false, "import": true, "targetId": "9e99-2ca1-f8ca-535f", "type": "selectionEntry"},
+      {"name": "The Skinnerkin", "id": "a913-6a2d-cffc-4d42", "hidden": false, "import": true, "targetId": "c52b-b664-11b8-00a8", "type": "selectionEntry"},
+      {
+        "name": "Ushoran, Mortarch of Delusion",
+        "id": "24ef-aa06-83da-43fa",
+        "hidden": false,
+        "import": true,
+        "targetId": "856b-8525-07c3-fc28",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "General", "id": "9076-42dd-7132-48cb", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          },
+          {
+            "field": "category",
+            "type": "set-primary",
+            "value": "9506-9a6e-5c52-bec8",
+            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Varghulf Courtier", "id": "62b7-e91c-f008-43c4", "hidden": false, "import": true, "targetId": "cb64-8d4e-8d87-0ba8", "type": "selectionEntry"}
     ],
     "sharedSelectionEntries": [
       {
