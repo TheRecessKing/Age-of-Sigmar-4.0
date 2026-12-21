@@ -620,6 +620,542 @@
       {"name": "Untamed Beasts", "id": "bebc-536c-8765-4dcb", "hidden": false, "import": true, "targetId": "220c-6a4c-3176-7a23", "type": "selectionEntry"},
       {"name": "Varanguard", "id": "3458-e4c0-3ba0-451e", "hidden": false, "import": true, "targetId": "430f-165f-d4cc-6749", "type": "selectionEntry"}
     ],
+    "selectionEntries": [
+      {
+        "name": "Battle Formation",
+        "id": "b1f2-f52f-3266-1db5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "dd4b-d991-65b3-afda",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "461c-6b63-cbcd-f092",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Darkoath Horde",
+            "id": "3e19-b2b5-98c8-c9bc",
+            "hidden": false,
+            "import": true,
+            "targetId": "4255-a2ee-75a5-70ef",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "8194-5304-6937-8f6f",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Despoilers",
+            "id": "4435-d4eb-af30-7fb6",
+            "hidden": false,
+            "import": true,
+            "targetId": "fdad-3078-9355-6994",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "381d-2023-a7e3-6d31",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Godswrath Warband",
+            "id": "5677-583f-451a-52e9",
+            "hidden": false,
+            "import": true,
+            "targetId": "5cbd-c11c-f5ab-6126",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "b747-b5ae-cfd9-b307",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Legion of Chaos",
+            "id": "9ff6-3786-36ec-c7a0",
+            "hidden": false,
+            "import": true,
+            "targetId": "a847-84a2-6104-b079",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "2c8c-66da-3499-f87c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Battle Traits: Slaves to Darkness",
+        "id": "4220-c04c-936d-457c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "de9d-cb87-5d6e-c7e3",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "EYE OF THE GODS",
+            "id": "cb3a-97b8-dac4-dec3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly non-UNIQUE WARRIORS OF CHAOS or DARKOATH HERO to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "During the battle, the target gains Dark Apotheosis points as follows:\nEach time the target uses a FIGHT ability, it gains D3 Dark Apotheosis points.\nAt the end of each of your turns, if the target is contesting an objective that is wholly outside friendly territory, it gains D3 Dark A",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "PLEDGE TO CHAOS",
+            "id": "b895-e815-9ca4-7ff2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly non-UNIQUE SLAVES TO DARKNESS unit that does not already have one of the keywords below to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Pick 1 of the following Pledge to Chaos keywords:\nPLEDGED TO KHORNE\nPLEDGED TO TZEENTCH\nPLEDGED TO NURGLE</l",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "DARK APOTHEOSIS",
+            "id": "116c-833e-6a22-a2b8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Any Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly unit with 8 or more Dark Apotheosis points to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Pick 1 of the following:\n\nAura of Chaos: Heal (X) the target, where X is the number of damage points allocated to the target. In addition, the target has WARD (5+) for the rest of the battle.\n\nDaemonhood: Set up a Daemon Prince within 1\" of the target. Then, remove the target from the battlefield. If the target is your general, the Daemon Prince becomes your general instead and is added to your general's regiment. If the target has any <a href=\"/aos4/the-rules/the-co",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "PLEDGED TO TZEENTCH",
+            "id": "6635-9e85-9ac7-e9fd",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly PLEDGED TO TZEENTCH unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll 2D6. Then pick a point within a number of inches of the target equal to the roll. Remove the target from the battlefield and set it up again on the battlefield wholly within 6\" of that point and more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "PLEDGED TO KHORNE",
+            "id": "1a59-cba8-7443-006e",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "Add 1 to the Attacks characteristic of melee weapons used by friendly PLEDGED TO KHORNE units.", "typeId": "6966-e542-1f6d-1e32"}
+            ]
+          },
+          {
+            "name": "PLEDGED TO NURGLE",
+            "id": "56bf-818b-2ee8-1987",
+            "hidden": false,
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "Friendly PLEDGED TO NURGLE units have WARD (6+). If a unit already has WARD (6+), it has WARD (5+) instead.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
+          },
+          {
+            "name": "PLEDGED TO SLAANESH",
+            "id": "bd42-b081-565f-5b37",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, when making charge rolls for friendly PLEDGED TO SLAANESH units, you can roll 1 additional dice (to a maximum of 3), but if you do, you must discard 1 dice of your choice.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manifestation Lore",
+        "id": "c5ce-a4f2-d3e4-7a15",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "2496-9d5d-6896-44e3",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "48bb-9027-1240-f5f3",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Twilit Sorceries",
+            "id": "5d91-0fe7-818e-ce75",
+            "hidden": false,
+            "import": true,
+            "targetId": "9a2f-7476-f5b3-6ee4",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "20af-08d9-341a-f678",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Primal Energy",
+            "id": "2ba4-1377-f2b2-d735",
+            "hidden": false,
+            "import": true,
+            "targetId": "2961-c83f-beed-4132",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "a692-3ade-f8b0-39a6",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Morbid Conjuration",
+            "id": "0f34-5388-73f3-12f7",
+            "hidden": false,
+            "import": true,
+            "targetId": "5797-fa57-83c2-f064",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "a77c-c947-4c07-0c89",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Manifestations of Malevolence",
+            "id": "c495-8b1a-6f2b-015d",
+            "hidden": false,
+            "import": true,
+            "targetId": "8b4c-bf5c-64f2-1c54",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "057c-0861-a6e9-9972",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Krondspine Incarnate",
+            "id": "e34e-9cb1-2c49-3cf6",
+            "hidden": false,
+            "import": true,
+            "targetId": "97eb-33bd-caad-c7a5",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "d470-be09-f246-51cf",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Forbidden Power",
+            "id": "804a-dfc5-efa2-bbad",
+            "hidden": false,
+            "import": true,
+            "targetId": "db18-963e-7e35-a11b",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "d710-322c-bcf9-a08e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Aetherwrought Machineries",
+            "id": "8d9c-8d7c-9d7e-5244",
+            "hidden": false,
+            "import": true,
+            "targetId": "4fb4-a281-90c1-96ea",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "a54e-c9bf-fbd3-0446",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "b5f2-774c-b770-7a7e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "5ec9-4145-3271-48f1",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "887d-bb48-2598-1d24",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Lore of the Damned",
+            "id": "5e5b-51c0-286d-353f",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "ddbb-f10f-b137-a36a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+            "profiles": [
+              {
+                "name": "SPITE-TONGUE CURSE",
+                "id": "0d9c-9aed-d877-7957",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "5", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly SLAVES TO DARKNESS WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6. If the casting attempt is unsuccessful or if the spell is unbound, inflict D3 mortal damage on the caster.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "Inflict 3 mortal damage on the target.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "BINDING DAMNATION",
+                "id": "1e35-47d8-5fe3-e5d7",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly SLAVES TO DARKNESS WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {"name": "Effect", "$text": "The target has STRIKE-LAST until the start of your next turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              },
+              {
+                "name": "DAEMONIC SPEED",
+                "id": "1a95-3341-a938-4865",
+                "hidden": false,
+                "typeId": "ba40-25c1-9ba2-5b8f",
+                "typeName": "Ability (Spell)",
+                "characteristics": [
+                  {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+                  {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+                  {
+                    "name": "Declare",
+                    "$text": "Pick a friendly SLAVES TO DARKNESS WIZARD to cast this spell, pick a visible friendly SLAVES TO DARKNESS unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                    "typeId": "2cec-272a-3f3b-8090"
+                  },
+                  {
+                    "name": "Effect",
+                    "$text": "For the rest of the turn, add 1 to the number of dice rolled when making charge rolls for the target, to a maximum of 3.",
+                    "typeId": "bdf4-d96d-2474-ebf6"
+                  },
+                  {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "sharedSelectionEntries": [
       {
         "name": "Battle Traits: Slaves to Darkness",
