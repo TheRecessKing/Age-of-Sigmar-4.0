@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "91f7-0884-e9b1-34a0", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -22,31 +22,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Reference", "id": "110d-b652-30fc-4fc5", "hidden": false, "primary": true, "targetId": "b752-1c67-8e61-22ab"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "411a-511b-c2f3-4bae", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "7ed1-a68e-af11-46b7", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "5f75-7035-1c22-4306", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "477b-a8cd-3ccb-4cb3", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "618e-74d6-9826-4e37", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "e09d-cdad-8302-4576",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "5a82-7a74-c18f-4759", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "4708-1bbc-ba6e-4aa7", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "02de-b0db-c7fd-4c52", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "7191-4638-0dac-4903", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "be22-fd55-254a-4d0b", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "cbab-011c-1284-466d", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "1985-35d0-df2c-4684", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "6647-06a4-a284-45be", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "9f92-6d86-dd4d-43d3", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "ab26-73f5-fd47-43c2", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "b75a-e1f2-ec51-44a6", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "ccbe-191b-7eb7-4710", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {
         "name": "Alarielle the Everqueen",
         "id": "fa6f-20bd-9887-4f40",
@@ -164,7 +139,6 @@
           }
         ]
       },
-      {"name": "Gladewyrm", "id": "5c5c-0738-bada-45c6", "hidden": false, "import": true, "targetId": "fab8-75be-14c1-77fd", "type": "selectionEntry"},
       {"name": "Gossamid Archers", "id": "b82e-11da-da1f-46ad", "hidden": false, "import": true, "targetId": "40d3-efce-b04b-669f", "type": "selectionEntry"},
       {
         "name": "Grove Guardian",
@@ -174,29 +148,6 @@
         "targetId": "8686-7eda-e99a-ce68",
         "type": "selectionEntry",
         "entryLinks": [{"name": "General", "id": "85ac-f35f-2e65-4b14", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
-      {
-        "name": "Kelthannor, the Forest Prince",
-        "id": "9bc6-9d09-1fdb-4bd2",
-        "hidden": false,
-        "import": true,
-        "targetId": "ae11-cb8c-627d-ad50",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "0c93-154e-e8d9-45d8", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
             "field": "category",
@@ -326,7 +277,6 @@
       },
       {"name": "Spite-Revenants", "id": "6d25-74e5-2934-4497", "hidden": false, "import": true, "targetId": "ee82-3943-e297-e76a", "type": "selectionEntry"},
       {"name": "Spiterider Lancers", "id": "535d-5f07-2ee6-401f", "hidden": false, "import": true, "targetId": "36d2-c04e-b21c-fd71", "type": "selectionEntry"},
-      {"name": "Spiteswarm Hive", "id": "2fcf-5917-ec71-4fec", "hidden": false, "import": true, "targetId": "f56c-8a6d-6120-2991", "type": "selectionEntry"},
       {
         "name": "The Lady of Vines",
         "id": "31e9-5de6-c19f-4821",
@@ -376,7 +326,6 @@
           }
         ]
       },
-      {"name": "Vengeful Skullroot", "id": "b5d6-a3e6-e037-4b43", "hidden": false, "import": true, "targetId": "5a97-a5dc-10c6-e71f", "type": "selectionEntry"},
       {
         "name": "Warsong Revenant",
         "id": "c078-1a86-4d68-4a79",

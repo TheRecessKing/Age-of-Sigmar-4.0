@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 10,
+    "revision": 12,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "7684-b52a-5956-bda5", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -61,32 +61,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "14d4-28ef-7427-5cc8", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "b70d-4817-4394-4e84", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "333e-340c-b51a-445e", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "415f-c5a4-3b88-43d6", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "1131-de86-d12b-436b", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "1cbf-02f2-a74f-41b9", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "8335-a116-86ab-4299",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "8925-16e3-9219-486f", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "a7c5-0f39-bf94-48b1", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "6d3e-2415-a6ab-4c9e", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "8a3a-c037-b6d9-46c7", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "f33e-c8a8-2e3a-4808", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "ddce-a175-3e47-4fa8", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "af4d-8ae7-795c-45fa", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "1c1a-0193-449d-4cfd", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "d162-dc39-64d6-4bc1", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "7bfa-f7a3-ff62-4410", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "6225-730a-d608-4015", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "bc3e-7f12-4dd5-4702", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
-      {"name": "Ancient Ghyrochs", "id": "f5d1-4061-4196-4a4e", "hidden": false, "import": true, "targetId": "7171-f18f-b60a-f1bd", "type": "selectionEntry"},
       {
         "name": "Beast-smasher Mega-Gargant",
         "id": "a235-0527-9f95-4d7d",
@@ -308,512 +282,6 @@
     ],
     "sharedSelectionEntries": [
       {
-        "name": "Battle Traits: Sons of Behemat",
-        "id": "b125-3d9b-dca4-6d17",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "d8a6-2626-dd44-5ec8",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "profiles": [
-          {
-            "name": "TAKE A RUN AT IT",
-            "id": "2c05-3aa3-f237-d3df",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick any number of friendly BIG or LITTLE units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\nPick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\nThe target is building momentum for the rest of the turn.\nIf the target is within 3",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "ARGY BARGY",
-            "id": "c104-db3c-9453-e1eb",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick any number of friendly BIG or LITTLE units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\nPick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\nIf the target is building momentum, it is no longer building momentum and is gett",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "WRATHFUL RAMPAGE",
-            "id": "62ec-5489-b04d-c6e9",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick any number of friendly SONS OF BEHEMAT units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\nPick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\nIf the target is LITTLE and is getting rea",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "HARING BACK",
-            "id": "c06e-bd92-4627-ab89",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "If a friendly unit is in reserve beyond the horizon, you must pick that unit to use this ability.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {
-                "name": "Effect",
-                "$text": "Set up that unit within 1\" of a battlefield edge and more than 9\" from all enemy units. If it is not possible to set it up, it wanders off and is automatically destroyed.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "THE BIG ONE",
-            "id": "6b04-27c2-70a0-1b51",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick any number of friendly BIG or LITTLE units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\nPick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\nIf the target is prepping the big one, pick an enemy unit in combat with it and roll any nu",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Manskittle Mob",
-        "id": "b8e4-d500-2aab-a01f",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "STRIKE! HUR HUR!",
-            "id": "7890-c246-835e-a7eb",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "Pick up to 2 friendly MEGA-GARGANT units within 3\" of any terrain features and pick any friendly GARGANT units within 3\" of any terrain features to be the targets.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {
-                "name": "Effect",
-                "$text": "Double the Attacks characteristic of each target's ranged weapons for the rest of the turn. If the target has no ranged weapons, pick an enemy unit within 12\" of the target instead and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Big Toes",
-        "id": "b6a5-5e95-bc10-61bc",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "LOFTY LOUTS",
-            "id": "cc8e-b8d5-4fb6-9383",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Battle, Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick a friendly Mancrusher Gargant unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "For the rest of the battle, add 1 to hit rolls for combat attacks made by friendly GARGANT units while they are wholly within 12\" of the target and not wholly within 12\" of any friendly MEGA-GARGANT units.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Looting Leviathans",
-        "id": "2699-09f1-52c6-13fe",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "GET TO THE GOODS",
-            "id": "4219-fef4-8012-0f6a",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Each time a friendly BIG or LITTLE unit that charged in the same turn makes a pile-in move, that unit can pass across enemy models in non-MONSTER units.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Conquering Stomp",
-        "id": "3357-5ada-8533-0c72",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "ARROGANT BIG 'UNS",
-            "id": "9b8a-96b6-d6ac-37f8",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "In the first battle round, subtract 1 from hit rolls for combat attacks that target friendly BIG and LITTLE units that have not charged in the same turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Eager Louts",
-        "id": "c264-26ed-d086-10bc",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "TEN-LEAGUE STRIDES",
-            "id": "5958-4c54-a93c-092c",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Each time a friendly BIG or LITTLE unit uses the 'Redeploy' command or the 'Run' ability, if you roll a 1-2 when determining the distance that unit can move, you can use a value of 3 instead.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Heirs of the Old Ways",
-        "id": "7a44-2788-a559-5da0",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "BRUTE SPIRITUALITY",
-            "id": "e188-5ec1-5054-1956",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly BIG or LITTLE unit to use this ability, then pick an enemy WIZARD or PRIEST within 18\" of it to be the target.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {
-                "name": "Effect",
-                "$text": "Make a rampage roll of D6. If the roll equals or exceeds the target's Control characteristic:\nThe target has a maximum power level of 1 until the start of your next turn.\nAll MANIFESTATIONS that were summoned by the target are banished and removed from play.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Lore of Behemat",
-        "id": "edf5-dcf0-f84e-5875",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "PIPSQUEAK CURSE",
-            "id": "5058-8fba-e91b-d4d8",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SONS OF BEHEMAT WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {"name": "Effect", "$text": "Subtract 1 from wound rolls for the target's attacks until the start of your next turn.", "typeId": "bdf4-d96d-2474-ebf6"},
-              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          },
-          {
-            "name": "ENERGY SURGE",
-            "id": "9ac3-62ec-d42e-65eb",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SONS OF BEHEMAT WIZARD to cast this spell, pick a visible friendly SONS OF BEHEMAT MONSTER unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {
-                "name": "Effect",
-                "$text": "If the target is BIG, add 1 to rampage rolls for it until the start of your next turn. If the target",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          },
-          {
-            "name": "THORNFANG'S WRATH",
-            "id": "3a72-4f72-6241-5062",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SONS OF BEHEMAT WIZARD to cast this spell, pick a visible friendly SONS OF BEHEMAT MONSTER unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {"name": "Effect", "$text": "The target's melee weapons have Crit (Mortal) for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
-              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Brodd's Bellows",
-        "id": "cfd1-39c2-e9df-f3cd",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "Rock Bottom",
-            "id": "ca17-fb0b-ff96-2fe9",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible friendly SONS OF BEHEMAT unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. Until the start of your next turn:\nIgnore the effects of the 'Battle Damaged' ability on each target.\nEach target has W",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          },
-          {
-            "name": "The terrible Toes",
-            "id": "db1e-974c-7ef0-4837",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "Roll a dice for each model in the target unit. If the chanting roll was 8+, add 1 to the roll. For each 6+, inflict 1 mortal damage on the target. Then, if any enemy models are slain by this ability, halve the target's Move characteristic until the start of your next turn.",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          },
-          {
-            "name": "Vocal Tectonics",
-            "id": "66c4-a563-ab10-0d35",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "5", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible enemy unit within 12\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "If the chanting roll was 10+, you can pick another eligible unit to be a second target. Until the start of your next turn, each target has STRIKE-LAST.",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Prayers of the World Titan",
-        "id": "8666-3f79-8ced-b62a",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "BEHEMAT'S VENGEANCE",
-            "id": "58d3-6461-1484-20c9",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible friendly SONS OF BEHEMAT MONSTER unit wholly within 18\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "If the chanting roll was 8+, you can pick another eligible unit to be a second target. Add 1 to the Attacks characteristic of each target's melee weapons for the rest of the turn.",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          },
-          {
-            "name": "MIGHT OF THE EARTH",
-            "id": "4a74-0096-1bc6-450d",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick each friendly SONS OF BEHEMAT unit on the battlefield to be the targets, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {"name": "Effect", "$text": "Heal (D3) each target. If the chanting roll was 8+, Heal (3) each target instead.", "typeId": "ff66-127a-d002-21e4"},
-              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          },
-          {
-            "name": "WORLD TITAN'S STRIDE",
-            "id": "7fd3-0faa-bc1e-3c94",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible friendly SONS OF BEHEMAT MONSTER unit wholly within 18\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "For the rest of the turn, add 3\" to the target's Move characteristic and models in the target unit can pass across enemy models and terrain features as if it had FLY",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          }
-        ]
-      },
-      {
         "name": "Battle Formation",
         "id": "wrap-325c-05e3-33c1-08cb",
         "collective": false,
@@ -984,6 +452,439 @@
         ]
       },
       {
+        "name": "Battle Traits: Sons of Behemat",
+        "id": "b125-3d9b-dca4-6d17",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "d8a6-2626-dd44-5ec8",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "TAKE A RUN AT IT",
+            "id": "2c05-3aa3-f237-d3df",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick any number of friendly BIG or LITTLE units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\nPick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\nThe target is building momentum for the rest of the turn.\nIf the target is within 3",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "ARGY BARGY",
+            "id": "c104-db3c-9453-e1eb",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick any number of friendly BIG or LITTLE units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\nPick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\nIf the target is building momentum, it is no longer building momentum and is gett",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "WRATHFUL RAMPAGE",
+            "id": "62ec-5489-b04d-c6e9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick any number of friendly SONS OF BEHEMAT units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\nPick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\nIf the target is LITTLE and is getting rea",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "HARING BACK",
+            "id": "c06e-bd92-4627-ab89",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If a friendly unit is in reserve beyond the horizon, you must pick that unit to use this ability.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Set up that unit within 1\" of a battlefield edge and more than 9\" from all enemy units. If it is not possible to set it up, it wanders off and is automatically destroyed.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "THE BIG ONE",
+            "id": "6b04-27c2-70a0-1b51",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick any number of friendly BIG or LITTLE units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. If the roll is lower than the number of targets picked, this ability has no effect. Otherwise, pick an effect for each target. The effects must be different unless specified otherwise.\nPick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll. You can pick this effect for multiple targets.\nIf the target is prepping the big one, pick an enemy unit in combat with it and roll any nu",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Big Toes",
+        "id": "b6a5-5e95-bc10-61bc",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "LOFTY LOUTS",
+            "id": "cc8e-b8d5-4fb6-9383",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly Mancrusher Gargant unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the battle, add 1 to hit rolls for combat attacks made by friendly GARGANT units while they are wholly within 12\" of the target and not wholly within 12\" of any friendly MEGA-GARGANT units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brodd's Bellows",
+        "id": "cfd1-39c2-e9df-f3cd",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "Rock Bottom",
+            "id": "ca17-fb0b-ff96-2fe9",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible friendly SONS OF BEHEMAT unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the chanting roll was 6+, you can pick another eligible unit to be a second target. Until the start of your next turn:\nIgnore the effects of the 'Battle Damaged' ability on each target.\nEach target has W",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "The terrible Toes",
+            "id": "db1e-974c-7ef0-4837",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible enemy unit within 18\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice for each model in the target unit. If the chanting roll was 8+, add 1 to the roll. For each 6+, inflict 1 mortal damage on the target. Then, if any enemy models are slain by this ability, halve the target's Move characteristic until the start of your next turn.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "Vocal Tectonics",
+            "id": "66c4-a563-ab10-0d35",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "5", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible enemy unit within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the chanting roll was 10+, you can pick another eligible unit to be a second target. Until the start of your next turn, each target has STRIKE-LAST.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Conquering Stomp",
+        "id": "3357-5ada-8533-0c72",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "ARROGANT BIG 'UNS",
+            "id": "9b8a-96b6-d6ac-37f8",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "In the first battle round, subtract 1 from hit rolls for combat attacks that target friendly BIG and LITTLE units that have not charged in the same turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eager Louts",
+        "id": "c264-26ed-d086-10bc",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "TEN-LEAGUE STRIDES",
+            "id": "5958-4c54-a93c-092c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time a friendly BIG or LITTLE unit uses the 'Redeploy' command or the 'Run' ability, if you roll a 1-2 when determining the distance that unit can move, you can use a value of 3 instead.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heirs of the Old Ways",
+        "id": "7a44-2788-a559-5da0",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "BRUTE SPIRITUALITY",
+            "id": "e188-5ec1-5054-1956",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BIG or LITTLE unit to use this ability, then pick an enemy WIZARD or PRIEST within 18\" of it to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Make a rampage roll of D6. If the roll equals or exceeds the target's Control characteristic:\nThe target has a maximum power level of 1 until the start of your next turn.\nAll MANIFESTATIONS that were summoned by the target are banished and removed from play.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Rampage", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Looting Leviathans",
+        "id": "2699-09f1-52c6-13fe",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "GET TO THE GOODS",
+            "id": "4219-fef4-8012-0f6a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Each time a friendly BIG or LITTLE unit that charged in the same turn makes a pile-in move, that unit can pass across enemy models in non-MONSTER units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lore of Behemat",
+        "id": "edf5-dcf0-f84e-5875",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "PIPSQUEAK CURSE",
+            "id": "5058-8fba-e91b-d4d8",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SONS OF BEHEMAT WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {"name": "Effect", "$text": "Subtract 1 from wound rolls for the target's attacks until the start of your next turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "ENERGY SURGE",
+            "id": "9ac3-62ec-d42e-65eb",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SONS OF BEHEMAT WIZARD to cast this spell, pick a visible friendly SONS OF BEHEMAT MONSTER unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the target is BIG, add 1 to rampage rolls for it until the start of your next turn. If the target",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "THORNFANG'S WRATH",
+            "id": "3a72-4f72-6241-5062",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SONS OF BEHEMAT WIZARD to cast this spell, pick a visible friendly SONS OF BEHEMAT MONSTER unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {"name": "Effect", "$text": "The target's melee weapons have Crit (Mortal) for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Manskittle Mob",
+        "id": "b8e4-d500-2aab-a01f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "STRIKE! HUR HUR!",
+            "id": "7890-c246-835e-a7eb",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to 2 friendly MEGA-GARGANT units within 3\" of any terrain features and pick any friendly GARGANT units within 3\" of any terrain features to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Double the Attacks characteristic of each target's ranged weapons for the rest of the turn. If the target has no ranged weapons, pick an enemy unit within 12\" of the target instead and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
         "name": "Prayer Lore",
         "id": "wrap-1e72-179c-9f97-6678",
         "collective": false,
@@ -1041,6 +942,79 @@
                 "targetId": "8666-3f79-8ced-b62a",
                 "type": "selectionEntry"
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayers of the World Titan",
+        "id": "8666-3f79-8ced-b62a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "BEHEMAT'S VENGEANCE",
+            "id": "58d3-6461-1484-20c9",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible friendly SONS OF BEHEMAT MONSTER unit wholly within 18\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the chanting roll was 8+, you can pick another eligible unit to be a second target. Add 1 to the Attacks characteristic of each target's melee weapons for the rest of the turn.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "MIGHT OF THE EARTH",
+            "id": "4a74-0096-1bc6-450d",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick each friendly SONS OF BEHEMAT unit on the battlefield to be the targets, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {"name": "Effect", "$text": "Heal (D3) each target. If the chanting roll was 8+, Heal (3) each target instead.", "typeId": "ff66-127a-d002-21e4"},
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "WORLD TITAN'S STRIDE",
+            "id": "7fd3-0faa-bc1e-3c94",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SONS OF BEHEMAT PRIEST to chant this prayer, pick a visible friendly SONS OF BEHEMAT MONSTER unit wholly within 18\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, add 3\" to the target's Move characteristic and models in the target unit can pass across enemy models and terrain features as if it had FLY",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
             ]
           }
         ]

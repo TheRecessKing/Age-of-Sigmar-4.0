@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "2724-948c-badb-1042", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -31,31 +31,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "0322-b1fe-9b84-bf71", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "bb25-42da-3dea-4198", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "5d76-1491-7e75-44ac", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "3c7c-370e-41b0-4b7a", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "49e2-696b-34c9-4162", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "4171-05e6-da46-4310", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "891b-9563-2463-4f11",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "88a1-695d-fe23-49cc", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "a973-c2ca-6581-42f8", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "5e9d-5a67-0558-4459", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "8ce2-e02b-5851-4d9d", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "4a08-79c1-c7ad-4a17", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "365b-16ae-8107-4fd5", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "5bc7-e3ea-ae11-4c7a", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "79f0-eb52-3b12-472a", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "e428-41d7-6188-4443", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "01d4-e968-0718-40f6", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "ab42-029f-37fe-45a4", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "6b74-46ab-21b2-422c", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {"name": "Beast of Nurgle", "id": "7b3d-ccb4-d3da-47e5", "hidden": false, "import": true, "targetId": "f083-765e-4904-0d76", "type": "selectionEntry"},
       {
         "name": "Belga the Cystwitch",
@@ -649,6 +624,67 @@
     ],
     "sharedSelectionEntries": [
       {
+        "name": "Spell Lore",
+        "id": "wrap-8191-1df4-1ba5-5d12",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "dd9d-138d-6a75-d809",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "006a-9f35-4623-ade2",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Spell Lore",
+            "id": "ef98-3053-3bc2-c362",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "00f2-49cb-c30b-a139",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Spell Lore (The Gardeners of Nurgle)",
+                "id": "2287-6a12-fb51-8602",
+                "hidden": false,
+                "import": true,
+                "targetId": "9c80-ae7d-5c9b-bca7",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "Battle Traits: The Gardeners of Nurgle",
         "id": "cb58-b9c3-17c5-054e",
         "collective": false,
@@ -841,67 +877,6 @@
                 "typeId": "bdf4-d96d-2474-ebf6"
               },
               {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Spell Lore",
-        "id": "wrap-8191-1df4-1ba5-5d12",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "dd9d-138d-6a75-d809",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "006a-9f35-4623-ade2",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Spell Lore",
-            "id": "ef98-3053-3bc2-c362",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "00f2-49cb-c30b-a139",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Spell Lore (The Gardeners of Nurgle)",
-                "id": "2287-6a12-fb51-8602",
-                "hidden": false,
-                "import": true,
-                "targetId": "9c80-ae7d-5c9b-bca7",
-                "type": "selectionEntry"
-              }
             ]
           }
         ]

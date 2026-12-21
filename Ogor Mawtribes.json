@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 10,
+    "revision": 12,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "4d12-a610-cbfe-99de", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -61,31 +61,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "05cf-ff26-3f53-ff55", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "545d-f01b-1c73-4ebd", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "3236-01cb-4de7-4aa7", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "aa4e-31db-7241-44b3", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "6021-8591-1afd-46f9", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "f5d6-5801-bd9d-4727", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "1186-b3fe-e512-46d3",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "09aa-4fa3-c2bc-4c55", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "1f98-04ec-ad30-4289", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "3af9-7063-8bf6-480e", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "a5a7-2296-2b69-4a72", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "7d0c-8c86-1f77-4c4f", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "4730-9c4e-a578-433d", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "904d-2faa-5ad0-401a", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "ffbe-f91f-f2bb-4cbd", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "6e27-a759-c8bb-459a", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "5aa9-6ef3-20d0-4396", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "d0f4-dfa4-c5a9-4842", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "3cff-e2dc-4778-4c1c", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {
         "name": "Bloodpelt Hunter",
         "id": "1d60-d52d-972c-4d73",
@@ -585,430 +560,6 @@
     ],
     "sharedSelectionEntries": [
       {
-        "name": "Battle Traits: Ogor Mawtribes",
-        "id": "b150-1c7a-1fe5-6d54",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "0a70-b445-f3b3-b2b6",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "profiles": [
-          {
-            "name": "EAT 'EM ALIVE",
-            "id": "96cc-ec0c-ad71-cdd2",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly OGOR unit that used a FIGHT ability that targeted a unit (excluding FACTION TERRAIN and MANIFESTATIONS) this turn to use this ability. Then, you can pick an enemy unit in combat with it to be the target. The same enemy unit cannot be picked to be the target of this ability more than once per turn.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {
-                "name": "Effect",
-                "$text": "Inflict D3 mortal damage on the target (if any). Then, pick 1 of the following effects to apply to that friendly OGOR unit for the rest of t",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "JAWS OF THE BEAST",
-            "id": "e956-bbc7-1c36-96b3",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Battle (Army), Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly BEASTCLAW HERO that is leading a regiment and that has not been deployed, then pick a non-HERO unit in that HERO's regiment that has not been deployed.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {"name": "Effect", "$text": "Set up those units in reserve tracking the prey. They have now been deployed.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "Deploy", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "BULL CHARGE",
-            "id": "d2e5-3464-3b6b-d244",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly OGOR MAWTRIBES unit that charged this turn and has not used a RAMPAGE ability this turn to use this ability, then pick an enemy unit in combat with it to be the target.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {
-                "name": "Effect",
-                "$text": "Your opponent must move the target up to 3\". It can move through the combat ranges of your units and can end that move in combat.\n\nAfter your opponent has done so, roll a dice for each model in the unit using this ability that is within 3\" of the target. Add 1 to the roll if the unit using this ability is a GUTBUSTERS</sp",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "CLOSING THE JAWS",
-            "id": "b39b-9620-a1d0-5b6a",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick a friendly BEASTCLAW HERO that is tracking the prey.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Set up that HERO wholly within 9\" of a battlefield edge and more than 9\" from all enemy units. Then, set up the other friendly unit that is tracking the prey wholly within 9\" of a battlefield edge, wholly within 9\" of that HERO and more than 9\" from all enemy units.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Mawpath Menaces",
-        "id": "fa76-f327-28b9-980f",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "FIXATED ON FEEDING",
-            "id": "aedb-0ca6-6d77-8a44",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Enemy Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick a friendly OGOR INFANTRY unit that is not in combat to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Roll a dice. On a 3+, the target can move a number of inches equal to the roll. It can move through the combat ranges of enemy units and can end that move in combat. If it ended that move in combat, the target has charged.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "Core, Move, Charge", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Greedy Eaters",
-        "id": "9aca-6044-660a-0038",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "POSTPRANDIAL WARFARE",
-            "id": "32ad-7295-f4a7-920c",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "Pick up to D3 friendly OGOR INFANTRY units that were in combat this turn with an enemy unit that was destroyed this turn to be the targets.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {"name": "Effect", "$text": "Return 1 slain model to each target unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Hunger-Filled Tribe",
-        "id": "69df-5148-f16c-244d",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "FEAST OF BLOODSHED",
-            "id": "e4ab-9e90-1cb9-e4e7",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "For each enemy unit that was destroyed this turn, pick a friendly OGOR MAWTRIBES unit that is not in combat and has not used the 'Power Through' command this turn to be the target.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {
-                "name": "Effect",
-                "$text": "Each target can move up to 3\". It can move through the combat ranges of enemy units and can end that move in combat.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "Move", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Hinterland Hunters",
-        "id": "0504-a406-ce33-c481",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "PROWLING PREDATORS",
-            "id": "8757-e980-3764-3dd7",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Subtract 1 from hit rolls for attacks that target friendly OGOR MAWTRIBES units while they are wholly within 9\" of a battlefield edge and have not charged this turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Vanguard of the Mawpath",
-        "id": "381c-f877-92b2-00c4",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "SMASH AND GRAB",
-            "id": "a025-7e23-e239-85f9",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "Pick each friendly OGOR MAWTRIBES unit that charged this turn and for which the unmodified charge roll was 8+ to be the targets.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {
-                "name": "Effect",
-                "$text": "Each target can move up to 3\". It can move through the combat ranges of enemy units but must end that move in combat with the units it was in combat with at the start of the move.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Maw-Cult Fanatics",
-        "id": "26c4-f40c-2ac8-c233",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "GRUB'S UP, MATEYS!",
-            "id": "3c95-7270-daca-eab1",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "Pick each friendly OGOR MAWTRIBES unit that has used the 'Eat 'Em Alive' ability this battle to be the targets.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {"name": "Effect", "$text": "Heal (D3) each target.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Lore of Gut Magic",
-        "id": "97a2-9e2c-d855-582f",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "BLOOD FEAST",
-            "id": "fab1-c160-f952-9c1c",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly OGOR MAWTRIBES WIZARD to cast this spell, pick a visible friendly OGOR MAWTRIBES unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {"name": "Effect", "$text": "Until the start of your next turn, add 1 to hit rolls for the target's combat attacks.", "typeId": "bdf4-d96d-2474-ebf6"},
-              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          },
-          {
-            "name": "SHINCRUNCHER",
-            "id": "5f2f-c55c-0934-8f57",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly OGOR MAWTRIBES WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {
-                "name": "Effect",
-                "$text": "Until the start of your next turn, each time the target ends a move or is set up on the battlefield, inflict D3 mortal damage on the target after the ability has been resolved.\n\nDesigner's Note: The 'Bull Charge' ability in the battle traits forces an enemy unit to move.",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          },
-          {
-            "name": "TALLOWFLAGE",
-            "id": "5fb7-3d5b-9d16-8b8f",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly OGOR MAWTRIBES WIZARD to cast this spell, pick a visible friendly OGOR MAWTRIBES unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {
-                "name": "Effect",
-                "$text": "Until the start of your next turn, the target is not visible to enemy units more than 12\" away from it.",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Lore of the Everwinter",
-        "id": "4a28-51ac-f1d7-aa3d",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "FREEZING TAILWINDS",
-            "id": "45a5-b4cc-a768-ec1e",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly OGOR MAWTRIBES PRIEST to chant this prayer, pick a visible friendly OGOR MAWTRIBES unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "Until the start of your next turn, add 1 to run rolls and charge rolls for the target. Add 2 instead if the chanting roll was 6+.",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          },
-          {
-            "name": "PULVERISING HAILSTORM",
-            "id": "a3b3-aa21-e22d-e836",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly OGOR MAWTRIBES PRIEST to chant this prayer, pick a visible enemy unit within 12\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "If the chanting roll was 8+, you can pick another eligible unit to be a second target. Then, inflict 3 mortal damage on the target(s).",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          },
-          {
-            "name": "FORTIFYING HOARFROST",
-            "id": "43bf-6c19-feb9-1885",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly OGOR MAWTRIBES PRIEST to chant this prayer, pick a visible friendly OGOR MAWTRIBES unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "Until the start of your next turn, subtract 1 from wound rolls for attacks that target that friendly unit. In addition, if the chanting roll was 8+, until the start of your next turn, subtract 1 from the Rend characteristic of weapons used for attacks that target that friendly unit.",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          }
-        ]
-      },
-      {
         "name": "Battle Formation",
         "id": "wrap-40ab-1b3f-1941-ec51",
         "collective": false,
@@ -1179,6 +730,398 @@
         ]
       },
       {
+        "name": "Battle Traits: Ogor Mawtribes",
+        "id": "b150-1c7a-1fe5-6d54",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "0a70-b445-f3b3-b2b6",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "EAT 'EM ALIVE",
+            "id": "96cc-ec0c-ad71-cdd2",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly OGOR unit that used a FIGHT ability that targeted a unit (excluding FACTION TERRAIN and MANIFESTATIONS) this turn to use this ability. Then, you can pick an enemy unit in combat with it to be the target. The same enemy unit cannot be picked to be the target of this ability more than once per turn.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Inflict D3 mortal damage on the target (if any). Then, pick 1 of the following effects to apply to that friendly OGOR unit for the rest of t",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "JAWS OF THE BEAST",
+            "id": "e956-bbc7-1c36-96b3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BEASTCLAW HERO that is leading a regiment and that has not been deployed, then pick a non-HERO unit in that HERO's regiment that has not been deployed.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Set up those units in reserve tracking the prey. They have now been deployed.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "Deploy", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "BULL CHARGE",
+            "id": "d2e5-3464-3b6b-d244",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly OGOR MAWTRIBES unit that charged this turn and has not used a RAMPAGE ability this turn to use this ability, then pick an enemy unit in combat with it to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Your opponent must move the target up to 3\". It can move through the combat ranges of your units and can end that move in combat.\n\nAfter your opponent has done so, roll a dice for each model in the unit using this ability that is within 3\" of the target. Add 1 to the roll if the unit using this ability is a GUTBUSTERS</sp",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "CLOSING THE JAWS",
+            "id": "b39b-9620-a1d0-5b6a",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Movement Phase - Movement Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly BEASTCLAW HERO that is tracking the prey.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Set up that HERO wholly within 9\" of a battlefield edge and more than 9\" from all enemy units. Then, set up the other friendly unit that is tracking the prey wholly within 9\" of a battlefield edge, wholly within 9\" of that HERO and more than 9\" from all enemy units.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Greedy Eaters",
+        "id": "9aca-6044-660a-0038",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "POSTPRANDIAL WARFARE",
+            "id": "32ad-7295-f4a7-920c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick up to D3 friendly OGOR INFANTRY units that were in combat this turn with an enemy unit that was destroyed this turn to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Return 1 slain model to each target unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hinterland Hunters",
+        "id": "0504-a406-ce33-c481",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "PROWLING PREDATORS",
+            "id": "8757-e980-3764-3dd7",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Subtract 1 from hit rolls for attacks that target friendly OGOR MAWTRIBES units while they are wholly within 9\" of a battlefield edge and have not charged this turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hunger-Filled Tribe",
+        "id": "69df-5148-f16c-244d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "FEAST OF BLOODSHED",
+            "id": "e4ab-9e90-1cb9-e4e7",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "For each enemy unit that was destroyed this turn, pick a friendly OGOR MAWTRIBES unit that is not in combat and has not used the 'Power Through' command this turn to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Each target can move up to 3\". It can move through the combat ranges of enemy units and can end that move in combat.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Move", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lore of Gut Magic",
+        "id": "97a2-9e2c-d855-582f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "BLOOD FEAST",
+            "id": "fab1-c160-f952-9c1c",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly OGOR MAWTRIBES WIZARD to cast this spell, pick a visible friendly OGOR MAWTRIBES unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {"name": "Effect", "$text": "Until the start of your next turn, add 1 to hit rolls for the target's combat attacks.", "typeId": "bdf4-d96d-2474-ebf6"},
+              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "SHINCRUNCHER",
+            "id": "5f2f-c55c-0934-8f57",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly OGOR MAWTRIBES WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, each time the target ends a move or is set up on the battlefield, inflict D3 mortal damage on the target after the ability has been resolved.\n\nDesigner's Note: The 'Bull Charge' ability in the battle traits forces an enemy unit to move.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "TALLOWFLAGE",
+            "id": "5fb7-3d5b-9d16-8b8f",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly OGOR MAWTRIBES WIZARD to cast this spell, pick a visible friendly OGOR MAWTRIBES unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, the target is not visible to enemy units more than 12\" away from it.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lore of the Everwinter",
+        "id": "4a28-51ac-f1d7-aa3d",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "FREEZING TAILWINDS",
+            "id": "45a5-b4cc-a768-ec1e",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly OGOR MAWTRIBES PRIEST to chant this prayer, pick a visible friendly OGOR MAWTRIBES unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, add 1 to run rolls and charge rolls for the target. Add 2 instead if the chanting roll was 6+.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "PULVERISING HAILSTORM",
+            "id": "a3b3-aa21-e22d-e836",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly OGOR MAWTRIBES PRIEST to chant this prayer, pick a visible enemy unit within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the chanting roll was 8+, you can pick another eligible unit to be a second target. Then, inflict 3 mortal damage on the target(s).",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "FORTIFYING HOARFROST",
+            "id": "43bf-6c19-feb9-1885",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly OGOR MAWTRIBES PRIEST to chant this prayer, pick a visible friendly OGOR MAWTRIBES unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, subtract 1 from wound rolls for attacks that target that friendly unit. In addition, if the chanting roll was 8+, until the start of your next turn, subtract 1 from the Rend characteristic of weapons used for attacks that target that friendly unit.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maw-Cult Fanatics",
+        "id": "26c4-f40c-2ac8-c233",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "GRUB'S UP, MATEYS!",
+            "id": "3c95-7270-daca-eab1",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick each friendly OGOR MAWTRIBES unit that has used the 'Eat 'Em Alive' ability this battle to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {"name": "Effect", "$text": "Heal (D3) each target.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mawpath Menaces",
+        "id": "fa76-f327-28b9-980f",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "FIXATED ON FEEDING",
+            "id": "aedb-0ca6-6d77-8a44",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Enemy Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly OGOR INFANTRY unit that is not in combat to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Roll a dice. On a 3+, the target can move a number of inches equal to the roll. It can move through the combat ranges of enemy units and can end that move in combat. If it ended that move in combat, the target has charged.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Core, Move, Charge", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
         "name": "Prayer Lore",
         "id": "wrap-9104-cbc9-12cb-a752",
         "collective": false,
@@ -1227,6 +1170,38 @@
               }
             ],
             "entryLinks": [{"name": "Lore of the Everwinter", "id": "ff76-209f-e586-0225", "hidden": false, "import": true, "targetId": "4a28-51ac-f1d7-aa3d", "type": "selectionEntry"}]
+          }
+        ]
+      },
+      {
+        "name": "Vanguard of the Mawpath",
+        "id": "381c-f877-92b2-00c4",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "SMASH AND GRAB",
+            "id": "a025-7e23-e239-85f9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick each friendly OGOR MAWTRIBES unit that charged this turn and for which the unmodified charge roll was 8+ to be the targets.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Each target can move up to 3\". It can move through the combat ranges of enemy units but must end that move in combat with the units it was in combat with at the start of the move.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
           }
         ]
       }

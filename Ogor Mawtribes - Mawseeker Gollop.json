@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "820c-c00d-2d3d-3558", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -31,31 +31,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "9072-aa85-03b0-7f56", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "94bb-fb22-da67-4018", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "ae82-04fa-575e-462a", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "fdf6-5df6-1a41-4262", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "d788-b1cb-be00-4e37", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "cb13-8ab0-f80d-4705", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "7499-a9e4-5391-4b10",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "2832-9c79-1e45-42a2", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "fa51-f7f8-d843-41ea", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "22a6-9131-da86-4ab0", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "dbab-fcaf-6110-4b07", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "762d-9182-8809-45a3", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "3420-fcd7-8d90-46d6", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "71de-c3e1-74fd-4897", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "bdb9-d431-6da2-4a39", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "c55c-d7ab-4e90-4f1f", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "593d-6abb-4a9d-4851", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "a62b-28d9-4b33-4b1e", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "26ec-5cf7-67b3-4d4c", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {
         "name": "Bloodpelt Hunter",
         "id": "46ce-0c3c-d375-4faa",
@@ -555,6 +530,67 @@
     ],
     "sharedSelectionEntries": [
       {
+        "name": "Spell Lore",
+        "id": "wrap-b2e4-ef91-f75c-56b2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "98ae-88b1-ca74-de53",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "dc78-67c8-6de5-1b6a",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Spell Lore",
+            "id": "21fb-9527-aa3b-5c11",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "79e6-5ed3-3666-6c1e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Spell Lore (Mawseeker Gollop)",
+                "id": "3d21-e1f3-69f7-349f",
+                "hidden": false,
+                "import": true,
+                "targetId": "7dff-85d7-6ba3-1efe",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "Battle Traits: Mawseeker Gollop",
         "id": "dce2-2737-dc3b-f8a2",
         "collective": false,
@@ -781,67 +817,6 @@
                 "typeId": "bdf4-d96d-2474-ebf6"
               },
               {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Spell Lore",
-        "id": "wrap-b2e4-ef91-f75c-56b2",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "98ae-88b1-ca74-de53",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "dc78-67c8-6de5-1b6a",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Spell Lore",
-            "id": "21fb-9527-aa3b-5c11",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "79e6-5ed3-3666-6c1e",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Spell Lore (Mawseeker Gollop)",
-                "id": "3d21-e1f3-69f7-349f",
-                "hidden": false,
-                "import": true,
-                "targetId": "7dff-85d7-6ba3-1efe",
-                "type": "selectionEntry"
-              }
             ]
           }
         ]

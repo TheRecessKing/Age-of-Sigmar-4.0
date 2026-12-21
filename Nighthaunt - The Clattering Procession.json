@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "88a8-9160-53e8-3ab3", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -40,31 +40,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "e78b-45ee-bcc1-9961", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "63b6-d9c3-f84d-4b87", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "5cfa-ea10-1d08-4362", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "214e-a75d-b15b-47af", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "c253-4970-50eb-4f56", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "87c8-99ac-d6f7-4621", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "3f94-2440-88a5-4886",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "8373-da21-a1ca-4131", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "e61f-f6fc-e398-4991", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "621d-8ff0-a265-4d40", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "21fe-6562-4093-498b", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "0c63-388c-ff41-4b9c", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "84be-3cc1-93de-4ee9", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "4238-0703-6f28-4bdb", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "12e4-311a-5f47-4048", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "1e63-fd10-fbbe-4cf7", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "9f5b-4e4e-99e9-4f91", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "f5be-cf22-3848-4354", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "547f-6a06-46e5-4c86", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {
         "name": "Awlrach the Drowner",
         "id": "6b19-8849-3d2c-44b3",
@@ -305,7 +280,6 @@
           }
         ]
       },
-      {"name": "Mortalis Terminexus", "id": "ac27-ef0a-0333-4566", "hidden": false, "import": true, "targetId": "b602-e49e-4fed-5390", "type": "selectionEntry"},
       {"name": "Myrmourn Banshees", "id": "3792-3ca6-dc97-4855", "hidden": false, "import": true, "targetId": "0744-4849-bd34-947f", "type": "selectionEntry"},
       {
         "name": "Nagash, Supreme Lord of the Undead",
@@ -425,7 +399,6 @@
           }
         ]
       },
-      {"name": "Shyish Reaper", "id": "b694-3faa-a768-4a1c", "hidden": false, "import": true, "targetId": "a600-b6ec-86d7-84ac", "type": "selectionEntry"},
       {"name": "Spirit Hosts", "id": "d2bd-3f8f-0f1a-4c25", "hidden": false, "import": true, "targetId": "f92a-473f-0cae-e126", "type": "selectionEntry"},
       {
         "name": "Spirit Torment",
@@ -474,10 +447,131 @@
             "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
-      },
-      {"name": "Vault of Souls", "id": "346e-9c82-d92f-46c6", "hidden": false, "import": true, "targetId": "5bd1-e994-abcc-7933", "type": "selectionEntry"}
+      }
     ],
     "sharedSelectionEntries": [
+      {
+        "name": "Manifestation Lore",
+        "id": "wrap-8f40-74f8-6723-53b1",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "fab6-a8e9-eca9-b4d3",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "ea27-97d5-f07d-eb85",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Manifestation Lore",
+            "id": "c671-5714-1ea1-fd0a",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "f4f6-e783-bd8d-3c62",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Manifestation Lore (The Clattering Procession)",
+                "id": "8e0e-a2fa-4e74-3f2d",
+                "hidden": false,
+                "import": true,
+                "targetId": "0c78-6aa4-e225-d1ba",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-5598-182e-4619-98c8",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "4747-91a4-c6e7-ac92",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "834b-8ab7-2bf0-8acb",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Spell Lore",
+            "id": "cb7b-924a-b7f4-adb1",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "53e6-a684-1835-d499",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Spell Lore (The Clattering Procession)",
+                "id": "b686-b256-0469-12ca",
+                "hidden": false,
+                "import": true,
+                "targetId": "ea1f-155d-8a01-9f8b",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
       {
         "name": "Battle Traits: The Clattering Procession",
         "id": "2900-c532-bdb5-7161",
@@ -648,128 +742,6 @@
               },
               {"name": "Effect", "$text": "You can re-roll run rolls and charge rolls for the targets for the rest of the turn.", "typeId": "bdf4-d96d-2474-ebf6"},
               {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Manifestation Lore",
-        "id": "wrap-8f40-74f8-6723-53b1",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "fab6-a8e9-eca9-b4d3",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "ea27-97d5-f07d-eb85",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Manifestation Lore",
-            "id": "c671-5714-1ea1-fd0a",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "f4f6-e783-bd8d-3c62",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Manifestation Lore (The Clattering Procession)",
-                "id": "8e0e-a2fa-4e74-3f2d",
-                "hidden": false,
-                "import": true,
-                "targetId": "0c78-6aa4-e225-d1ba",
-                "type": "selectionEntry"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Spell Lore",
-        "id": "wrap-5598-182e-4619-98c8",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "4747-91a4-c6e7-ac92",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "834b-8ab7-2bf0-8acb",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Spell Lore",
-            "id": "cb7b-924a-b7f4-adb1",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "53e6-a684-1835-d499",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Spell Lore (The Clattering Procession)",
-                "id": "b686-b256-0469-12ca",
-                "hidden": false,
-                "import": true,
-                "targetId": "ea1f-155d-8a01-9f8b",
-                "type": "selectionEntry"
-              }
             ]
           }
         ]

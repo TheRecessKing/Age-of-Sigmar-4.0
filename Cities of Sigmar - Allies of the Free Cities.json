@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "6812-5901-b690-3350", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -40,31 +40,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "e610-5f49-3ec3-56a6", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "197e-4df3-0028-4576", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "f125-1274-7e6a-47c5", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "d36a-b207-438e-4aec", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "e01f-38de-7c6e-4802", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "603a-ebc6-4f2a-4e20", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "c814-5878-1638-4ac6",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "3111-0b89-ed43-4852", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "e9a7-b6ae-6359-46b2", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "7d1c-fc33-36cb-4c15", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "fbf5-a546-48a1-4ffe", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "7795-3778-0560-48de", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "d28a-01b9-671d-4527", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "167b-5371-7790-4a78", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "aaae-e4f9-b599-449e", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "9c19-7756-748b-460b", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "437f-5fb9-071b-466c", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "66c4-4633-d676-4053", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "8b21-db9e-73ce-4eb1", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {
         "name": "Alchemite Warforger",
         "id": "aec5-ffa9-7a7d-4f21",
@@ -307,29 +282,6 @@
       },
       {"name": "Black Guard", "id": "c46c-7525-98f7-4f1c", "hidden": false, "import": true, "targetId": "4055-995c-b5b4-563b", "type": "selectionEntry"},
       {"name": "Bleakswords", "id": "bde4-043e-82d1-4c77", "hidden": false, "import": true, "targetId": "fbf8-aaf9-6c77-adb0", "type": "selectionEntry"},
-      {
-        "name": "Bren Tylis, the Renegade Saint",
-        "id": "e3e5-4962-8352-4bdb",
-        "hidden": false,
-        "import": true,
-        "targetId": "3b53-a486-c1bc-5ca3",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "d067-dc5b-d8f0-4d08", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
       {"name": "Brethren of the Bolt", "id": "5e5e-fc60-148c-4e9f", "hidden": false, "import": true, "targetId": "d37a-e1a7-1181-536c", "type": "selectionEntry"},
       {
         "name": "Callis and Toll",
@@ -430,29 +382,6 @@
       {"name": "Drakespawn Chariot", "id": "551f-5c58-fc68-44ed", "hidden": false, "import": true, "targetId": "f104-f535-78dd-fcb9", "type": "selectionEntry"},
       {"name": "Drakespawn Knights", "id": "8f2a-4f1d-49be-4c75", "hidden": false, "import": true, "targetId": "fa43-9306-b301-d98e", "type": "selectionEntry"},
       {
-        "name": "Drasher Vorn, the Rampaging Beast",
-        "id": "f15f-30e8-0f3f-4829",
-        "hidden": false,
-        "import": true,
-        "targetId": "f0e4-d14c-dc08-2d6c",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "465d-bc89-65fd-4e4f", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
-      {
         "name": "Dreadlord on Black Dragon",
         "id": "81b4-658b-373b-46e6",
         "hidden": false,
@@ -476,52 +405,6 @@
         ]
       },
       {"name": "Dreadspears", "id": "41b3-8eba-add4-4a3a", "hidden": false, "import": true, "targetId": "1fe2-e813-78a7-05b3", "type": "selectionEntry"},
-      {
-        "name": "Drolf Ironhead, the Grizzled Explorer",
-        "id": "476b-4532-af3b-4ca0",
-        "hidden": false,
-        "import": true,
-        "targetId": "a3e5-a681-18ca-77c2",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "4a2b-6825-00e4-48a1", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
-      {
-        "name": "Edmark Valoran, the Manticore Knight",
-        "id": "0ff3-466a-c512-4dcf",
-        "hidden": false,
-        "import": true,
-        "targetId": "d928-e79c-32e5-d1dc",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "ab61-ddb5-4242-4d1d", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
       {
         "name": "Erasmus Zonn, the Enlightened One",
         "id": "32b9-8300-a256-41c1",
@@ -577,22 +460,6 @@
         "hidden": false,
         "import": true,
         "targetId": "bfb1-ca06-dda8-0afc",
-        "type": "selectionEntry"
-      },
-      {
-        "name": "Freeguild Command Corps Auxiliaries",
-        "id": "2a80-3190-a492-4aa5",
-        "hidden": false,
-        "import": true,
-        "targetId": "997c-ef2d-7684-68ba",
-        "type": "selectionEntry"
-      },
-      {
-        "name": "Freeguild Command Corps Whisperblade",
-        "id": "230c-fb1d-95ab-46b6",
-        "hidden": false,
-        "import": true,
-        "targetId": "3dae-513f-b928-e726",
         "type": "selectionEntry"
       },
       {"name": "Freeguild Fusiliers", "id": "916a-b830-5c9b-44ed", "hidden": false, "import": true, "targetId": "c9d8-a1d1-617b-1899", "type": "selectionEntry"},
@@ -692,29 +559,6 @@
         ]
       },
       {"name": "Gate Gargants", "id": "6f5b-594f-d72c-46a4", "hidden": false, "import": true, "targetId": "7a94-6ed6-4d6b-d83d", "type": "selectionEntry"},
-      {
-        "name": "Grombrindal, The White Dwarf",
-        "id": "a266-5c85-8dcb-4ca0",
-        "hidden": false,
-        "import": true,
-        "targetId": "7756-1025-b3b5-8aeb",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "97a1-23b9-bafa-4e9d", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
       {"name": "Gyrobomber", "id": "30ce-ed6e-d7af-4e8f", "hidden": false, "import": true, "targetId": "e118-418c-e455-2e4d", "type": "selectionEntry"},
       {"name": "Gyrocopter", "id": "17fd-e3e6-30d2-4ad4", "hidden": false, "import": true, "targetId": "171a-dd6e-c7f3-3439", "type": "selectionEntry"},
       {"name": "Hammerers", "id": "a5ff-cd91-20a1-46e7", "hidden": false, "import": true, "targetId": "442e-a846-db0c-4d76", "type": "selectionEntry"},
@@ -742,55 +586,9 @@
           }
         ]
       },
-      {
-        "name": "Inara Sion, the Cleansing Blade",
-        "id": "4152-9c80-33d5-4a6d",
-        "hidden": false,
-        "import": true,
-        "targetId": "b179-91ec-5380-98cd",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "8b98-b5f3-0835-47c3", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
       {"name": "Ironbreakers", "id": "42c2-a803-4cc4-4783", "hidden": false, "import": true, "targetId": "df47-093c-d7ff-58b4", "type": "selectionEntry"},
       {"name": "Irondrakes", "id": "9c7c-9b47-91ea-45bb", "hidden": false, "import": true, "targetId": "69c5-ac3e-2c4c-b10c", "type": "selectionEntry"},
       {"name": "Ironweld Great Cannon", "id": "2622-fa11-3bd2-4cb2", "hidden": false, "import": true, "targetId": "f3e5-afb8-9b66-42e6", "type": "selectionEntry"},
-      {
-        "name": "Jacobus Vyne, the Jade Wizard",
-        "id": "6d80-81fb-24d1-41d3",
-        "hidden": false,
-        "import": true,
-        "targetId": "3195-bfe8-c568-30fd",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "ee51-0668-59c1-4e5b", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
       {
         "name": "Jorvan Kreel, Heir of the Kraken",
         "id": "3c84-f6a8-861b-40a7",
@@ -1080,7 +878,6 @@
           }
         ]
       },
-      {"name": "Toll's Companions", "id": "10b3-4711-8a6b-47b4", "hidden": false, "import": true, "targetId": "ce1b-696b-79a7-7a9a", "type": "selectionEntry"},
       {"name": "War Hydra", "id": "6b3c-8d18-9260-40ea", "hidden": false, "import": true, "targetId": "0fc7-695e-7e37-461b", "type": "selectionEntry"},
       {
         "name": "Warden King",
@@ -1105,136 +902,9 @@
           }
         ]
       },
-      {"name": "Wildercorps Hunters", "id": "ad06-c122-3fa3-4b41", "hidden": false, "import": true, "targetId": "2951-cc92-bdbe-27dc", "type": "selectionEntry"},
-      {"name": "Wisper", "id": "37fd-7bfb-68db-4ff7", "hidden": false, "import": true, "targetId": "464a-8a86-ff52-6688", "type": "selectionEntry"}
+      {"name": "Wildercorps Hunters", "id": "ad06-c122-3fa3-4b41", "hidden": false, "import": true, "targetId": "2951-cc92-bdbe-27dc", "type": "selectionEntry"}
     ],
     "sharedSelectionEntries": [
-      {
-        "name": "Battle Traits: Allies of the Free Cities",
-        "id": "777d-2643-4385-a61c",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "65ea-07e2-5805-3e1e",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "profiles": [
-          {
-            "name": "FORM UP, ALLIES!",
-            "id": "31df-a44b-0afd-8617",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Start of Battle Round - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly ALLIES OF THE FREE CITIES unit to use this ability, then pick 2 other visible friendly ALLIES OF THE FREE CITIES units wholly within 12\" of it to be the targets.\n\nThe unit using this ability and the targets:\ncannot be under orders.\nmust each be a different unit type.",
-                "typeId": "e0c8-881c-1dbe-1cd6"
-              },
-              {
-                "name": "Effect",
-                "$text": "For the rest of the battle round, the unit using this ability and the targets are under orders.\n\nDesigner's Note: 'Unit type' refers to the name of the warscroll (<a href=\"/aos4/the-rules/the-core-rules/#War",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "FORCES OF ORDER",
-            "id": "af01-1bcf-e1ad-9261",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "While 3 friendly ALLIES OF THE FREE CITIES units are wholly within 12\" of each other and 1 of those units has the AELF keyword, 1 of those units has the DUARDIN keyword and 1 of those units has the SIGMARITE keyword:\nThose units have <span class=\"kwb",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Spell Lore (Allies of the Free Cities)",
-        "id": "e587-69ae-e1ed-c051",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "THESE REALMS ARE OURS",
-            "id": "5331-4e36-3b3b-d1b6",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly ALLIES OF THE FREE CITIES WIZARD to cast this spell, pick an objective within 18\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {
-                "name": "Effect",
-                "$text": "For the rest of the turn, melee weapons used by friendly ALLIES OF THE FREE CITIES units have Charge (+1 Damage) for attacks that target enemy units that are contesting the target objective.",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Prayer Lore (Allies of the Free Cities)",
-        "id": "6717-b791-bb86-38c7",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "DIVINE MANDATE",
-            "id": "bdef-6e88-25d9-5e6f",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "5", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly ALLIES OF THE FREE CITIES PRIEST to chant this prayer, pick a visible friendly ALLIES OF THE FREE CITIES unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "If the chanting roll was 10+, you can pick another eligible unit to be a second target. Until the start of your next turn, enemy units have a maximum control score of 1 while they are <a href=\"/aos4/the-rul",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          }
-        ]
-      },
       {
         "name": "Spell Lore",
         "id": "wrap-0fa7-aef9-ee99-faf9",
@@ -1297,6 +967,66 @@
         ]
       },
       {
+        "name": "Battle Traits: Allies of the Free Cities",
+        "id": "777d-2643-4385-a61c",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "65ea-07e2-5805-3e1e",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "FORM UP, ALLIES!",
+            "id": "31df-a44b-0afd-8617",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Start of Battle Round - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly ALLIES OF THE FREE CITIES unit to use this ability, then pick 2 other visible friendly ALLIES OF THE FREE CITIES units wholly within 12\" of it to be the targets.\n\nThe unit using this ability and the targets:\ncannot be under orders.\nmust each be a different unit type.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the battle round, the unit using this ability and the targets are under orders.\n\nDesigner's Note: 'Unit type' refers to the name of the warscroll (<a href=\"/aos4/the-rules/the-core-rules/#War",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "FORCES OF ORDER",
+            "id": "af01-1bcf-e1ad-9261",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While 3 friendly ALLIES OF THE FREE CITIES units are wholly within 12\" of each other and 1 of those units has the AELF keyword, 1 of those units has the DUARDIN keyword and 1 of those units has the SIGMARITE keyword:\nThose units have <span class=\"kwb",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
         "name": "Prayer Lore",
         "id": "wrap-e3d5-6627-c0f7-3670",
         "collective": false,
@@ -1353,6 +1083,72 @@
                 "targetId": "6717-b791-bb86-38c7",
                 "type": "selectionEntry"
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayer Lore (Allies of the Free Cities)",
+        "id": "6717-b791-bb86-38c7",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "DIVINE MANDATE",
+            "id": "bdef-6e88-25d9-5e6f",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "5", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly ALLIES OF THE FREE CITIES PRIEST to chant this prayer, pick a visible friendly ALLIES OF THE FREE CITIES unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the chanting roll was 10+, you can pick another eligible unit to be a second target. Until the start of your next turn, enemy units have a maximum control score of 1 while they are <a href=\"/aos4/the-rul",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore (Allies of the Free Cities)",
+        "id": "e587-69ae-e1ed-c051",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "THESE REALMS ARE OURS",
+            "id": "5331-4e36-3b3b-d1b6",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly ALLIES OF THE FREE CITIES WIZARD to cast this spell, pick an objective within 18\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, melee weapons used by friendly ALLIES OF THE FREE CITIES units have Charge (+1 Damage) for attacks that target enemy units that are contesting the target objective.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
             ]
           }
         ]

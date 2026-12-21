@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "1356-11ad-2700-47d3", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -32,31 +32,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "c7be-73e0-a375-4866", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "84b2-c7af-b1a8-476d", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "a12d-413c-93ef-45d8", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "1ce0-9c7f-f293-421f", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "a943-f2fb-c7c5-4100", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "cd09-3aca-991c-4b3d", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "2d25-668a-b9ea-4f5e",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "2ff2-ecf1-9b21-45f2", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "13ec-5aab-f88e-4e6d", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "10f1-614c-39b1-44e8", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "1c79-1940-f79e-4d92", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "b547-3dae-0a94-4482", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "495c-09bb-4a9e-4069", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "1b38-99b8-7c8a-48fe", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "a59e-c5b2-d6ea-4d09", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "352b-97a6-e8d1-438f", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "97b8-7095-33d9-4976", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "b0e4-99cd-e0ef-48aa", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "dc76-c39d-896d-47e5", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {
         "name": "Awlrach the Drowner",
         "id": "9dfd-527d-8afd-4a01",
@@ -297,7 +272,6 @@
           }
         ]
       },
-      {"name": "Mortalis Terminexus", "id": "d2d7-bcc1-3826-4c39", "hidden": false, "import": true, "targetId": "b602-e49e-4fed-5390", "type": "selectionEntry"},
       {"name": "Myrmourn Banshees", "id": "e14f-ed2f-0bee-425c", "hidden": false, "import": true, "targetId": "0744-4849-bd34-947f", "type": "selectionEntry"},
       {
         "name": "Nagash, Supreme Lord of the Undead",
@@ -417,7 +391,6 @@
           }
         ]
       },
-      {"name": "Shyish Reaper", "id": "1427-2beb-9f11-4982", "hidden": false, "import": true, "targetId": "a600-b6ec-86d7-84ac", "type": "selectionEntry"},
       {"name": "Spirit Hosts", "id": "627a-7965-4bea-45c6", "hidden": false, "import": true, "targetId": "f92a-473f-0cae-e126", "type": "selectionEntry"},
       {
         "name": "Spirit Torment",
@@ -466,10 +439,70 @@
             "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
           }
         ]
-      },
-      {"name": "Vault of Souls", "id": "e01e-9946-7bae-401b", "hidden": false, "import": true, "targetId": "5bd1-e994-abcc-7933", "type": "selectionEntry"}
+      }
     ],
     "sharedSelectionEntries": [
+      {
+        "name": "Spell Lore",
+        "id": "wrap-c9bb-32dd-9fea-841b",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "5dd0-5cf5-3490-befe",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "2989-c590-6f9a-ef73",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Spell Lore",
+            "id": "d84d-b35d-deff-f404",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "c953-50cb-9605-1565",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Spell Lore (Legions of Nagash [LEGENDS])",
+                "id": "dc74-be6d-c715-3379",
+                "hidden": false,
+                "import": true,
+                "targetId": "dfba-6392-47af-9b37",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
       {
         "name": "Battle Traits: Legions of Nagash [LEGENDS]",
         "id": "809b-f0cf-0dec-c693",
@@ -719,67 +752,6 @@
                 "typeId": "bdf4-d96d-2474-ebf6"
               },
               {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Spell Lore",
-        "id": "wrap-c9bb-32dd-9fea-841b",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "5dd0-5cf5-3490-befe",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "2989-c590-6f9a-ef73",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Spell Lore",
-            "id": "d84d-b35d-deff-f404",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "c953-50cb-9605-1565",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Spell Lore (Legions of Nagash [LEGENDS])",
-                "id": "dc74-be6d-c715-3379",
-                "hidden": false,
-                "import": true,
-                "targetId": "dfba-6392-47af-9b37",
-                "type": "selectionEntry"
-              }
             ]
           }
         ]

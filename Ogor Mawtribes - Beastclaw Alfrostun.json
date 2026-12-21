@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "3e88-3ac0-9114-8f9d", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -31,31 +31,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "888d-b56f-aea1-3369", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "34ff-276f-3e23-40cf", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "3d52-c0e0-6eb1-494a", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "661c-360b-aa6b-48f2", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "63d0-0559-debe-415d", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "40d8-70d9-5f27-40a9", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "bc32-176a-5349-43b9",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "44ca-5f23-26e6-4210", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "7496-726c-9e49-4353", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "f6af-8899-bec7-49d7", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "e892-667d-705f-4062", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "34ac-780a-6212-400d", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "223d-8a79-c706-432e", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "0d3d-b3c6-3c94-4f10", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "3211-8e02-5121-4344", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "6693-170a-4cd6-4987", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "d7d1-2537-36fc-47ab", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "1cb5-3460-146d-43b7", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "21da-f470-24eb-4112", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {
         "name": "Bloodpelt Hunter",
         "id": "152b-90f7-b0d3-45db",
@@ -658,6 +633,67 @@
         ]
       },
       {
+        "name": "Prayer Lore",
+        "id": "wrap-c9f7-a814-63d8-5a3e",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "75c1-e6c0-a81a-3218",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "49d5-d386-dcb4-968b",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Prayer Lore",
+            "id": "3348-e434-363e-e9b5",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "f25e-fa92-fbb6-7d30",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Prayer Lore (Beastclaw Alfrostun)",
+                "id": "708c-ad3b-575f-c567",
+                "hidden": false,
+                "import": true,
+                "targetId": "0040-0663-5791-03bc",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "Prayer Lore (Beastclaw Alfrostun)",
         "id": "0040-0663-5791-03bc",
         "collective": false,
@@ -730,67 +766,6 @@
                 "typeId": "ff66-127a-d002-21e4"
               },
               {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Prayer Lore",
-        "id": "wrap-c9f7-a814-63d8-5a3e",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "75c1-e6c0-a81a-3218",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "49d5-d386-dcb4-968b",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Prayer Lore",
-            "id": "3348-e434-363e-e9b5",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "f25e-fa92-fbb6-7d30",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Prayer Lore (Beastclaw Alfrostun)",
-                "id": "708c-ad3b-575f-c567",
-                "hidden": false,
-                "import": true,
-                "targetId": "0040-0663-5791-03bc",
-                "type": "selectionEntry"
-              }
             ]
           }
         ]

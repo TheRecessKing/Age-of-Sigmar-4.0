@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "d26e-6887-532d-36da", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -40,32 +40,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "f375-8f4e-1a65-33be", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "4761-02cc-7a88-4a00", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "7fe3-7a1c-d62d-4437", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "fc2d-433d-12d3-4b44", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "0ef5-c4ea-0122-485c", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "2ee9-3fe0-cd53-4c5e", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "41b7-3e84-abbd-4745",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "a877-10c2-5c61-496d", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "4702-f49d-d76a-457e", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "ea47-ee4f-652c-4a0f", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "82c2-0bf2-420d-4fab", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "f325-92e7-1ea5-4411", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "455f-94ec-40c3-4ad9", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "d237-48c8-bb29-4640", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "9627-9e84-eacd-402f", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "d528-521a-5b25-42da", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "47a5-b045-d7a3-4968", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "179b-ddb2-0253-4bd7", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "79d4-16a8-54a1-4c2d", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
-      {"name": "Abyssal Tendril", "id": "6ea6-a748-27f5-4169", "hidden": false, "import": true, "targetId": "4d81-a98f-310d-3327", "type": "selectionEntry"},
       {"name": "Akhelian Allopex", "id": "95d1-610a-4654-4c3b", "hidden": false, "import": true, "targetId": "54f4-0686-2087-cabc", "type": "selectionEntry"},
       {"name": "Akhelian Ishlaen Guard", "id": "a5bf-c1c2-c371-41fc", "hidden": false, "import": true, "targetId": "4757-3e59-e36f-b10b", "type": "selectionEntry"},
       {
@@ -211,7 +185,6 @@
           }
         ]
       },
-      {"name": "Incarnate of the Deep", "id": "04c1-0e64-a57f-4d61", "hidden": false, "import": true, "targetId": "14e2-2862-a197-9738", "type": "selectionEntry"},
       {
         "name": "Isharann Soulrender",
         "id": "756d-066c-1006-47cf",
@@ -417,6 +390,128 @@
     ],
     "sharedSelectionEntries": [
       {
+        "name": "Manifestation Lore",
+        "id": "wrap-f33b-17b1-ee53-6335",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "2e4c-15d7-220d-6097",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "0b8e-a3d3-d503-c192",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Manifestation Lore",
+            "id": "4537-5e49-d108-d710",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "fd10-b0d0-9a49-ba50",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Manifestation Lore (Wardens of the Chorrileum)",
+                "id": "8312-c3b2-5f19-0581",
+                "hidden": false,
+                "import": true,
+                "targetId": "662c-4f2b-99a2-66b2",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-fd6d-b623-1fbe-d924",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "ddff-63a9-909f-8682",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "f3f5-f668-e3ad-e2d6",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Spell Lore",
+            "id": "15c7-ccba-e4ef-e681",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "b72d-a4cf-07f5-a1ea",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Spell Lore (Wardens of the Chorrileum)",
+                "id": "b8a0-3f46-27db-eacd",
+                "hidden": false,
+                "import": true,
+                "targetId": "4af9-f963-1be4-d7f5",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "Battle Traits: Wardens of the Chorrileum",
         "id": "ebf6-bae2-511e-32e5",
         "collective": false,
@@ -594,128 +689,6 @@
                 "typeId": "bdf4-d96d-2474-ebf6"
               },
               {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Manifestation Lore",
-        "id": "wrap-f33b-17b1-ee53-6335",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "2e4c-15d7-220d-6097",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "0b8e-a3d3-d503-c192",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Manifestation Lore",
-            "id": "4537-5e49-d108-d710",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "fd10-b0d0-9a49-ba50",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Manifestation Lore (Wardens of the Chorrileum)",
-                "id": "8312-c3b2-5f19-0581",
-                "hidden": false,
-                "import": true,
-                "targetId": "662c-4f2b-99a2-66b2",
-                "type": "selectionEntry"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Spell Lore",
-        "id": "wrap-fd6d-b623-1fbe-d924",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "ddff-63a9-909f-8682",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "f3f5-f668-e3ad-e2d6",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Spell Lore",
-            "id": "15c7-ccba-e4ef-e681",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "b72d-a4cf-07f5-a1ea",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Spell Lore (Wardens of the Chorrileum)",
-                "id": "b8a0-3f46-27db-eacd",
-                "hidden": false,
-                "import": true,
-                "targetId": "4af9-f963-1be4-d7f5",
-                "type": "selectionEntry"
-              }
             ]
           }
         ]

@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 9,
+    "revision": 11,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "86b9-a72e-dc22-a1cb", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -61,31 +61,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "fde3-338d-ed05-507e", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "63c9-69cc-d2a1-4fe4", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "2c14-f2c3-37aa-4062", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "c9fc-0a88-0975-4a31", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "a81f-60db-0f89-42b0", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "b532-b64b-4bc9-4627", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "93ee-1cec-bded-4437",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "8230-1ad2-7bf7-4d2a", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "cdc4-5ea6-2505-4b43", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "045c-7c9e-99b4-4672", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "0741-e191-937f-41fe", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "8e54-f429-2fa3-4091", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "9ef0-dc64-94ee-4842", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "0ed0-1dbc-38e5-40a8", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "1ae3-d442-026b-4198", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "c2f8-ea61-7317-436e", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "01a3-155a-9f79-4fdc", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "bff0-a901-938e-4c10", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "2cc8-cb58-469f-4233", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {"name": "Hedkrakka's Madmob", "id": "23c0-ffc6-2b3f-4ead", "hidden": false, "import": true, "targetId": "52ef-9b76-a008-be48", "type": "selectionEntry"},
       {
         "name": "Kragnos, the End of Empires",
@@ -210,350 +185,6 @@
       }
     ],
     "sharedSelectionEntries": [
-      {
-        "name": "Battle Traits: Bonesplitterz",
-        "id": "3177-87d9-9bc3-e157",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "58ea-655a-e654-1955",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "profiles": [
-          {
-            "name": "SPRING THE TRAP",
-            "id": "f18f-1865-c45f-9dc4",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {"name": "Effect", "$text": "Add 1 to wound rolls for friendly BONESPLITTERZ units that charged in the same turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "TAKE DA BAIT",
-            "id": "9094-7e4e-5cf9-0d73",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Battle, Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick up to 3 friendly BONESPLITTERZ units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "For the rest of the battle, add 1 to the Attacks characteristic of each target's melee weapons while it is in combat with an enemy unit that charged in the same turn, and so long as the target has not charged during the battle.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "BONESPLITTERZ WAAAGH!",
-            "id": "46ad-a6e5-26df-4a5b",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Battle (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick each friendly BONESPLITTERZ WIZARD and BONESPLITTERZ PRIEST to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Add 1 to the power level of each target for the rest of the turn. In addition, friendly BONESPLITTERZ units have WARD (5+) for the rest of the turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "Waaagh!", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          },
-          {
-            "name": "MONSTER HUNTERS",
-            "id": "143c-5671-8e80-1fb3",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick a friendly BONESPLITTERZ unit in combat with an enemy MONSTER to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "For the rest of the turn, add 1 to wound rolls for the target's combat attacks and add 1 to save rolls for the target.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Brutal Rukk",
-        "id": "6a09-295c-8897-a66a",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "TIRELESS TRACKERS",
-            "id": "3dad-964b-1405-d498",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Battle, Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Half the friendly non-HERO BONESPLITTERZ INFANTRY units on the battlefield (rounding up) can immediately use the 'Normal Move' ability as if it were your movement phase.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Kunnin' Rukk",
-        "id": "5d36-0fd9-701a-2da5",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "SQUINT-EYE TAKTIKS",
-            "id": "886c-2253-227e-366c",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "Pick an enemy unit on the battlefield to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "For the rest of the turn, hit rolls for shooting attacks made by friendly Savage Orruk Arrowboys units that target the target unit score critical hits on unmodified hit rolls of 5+.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Snaga Rukk",
-        "id": "05b5-c256-ca0e-abb2",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "WE'Z DA BEASTIEST",
-            "id": "d488-3015-cf01-b6fd",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {"name": "Effect", "$text": "Friendly BONESPLITTERZ CAVALRY units have Anti-charge (+1 Rend).", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Kop Rukk",
-        "id": "33a5-d452-ff4c-335a",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "REALM-CHOMPERS",
-            "id": "636e-ba9d-b3de-2875",
-            "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Effect",
-                "$text": "Ward rolls cannot be made for enemy units while they are within the combat range of any friendly BONESPLITTERZ HEROES.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Lore of the Savage Beast",
-        "id": "565b-60bf-23e7-fb82",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "GLOWY GREEN FRENZY",
-            "id": "2c3f-fad3-254f-d5b2",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {
-                "name": "Effect",
-                "$text": "Add 1 to the Rend characteristic of the target's melee weapons until the start of your next turn, including Companion weapons.",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          },
-          {
-            "name": "FISTS OF GORK",
-            "id": "bc2b-d547-f619-afb6",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {
-                "name": "Effect",
-                "$text": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          },
-          {
-            "name": "GORKAMORKA'S WAR CRY",
-            "id": "3d6d-d4a9-f855-2e16",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {
-                "name": "Effect",
-                "$text": "Until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Prayers of the Living Wilds",
-        "id": "bef5-503d-65cb-2f22",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "BASHDOKK DANCE",
-            "id": "240a-070a-0390-5bce",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer, pick a visible friendly BONESPLITTERZ unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "Add 1 to charge rolls and run rolls for the target for the rest of the turn. If the chanting roll was 7+, in addition, for the rest of the turn, the target can use CHARGE abilities even if it used a RUN or RETREAT ability in the same turn.",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          },
-          {
-            "name": "GRIMDOKK DANCE",
-            "id": "806b-68bf-5f8d-f4ff",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer, pick a visible friendly BONESPLITTERZ unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "Heal (3) the target unit or return a number of slain models to it with a combined Health characteristic of up to 3. If the chanting roll for this prayer was 9+, instead, Heal (6) the target unit or return a number of slain models to it with a combined Health characteristic of up to 6.",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          },
-          {
-            "name": "WEIRDOKK DANCE",
-            "id": "23a8-a335-5da5-3210",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "5", "typeId": "a9aa-7e09-a5ed-c284"},
-              {"name": "Declare", "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer. Then make a chanting roll of D6.", "typeId": "58e3-fa3d-daae-4574"},
-              {
-                "name": "Effect",
-                "$text": "Subtract 1 from chanting rolls and casting rolls for enemy PRIESTS and WIZARDS while they are within 18\" of the chanter until the start of your next turn.\n\nIn addition, if the chanting roll was 11+, enemy Priests within 18\" of the chanter each lose D6 ritual points and enemy WIZARDS cannot use UNBIND abilities while they are within 18\" of the chanter until the start of your next turn.",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          }
-        ]
-      },
       {
         "name": "Battle Formation",
         "id": "wrap-aad4-f3a9-2c9c-e9e6",
@@ -725,6 +356,253 @@
         ]
       },
       {
+        "name": "Battle Traits: Bonesplitterz",
+        "id": "3177-87d9-9bc3-e157",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "58ea-655a-e654-1955",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "profiles": [
+          {
+            "name": "SPRING THE TRAP",
+            "id": "f18f-1865-c45f-9dc4",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Add 1 to wound rolls for friendly BONESPLITTERZ units that charged in the same turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "TAKE DA BAIT",
+            "id": "9094-7e4e-5cf9-0d73",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick up to 3 friendly BONESPLITTERZ units to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the battle, add 1 to the Attacks characteristic of each target's melee weapons while it is in combat with an enemy unit that charged in the same turn, and so long as the target has not charged during the battle.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "BONESPLITTERZ WAAAGH!",
+            "id": "46ad-a6e5-26df-4a5b",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle (Army), Your Hero Phase - Hero Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick each friendly BONESPLITTERZ WIZARD and BONESPLITTERZ PRIEST to be the targets.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Add 1 to the power level of each target for the rest of the turn. In addition, friendly BONESPLITTERZ units have WARD (5+) for the rest of the turn.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "Waaagh!", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          },
+          {
+            "name": "MONSTER HUNTERS",
+            "id": "143c-5671-8e80-1fb3",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Charge Phase - Charge Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick a friendly BONESPLITTERZ unit in combat with an enemy MONSTER to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, add 1 to wound rolls for the target's combat attacks and add 1 to save rolls for the target.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Brutal Rukk",
+        "id": "6a09-295c-8897-a66a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "TIRELESS TRACKERS",
+            "id": "3dad-964b-1405-d498",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Battle, Deployment Phase - Start of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Half the friendly non-HERO BONESPLITTERZ INFANTRY units on the battlefield (rounding up) can immediately use the 'Normal Move' ability as if it were your movement phase.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kop Rukk",
+        "id": "33a5-d452-ff4c-335a",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "REALM-CHOMPERS",
+            "id": "636e-ba9d-b3de-2875",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Ward rolls cannot be made for enemy units while they are within the combat range of any friendly BONESPLITTERZ HEROES.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kunnin' Rukk",
+        "id": "5d36-0fd9-701a-2da5",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "SQUINT-EYE TAKTIKS",
+            "id": "886c-2253-227e-366c",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Shooting Phase - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an enemy unit on the battlefield to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "For the rest of the turn, hit rolls for shooting attacks made by friendly Savage Orruk Arrowboys units that target the target unit score critical hits on unmodified hit rolls of 5+.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lore of the Savage Beast",
+        "id": "565b-60bf-23e7-fb82",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "GLOWY GREEN FRENZY",
+            "id": "2c3f-fad3-254f-d5b2",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible friendly unit wholly within 12\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Add 1 to the Rend characteristic of the target's melee weapons until the start of your next turn, including Companion weapons.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "FISTS OF GORK",
+            "id": "bc2b-d547-f619-afb6",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "GORKAMORKA'S WAR CRY",
+            "id": "3d6d-d4a9-f855-2e16",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ WIZARD to cast this spell, pick a visible enemy unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, subtract 1 from the number of dice rolled when making charge rolls for the target, to a minimum of 1.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          }
+        ]
+      },
+      {
         "name": "Prayer Lore",
         "id": "wrap-94d2-1241-03bd-8cc0",
         "collective": false,
@@ -781,6 +659,103 @@
                 "targetId": "bef5-503d-65cb-2f22",
                 "type": "selectionEntry"
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayers of the Living Wilds",
+        "id": "bef5-503d-65cb-2f22",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "BASHDOKK DANCE",
+            "id": "240a-070a-0390-5bce",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer, pick a visible friendly BONESPLITTERZ unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "Add 1 to charge rolls and run rolls for the target for the rest of the turn. If the chanting roll was 7+, in addition, for the rest of the turn, the target can use CHARGE abilities even if it used a RUN or RETREAT ability in the same turn.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "GRIMDOKK DANCE",
+            "id": "806b-68bf-5f8d-f4ff",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "4", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer, pick a visible friendly BONESPLITTERZ unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "Heal (3) the target unit or return a number of slain models to it with a combined Health characteristic of up to 3. If the chanting roll for this prayer was 9+, instead, Heal (6) the target unit or return a number of slain models to it with a combined Health characteristic of up to 6.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          },
+          {
+            "name": "WEIRDOKK DANCE",
+            "id": "23a8-a335-5da5-3210",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "5", "typeId": "a9aa-7e09-a5ed-c284"},
+              {"name": "Declare", "$text": "Pick a friendly BONESPLITTERZ PRIEST to chant this prayer. Then make a chanting roll of D6.", "typeId": "58e3-fa3d-daae-4574"},
+              {
+                "name": "Effect",
+                "$text": "Subtract 1 from chanting rolls and casting rolls for enemy PRIESTS and WIZARDS while they are within 18\" of the chanter until the start of your next turn.\n\nIn addition, if the chanting roll was 11+, enemy Priests within 18\" of the chanter each lose D6 ritual points and enemy WIZARDS cannot use UNBIND abilities while they are within 18\" of the chanter until the start of your next turn.",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Snaga Rukk",
+        "id": "05b5-c256-ca0e-abb2",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "WE'Z DA BEASTIEST",
+            "id": "d488-3015-cf01-b6fd",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Effect", "$text": "Friendly BONESPLITTERZ CAVALRY units have Anti-charge (+1 Rend).", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           }
         ]

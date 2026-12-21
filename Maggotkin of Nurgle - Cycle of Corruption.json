@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "7db0-41d0-c09c-b5c8", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -40,31 +40,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "5a45-3dc4-6958-e0e2", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "723b-50c7-abdd-4904", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "5877-bdbe-d8e8-42c1", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "1a06-ab3d-5620-408b", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "b775-1660-9546-496a", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "cf08-2a6f-bba9-44e0", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "c38d-2b6b-d558-44c4",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "1480-af6b-779d-462c", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "4754-0683-f486-4cdb", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "5825-9188-b241-4c37", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "1e84-9350-02cd-4f8c", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "6275-c6c9-54e1-4f7f", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "22ed-8b03-8c0d-41ff", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "b389-20cc-f272-419e", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "c243-18b2-2ae9-4bf0", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "269d-6bec-bc64-4615", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "eebb-58e2-8270-4bc3", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "64a3-fd03-a780-4b02", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "f0c1-2c2b-8a02-4d24", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {"name": "Beast of Nurgle", "id": "beff-7960-de3d-4ab0", "hidden": false, "import": true, "targetId": "f083-765e-4904-0d76", "type": "selectionEntry"},
       {
         "name": "Belga the Cystwitch",
@@ -658,6 +633,67 @@
     ],
     "sharedSelectionEntries": [
       {
+        "name": "Spell Lore",
+        "id": "wrap-afc4-cfbf-2353-1dfe",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "5997-6173-012c-cd9d",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "015f-024d-cb5c-761b",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Spell Lore",
+            "id": "58b6-20eb-90de-8038",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "2c75-eb29-377f-4d2c",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Spell Lore (Cycle of Corruption)",
+                "id": "1747-4a73-c2f5-b77f",
+                "hidden": false,
+                "import": true,
+                "targetId": "9fe8-7a13-a2c3-ab24",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "Battle Traits: Cycle of Corruption",
         "id": "fbc8-743e-7164-0fb6",
         "collective": false,
@@ -800,74 +836,62 @@
         ]
       },
       {
-        "name": "Spell Lore (Cycle of Corruption)",
-        "id": "9fe8-7a13-a2c3-ab24",
+        "name": "Prayer Lore",
+        "id": "wrap-e52e-82d5-bd9d-b817",
         "collective": false,
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
+        "constraints": [
           {
-            "name": "EPIDERMAL CRUSTITIS",
-            "id": "d72e-92be-846f-58b5",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {"name": "Declare", "$text": "Pick a friendly CYCLE OF CORRUPTION WIZARD to cast this spell, then make a casting roll of 2D6.", "typeId": "2cec-272a-3f3b-8090"},
-              {
-                "name": "Effect",
-                "$text": "Until the start of your next turn, subtract 1 from the Damage characteristic of melee weapons used for attacks that target the caster.",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
-            ]
+            "id": "0b4e-dbdc-75c3-a4cb",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
           },
           {
-            "name": "RANK AND VILE",
-            "id": "2f79-8ad5-7277-7fda",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly CYCLE OF CORRUPTION WIZARD to cast this spell, pick a visible enemy INFANTRY unit within 18\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {
-                "name": "Effect",
-                "$text": "Until the start of your next turn, each time a model in the target unit is slain, after removing it from the battlefield, roll a dice. On a 4+, return 1 slain model to a friendly non-HERO CYCLE OF <span class",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          },
+            "id": "6b3f-b5cf-da5b-69b4",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
           {
-            "name": "SPITTLEDRAIN",
-            "id": "8ee0-097e-29b5-cdc6",
+            "name": "Prayer Lore",
+            "id": "dd10-bd28-8ba1-98e1",
+            "collective": false,
             "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+            "import": true,
+            "constraints": [
               {
-                "name": "Declare",
-                "$text": "Pick a friendly CYCLE OF CORRUPTION WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
+                "id": "8ddb-c916-dd60-756e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
               {
-                "name": "Effect",
-                "$text": "Subtract 1 from the target's Move characteristic until the start of your next turn. Then, roll a number of dice equal to the number of models in the target unit. For each 6, inflict 1 mortal damage on the target, to a maximum of 7.",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+                "name": "Prayer Lore (Cycle of Corruption)",
+                "id": "5f80-ee61-5737-f1ca",
+                "hidden": false,
+                "import": true,
+                "targetId": "87ff-fb29-7168-452e",
+                "type": "selectionEntry"
+              }
             ]
           }
         ]
@@ -950,123 +974,74 @@
         ]
       },
       {
-        "name": "Spell Lore",
-        "id": "wrap-afc4-cfbf-2353-1dfe",
+        "name": "Spell Lore (Cycle of Corruption)",
+        "id": "9fe8-7a13-a2c3-ab24",
         "collective": false,
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
           {
-            "id": "5997-6173-012c-cd9d",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "015f-024d-cb5c-761b",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Spell Lore",
-            "id": "58b6-20eb-90de-8038",
-            "collective": false,
+            "name": "EPIDERMAL CRUSTITIS",
+            "id": "d72e-92be-846f-58b5",
             "hidden": false,
-            "import": true,
-            "constraints": [
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {"name": "Declare", "$text": "Pick a friendly CYCLE OF CORRUPTION WIZARD to cast this spell, then make a casting roll of 2D6.", "typeId": "2cec-272a-3f3b-8090"},
               {
-                "id": "2c75-eb29-377f-4d2c",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Spell Lore (Cycle of Corruption)",
-                "id": "1747-4a73-c2f5-b77f",
-                "hidden": false,
-                "import": true,
-                "targetId": "9fe8-7a13-a2c3-ab24",
-                "type": "selectionEntry"
-              }
+                "name": "Effect",
+                "$text": "Until the start of your next turn, subtract 1 from the Damage characteristic of melee weapons used for attacks that target the caster.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
             ]
-          }
-        ]
-      },
-      {
-        "name": "Prayer Lore",
-        "id": "wrap-e52e-82d5-bd9d-b817",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "0b4e-dbdc-75c3-a4cb",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
           },
           {
-            "id": "6b3f-b5cf-da5b-69b4",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Prayer Lore",
-            "id": "dd10-bd28-8ba1-98e1",
-            "collective": false,
+            "name": "RANK AND VILE",
+            "id": "2f79-8ad5-7277-7fda",
             "hidden": false,
-            "import": true,
-            "constraints": [
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
               {
-                "id": "8ddb-c916-dd60-756e",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
+                "name": "Declare",
+                "$text": "Pick a friendly CYCLE OF CORRUPTION WIZARD to cast this spell, pick a visible enemy INFANTRY unit within 18\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
               {
-                "name": "Prayer Lore (Cycle of Corruption)",
-                "id": "5f80-ee61-5737-f1ca",
-                "hidden": false,
-                "import": true,
-                "targetId": "87ff-fb29-7168-452e",
-                "type": "selectionEntry"
-              }
+                "name": "Effect",
+                "$text": "Until the start of your next turn, each time a model in the target unit is slain, after removing it from the battlefield, roll a dice. On a 4+, return 1 slain model to a friendly non-HERO CYCLE OF <span class",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
+            ]
+          },
+          {
+            "name": "SPITTLEDRAIN",
+            "id": "8ee0-097e-29b5-cdc6",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "6", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly CYCLE OF CORRUPTION WIZARD to cast this spell, pick a visible enemy unit within 12\" of them to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Subtract 1 from the target's Move characteristic until the start of your next turn. Then, roll a number of dice equal to the number of models in the target unit. For each 6, inflict 1 mortal damage on the target, to a maximum of 7.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell", "typeId": "1296-6f2d-1b50-b550"}
             ]
           }
         ]

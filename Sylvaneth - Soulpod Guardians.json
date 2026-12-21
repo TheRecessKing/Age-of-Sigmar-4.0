@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "774b-0d6c-83e2-393d", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -49,31 +49,6 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Army Composition", "id": "3abe-fa63-1131-098c", "hidden": false, "primary": true, "targetId": "a063-ca88-7375-4cfe"}]
       },
-      {"name": "Aethervoid Pendulum", "id": "b010-4d11-0523-4dc6", "hidden": false, "import": true, "targetId": "3dc6-260c-030d-59b7", "type": "selectionEntry"},
-      {"name": "Chronomantic Cogs", "id": "c4f5-b826-64db-472d", "hidden": false, "import": true, "targetId": "9c89-05b6-e107-77fd", "type": "selectionEntry"},
-      {"name": "Emerald Lifeswarm", "id": "3878-e53d-7697-4e54", "hidden": false, "import": true, "targetId": "3587-8600-fcdb-463a", "type": "selectionEntry"},
-      {"name": "Geminids of Uhl-Gysh", "id": "f642-403f-07a3-4311", "hidden": false, "import": true, "targetId": "b9f6-d425-8cf7-f422", "type": "selectionEntry"},
-      {"name": "Horrorghast", "id": "7eb7-0693-39de-41ba", "hidden": false, "import": true, "targetId": "5f20-8ca2-56b1-d38e", "type": "selectionEntry"},
-      {
-        "name": "Krondspine Incarnate of Ghur",
-        "id": "a446-4da6-c62f-43d2",
-        "hidden": false,
-        "import": true,
-        "targetId": "4dd8-2bda-13bf-d356",
-        "type": "selectionEntry"
-      },
-      {"name": "Lauchon the Soulseeker", "id": "dd07-6f57-f0b3-4c93", "hidden": false, "import": true, "targetId": "9be5-e25c-7137-83a2", "type": "selectionEntry"},
-      {"name": "Malevolent Maelstrom", "id": "f352-6f69-0441-4a3c", "hidden": false, "import": true, "targetId": "4df7-71aa-f6a9-fd45", "type": "selectionEntry"},
-      {"name": "Prismatic Palisade", "id": "961c-357c-70cd-40ec", "hidden": false, "import": true, "targetId": "80a6-2d86-a576-b365", "type": "selectionEntry"},
-      {"name": "Purple Sun of Shyish", "id": "d998-d36a-13e1-457e", "hidden": false, "import": true, "targetId": "8563-73e1-9143-b5ca", "type": "selectionEntry"},
-      {"name": "Quicksilver Swords", "id": "1f49-ff63-25cd-4a60", "hidden": false, "import": true, "targetId": "a8cb-793d-4ecb-75b3", "type": "selectionEntry"},
-      {"name": "Ravenak's Gnashing Jaws", "id": "6209-b72e-d98a-4a1d", "hidden": false, "import": true, "targetId": "578e-3518-a707-9055", "type": "selectionEntry"},
-      {"name": "Shards of Valagharr", "id": "4da9-954d-d5e4-4f74", "hidden": false, "import": true, "targetId": "6fa3-73e2-a790-02b6", "type": "selectionEntry"},
-      {"name": "Soulscream Bridge", "id": "9acf-78df-1c03-4697", "hidden": false, "import": true, "targetId": "89a7-882e-bd3c-190e", "type": "selectionEntry"},
-      {"name": "Soulsnare Shackles", "id": "d862-2945-fc69-40a6", "hidden": false, "import": true, "targetId": "bc70-0a3d-9fbe-80ea", "type": "selectionEntry"},
-      {"name": "Suffocating Gravetide", "id": "12dd-181e-15fa-46a2", "hidden": false, "import": true, "targetId": "a646-346b-71f5-8fcc", "type": "selectionEntry"},
-      {"name": "The Burning Head", "id": "d9ad-40e4-1d7f-41e3", "hidden": false, "import": true, "targetId": "b6bb-ed17-b5aa-d89a", "type": "selectionEntry"},
-      {"name": "Umbral Spellportal", "id": "e9dc-60b0-33b1-4de4", "hidden": false, "import": true, "targetId": "8497-5dd0-d1b9-ae68", "type": "selectionEntry"},
       {
         "name": "Alarielle the Everqueen",
         "id": "bc5f-5d49-b784-4cc7",
@@ -191,7 +166,6 @@
           }
         ]
       },
-      {"name": "Gladewyrm", "id": "4a68-85d3-9aa9-46b2", "hidden": false, "import": true, "targetId": "fab8-75be-14c1-77fd", "type": "selectionEntry"},
       {"name": "Gossamid Archers", "id": "22ba-effc-f1d2-4347", "hidden": false, "import": true, "targetId": "40d3-efce-b04b-669f", "type": "selectionEntry"},
       {
         "name": "Grove Guardian",
@@ -201,29 +175,6 @@
         "targetId": "8686-7eda-e99a-ce68",
         "type": "selectionEntry",
         "entryLinks": [{"name": "General", "id": "7126-9f4b-2ead-4d45", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
-        "modifiers": [
-          {
-            "field": "category",
-            "type": "add",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          },
-          {
-            "field": "category",
-            "type": "set-primary",
-            "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "f497-dfa8-fe5f-2668", "shared": true, "type": "atLeast", "value": 1}]
-          }
-        ]
-      },
-      {
-        "name": "Kelthannor, the Forest Prince",
-        "id": "e53c-52c0-9253-4f87",
-        "hidden": false,
-        "import": true,
-        "targetId": "ae11-cb8c-627d-ad50",
-        "type": "selectionEntry",
-        "entryLinks": [{"name": "General", "id": "5754-04be-7781-48a0", "hidden": false, "import": true, "targetId": "gen-upg-0000-0000-0001", "type": "selectionEntry"}],
         "modifiers": [
           {
             "field": "category",
@@ -353,7 +304,6 @@
       },
       {"name": "Spite-Revenants", "id": "4a9e-1859-33b1-454b", "hidden": false, "import": true, "targetId": "ee82-3943-e297-e76a", "type": "selectionEntry"},
       {"name": "Spiterider Lancers", "id": "79ba-aed6-8d78-4a57", "hidden": false, "import": true, "targetId": "36d2-c04e-b21c-fd71", "type": "selectionEntry"},
-      {"name": "Spiteswarm Hive", "id": "1445-458b-7294-402f", "hidden": false, "import": true, "targetId": "f56c-8a6d-6120-2991", "type": "selectionEntry"},
       {
         "name": "The Lady of Vines",
         "id": "2cf2-a8fa-acea-4ebb",
@@ -403,7 +353,6 @@
           }
         ]
       },
-      {"name": "Vengeful Skullroot", "id": "ad9b-0ec0-529e-4625", "hidden": false, "import": true, "targetId": "5a97-a5dc-10c6-e71f", "type": "selectionEntry"},
       {
         "name": "Warsong Revenant",
         "id": "37b2-0628-d8af-4424",
@@ -430,6 +379,128 @@
       {"name": "Ylthari's Guardians", "id": "ad65-c39b-f753-41b3", "hidden": false, "import": true, "targetId": "4bac-4aa6-9f2e-643d", "type": "selectionEntry"}
     ],
     "sharedSelectionEntries": [
+      {
+        "name": "Manifestation Lore",
+        "id": "wrap-89fe-3bde-4c2e-4325",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "c80c-ebf4-1a03-3f32",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "2e52-691a-ed7e-8937",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Manifestation Lore",
+            "id": "cb52-4be5-e784-0521",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "fcee-7ca6-6e3a-5b07",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Manifestation Lore (Soulpod Guardians)",
+                "id": "af5e-49e1-9edb-8b3d",
+                "hidden": false,
+                "import": true,
+                "targetId": "c26e-293e-4131-dec3",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore",
+        "id": "wrap-f869-b4c2-3f94-8357",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {
+            "id": "a4d6-53f6-3b56-3ad8",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "aeda-9395-f805-c0b3",
+            "field": "selections",
+            "includeChildForces": false,
+            "includeChildSelections": true,
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Spell Lore",
+            "id": "a5c4-bf06-ddb6-a1bc",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {
+                "id": "6b33-b0b5-a29f-e3c7",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Spell Lore (Soulpod Guardians)",
+                "id": "0bed-3931-64f2-f461",
+                "hidden": false,
+                "import": true,
+                "targetId": "f4ef-d23b-12a0-a431",
+                "type": "selectionEntry"
+              }
+            ]
+          }
+        ]
+      },
       {
         "name": "Battle Traits: Soulpod Guardians",
         "id": "87af-0e72-3e31-a005",
@@ -554,194 +625,6 @@
         ]
       },
       {
-        "name": "Spell Lore (Soulpod Guardians)",
-        "id": "f4ef-d23b-12a0-a431",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "CRADLING VINES",
-            "id": "351c-f6de-68b8-912c",
-            "hidden": false,
-            "typeId": "ba40-25c1-9ba2-5b8f",
-            "typeName": "Ability (Spell)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
-              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SOULPOD GUARDIANS WIZARD to cast this spell, pick an objective within 18\" of them that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
-                "typeId": "2cec-272a-3f3b-8090"
-              },
-              {
-                "name": "Effect",
-                "$text": "Until the start of your next turn, add 5 to the control scores of friendly units while they are contesting the target objective.",
-                "typeId": "bdf4-d96d-2474-ebf6"
-              },
-              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Prayer Lore (Soulpod Guardians)",
-        "id": "b8fb-a0e9-baf5-4c71",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
-        "profiles": [
-          {
-            "name": "SONG OF VENGEANCE",
-            "id": "f94a-478f-37ac-f8ad",
-            "hidden": false,
-            "typeId": "b719-8f83-f455-9479",
-            "typeName": "Ability (Prayer)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
-              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
-              {
-                "name": "Declare",
-                "$text": "Pick a friendly SOULPOD GUARDIANS PRIEST to chant this prayer, pick a visible friendly SOULPOD GUARDIANS unit that is wholly within 12\" of them and not in combat or that is wholly within 12\" of your Soulpod Grove to be the target, then make a chanting roll of D6.",
-                "typeId": "58e3-fa3d-daae-4574"
-              },
-              {
-                "name": "Effect",
-                "$text": "If the chanting roll was 8+, you can pick another eligible unit to be a second target. The target(s) can move up to 5\" and can end that move <a href=\"/aos4/the-rules/the-core",
-                "typeId": "ff66-127a-d002-21e4"
-              },
-              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Manifestation Lore",
-        "id": "wrap-89fe-3bde-4c2e-4325",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "c80c-ebf4-1a03-3f32",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "2e52-691a-ed7e-8937",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Manifestation Lore",
-            "id": "cb52-4be5-e784-0521",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "fcee-7ca6-6e3a-5b07",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Manifestation Lore (Soulpod Guardians)",
-                "id": "af5e-49e1-9edb-8b3d",
-                "hidden": false,
-                "import": true,
-                "targetId": "c26e-293e-4131-dec3",
-                "type": "selectionEntry"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Spell Lore",
-        "id": "wrap-f869-b4c2-3f94-8357",
-        "collective": false,
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {
-            "id": "a4d6-53f6-3b56-3ad8",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
-            "id": "aeda-9395-f805-c0b3",
-            "field": "selections",
-            "includeChildForces": false,
-            "includeChildSelections": true,
-            "scope": "force",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Spell Lore",
-            "id": "a5c4-bf06-ddb6-a1bc",
-            "collective": false,
-            "hidden": false,
-            "import": true,
-            "constraints": [
-              {
-                "id": "6b33-b0b5-a29f-e3c7",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "entryLinks": [
-              {
-                "name": "Spell Lore (Soulpod Guardians)",
-                "id": "0bed-3931-64f2-f461",
-                "hidden": false,
-                "import": true,
-                "targetId": "f4ef-d23b-12a0-a431",
-                "type": "selectionEntry"
-              }
-            ]
-          }
-        ]
-      },
-      {
         "name": "Prayer Lore",
         "id": "wrap-9b12-0573-0e78-effa",
         "collective": false,
@@ -798,6 +681,72 @@
                 "targetId": "b8fb-a0e9-baf5-4c71",
                 "type": "selectionEntry"
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Prayer Lore (Soulpod Guardians)",
+        "id": "b8fb-a0e9-baf5-4c71",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "SONG OF VENGEANCE",
+            "id": "f94a-478f-37ac-f8ad",
+            "hidden": false,
+            "typeId": "b719-8f83-f455-9479",
+            "typeName": "Ability (Prayer)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "102e-64de-ea57-e889"},
+              {"name": "Chanting Value", "$text": "3", "typeId": "a9aa-7e09-a5ed-c284"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SOULPOD GUARDIANS PRIEST to chant this prayer, pick a visible friendly SOULPOD GUARDIANS unit that is wholly within 12\" of them and not in combat or that is wholly within 12\" of your Soulpod Grove to be the target, then make a chanting roll of D6.",
+                "typeId": "58e3-fa3d-daae-4574"
+              },
+              {
+                "name": "Effect",
+                "$text": "If the chanting roll was 8+, you can pick another eligible unit to be a second target. The target(s) can move up to 5\" and can end that move <a href=\"/aos4/the-rules/the-core",
+                "typeId": "ff66-127a-d002-21e4"
+              },
+              {"name": "Keywords", "$text": "Prayer, Unlimited", "typeId": "7089-05f9-08f2-a69e"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Spell Lore (Soulpod Guardians)",
+        "id": "f4ef-d23b-12a0-a431",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "CRADLING VINES",
+            "id": "351c-f6de-68b8-912c",
+            "hidden": false,
+            "typeId": "ba40-25c1-9ba2-5b8f",
+            "typeName": "Ability (Spell)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Your Hero Phase - Hero Phase", "typeId": "9010-a26d-394a-7944"},
+              {"name": "Casting Value", "$text": "7", "typeId": "7c3a-c1ec-23a5-7ad3"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly SOULPOD GUARDIANS WIZARD to cast this spell, pick an objective within 18\" of them that has not been picked to be the target of this spell this turn to be the target, then make a casting roll of 2D6.",
+                "typeId": "2cec-272a-3f3b-8090"
+              },
+              {
+                "name": "Effect",
+                "$text": "Until the start of your next turn, add 5 to the control scores of friendly units while they are contesting the target objective.",
+                "typeId": "bdf4-d96d-2474-ebf6"
+              },
+              {"name": "Keywords", "$text": "Spell, Unlimited", "typeId": "1296-6f2d-1b50-b550"}
             ]
           }
         ]
