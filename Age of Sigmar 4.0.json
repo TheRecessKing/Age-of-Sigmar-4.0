@@ -3,7 +3,7 @@
     "name": "Age of Sigmar 4.0",
     "id": "sys-d02e-06f1-7615-b586",
     "battleScribeVersion": "2.03",
-    "revision": 6,
+    "revision": 7,
     "type": "gameSystem",
     "categoryEntries": [
       {"name": "Configuration", "id": "1e79-e99a-a7eb-9519", "hidden": false},
@@ -269,8 +269,8 @@
           {
             "id": "f777-1331-f07d-e252",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "roster",
             "shared": true,
             "type": "max",
