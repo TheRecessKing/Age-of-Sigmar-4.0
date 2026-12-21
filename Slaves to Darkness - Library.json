@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 11,
+    "revision": 12,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "8920-2cf0-bf8c-a65a", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -1220,6 +1220,400 @@
               }
             ],
             "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 250}]
+          },
+          {
+            "name": "Reinforced",
+            "id": "reinf-33558163",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "reinfmax-72648381", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 250}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Chaos Chosen",
+            "id": "roster-73858257",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "selectionEntries": [
+              {
+                "name": "CHAOS CHOSEN",
+                "id": "mdl-14723675",
+                "collective": false,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "infoLinks": [{"name": "Champion", "id": "badge-98837522", "hidden": false, "targetId": "role-92382253", "type": "infoGroup"}],
+                "selectionEntries": [
+                  {
+                    "name": "Soul Splitter",
+                    "id": "wpn-05530087",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-88836390",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-31515707", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-55233552", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-77911633",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-52211402", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-09589737",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-85778665", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-00702295",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-83149090", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CHAOS CHOSEN",
+                "id": "mdl-27065667",
+                "collective": false,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "infoLinks": [{"name": "Musician", "id": "badge-70643019", "hidden": false, "targetId": "role-04880883", "type": "infoGroup"}],
+                "selectionEntries": [
+                  {
+                    "name": "Soul Splitter",
+                    "id": "wpn-51451824",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-52952952",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-89115548", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-37223114", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-72603256",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-64499226", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-49754939",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-67632468", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-90378800",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-66438462", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CHAOS CHOSEN",
+                "id": "mdl-12710571",
+                "collective": false,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "infoLinks": [{"name": "Standard Bearer", "id": "badge-23471372", "hidden": false, "targetId": "role-70599803", "type": "infoGroup"}],
+                "selectionEntries": [
+                  {
+                    "name": "Soul Splitter",
+                    "id": "wpn-29790753",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-86823286",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-61632381", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-64013512", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-13355770",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-68766701", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-00857140",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-18734669", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-33213790",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-15336261", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CHAOS CHOSEN",
+                "id": "mdl-74051410",
+                "collective": false,
+                "defaultAmount": 2,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "selectionEntries": [
+                  {
+                    "name": "Soul Splitter",
+                    "id": "wpn-73446308",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-25244793",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-77563741", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-79944872", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-51350701",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-69228230", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-70699545",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-52822016", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-04781141",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-22658670", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "BRANDS OF THE DARK GODS",
+            "id": "brands-88388571",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {"id": "bmin-70075198", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+              {"id": "bmax-28698379", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Brand of Apoplexy",
+                "id": "brand-92704091",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "brandmax-37831903", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 10}]
+              },
+              {
+                "name": "Brand of the Unaligned",
+                "id": "brand-03498895",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "brandmax-47657692", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 20}]
+              },
+              {
+                "name": "Brand of Unbreakable Bonds",
+                "id": "brand-97273945",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "brandmax-18258323", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 10}]
+              }
+            ]
+          },
+          {
+            "name": "ENSORCELLED BANNERS: SLAVES TO DARKNESS",
+            "id": "banners-03218193",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {"id": "ebmin-85712948", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+              {"id": "ebmax-08207556", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "The Banner of Rage",
+                "id": "banner-61693544",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-32195272", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Banner of Screaming Flesh",
+                "id": "banner-26034562",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-22688663", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Blasted Standard",
+                "id": "banner-72676451",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-58810051", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Dread Banner",
+                "id": "banner-07268061",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-58544836", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Eroding Icon",
+                "id": "banner-54744545",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-90389448", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              }
+            ]
           }
         ]
       },
@@ -1430,6 +1824,400 @@
               }
             ],
             "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 240}]
+          },
+          {
+            "name": "Reinforced",
+            "id": "reinf-49298057",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "reinfmax-88388275", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 240}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Chaos Knights",
+            "id": "roster-89598151",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "selectionEntries": [
+              {
+                "name": "CHAOS KNIGHTS",
+                "id": "mdl-18006648",
+                "collective": false,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "infoLinks": [{"name": "Champion", "id": "badge-04194094", "hidden": false, "targetId": "role-92382253", "type": "infoGroup"}],
+                "selectionEntries": [
+                  {
+                    "name": "Cursed Lance",
+                    "id": "wpn-26426609",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-20971327",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-55957480", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-66844877", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-43223772",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-84205373", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-55722402",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-37844873", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-35390156",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-37635813", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CHAOS KNIGHTS",
+                "id": "mdl-11074131",
+                "collective": false,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "infoLinks": [{"name": "Musician", "id": "badge-38193746", "hidden": false, "targetId": "role-04880883", "type": "infoGroup"}],
+                "selectionEntries": [
+                  {
+                    "name": "Cursed Lance",
+                    "id": "wpn-79928327",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-11144678",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-62896617", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-11004183", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-07637213",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-89759684", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-20135843",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-02258314", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-70976715",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-73222372", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CHAOS KNIGHTS",
+                "id": "mdl-58701247",
+                "collective": false,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "infoLinks": [{"name": "Standard Bearer", "id": "badge-76071536", "hidden": false, "targetId": "role-70599803", "type": "infoGroup"}],
+                "selectionEntries": [
+                  {
+                    "name": "Cursed Lance",
+                    "id": "wpn-76388521",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-55736568",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-36470182", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-50279077", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-16954317",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-34831846", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-05095929",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-87218400", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-70384757",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-88262286", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CHAOS KNIGHTS",
+                "id": "mdl-70768437",
+                "collective": false,
+                "defaultAmount": 2,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "selectionEntries": [
+                  {
+                    "name": "Cursed Lance",
+                    "id": "wpn-67889449",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-67803758",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-99675464", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-23126893", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-32007209",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-19892182", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-35140451",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-67609188", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-98930479",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-66461742", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "BRANDS OF THE DARK GODS",
+            "id": "brands-04128465",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {"id": "bmin-15854036", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+              {"id": "bmax-24965914", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Brand of Apoplexy",
+                "id": "brand-58000085",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "brandmax-99250080", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 10}]
+              },
+              {
+                "name": "Brand of the Unaligned",
+                "id": "brand-82062106",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "brandmax-23312101", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 20}]
+              },
+              {
+                "name": "Brand of Unbreakable Bonds",
+                "id": "brand-73283330",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "brandmax-64044628", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 10}]
+              }
+            ]
+          },
+          {
+            "name": "ENSORCELLED BANNERS: SLAVES TO DARKNESS",
+            "id": "banners-87478299",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {"id": "ebmin-44981762", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+              {"id": "ebmax-85918083", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "The Banner of Rage",
+                "id": "banner-81924307",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-46279404", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Banner of Screaming Flesh",
+                "id": "banner-57111502",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-43245102", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Blasted Standard",
+                "id": "banner-70941400",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-84807800", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Dread Banner",
+                "id": "banner-71206615",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-85073015", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Eroding Icon",
+                "id": "banner-23730131",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-53228403", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              }
+            ]
           }
         ]
       },
@@ -2285,6 +3073,400 @@
               }
             ],
             "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 180}]
+          },
+          {
+            "name": "Reinforced",
+            "id": "reinf-17017921",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "reinfmax-56108139", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 180}]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Chaos Warriors",
+            "id": "roster-57318015",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "selectionEntries": [
+              {
+                "name": "CHAOS WARRIORS",
+                "id": "mdl-56102962",
+                "collective": false,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "infoLinks": [{"name": "Champion", "id": "badge-63726422", "hidden": false, "targetId": "role-92382253", "type": "infoGroup"}],
+                "selectionEntries": [
+                  {
+                    "name": "Rune-etched Weapons",
+                    "id": "wpn-91748495",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-96357953",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-72718338", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-24610772", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-32559220",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-94869925", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-45057850",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-07676504", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-46054708",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-48300365", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CHAOS WARRIORS",
+                "id": "mdl-11659312",
+                "collective": false,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "infoLinks": [{"name": "Musician", "id": "badge-75056828", "hidden": false, "targetId": "role-04880883", "type": "infoGroup"}],
+                "selectionEntries": [
+                  {
+                    "name": "Rune-etched Weapons",
+                    "id": "wpn-07083281",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-71404321",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-07487003", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-94894128", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-60922611",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-78800140", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-61127635",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-43250106", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-14353051",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-32230580", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CHAOS WARRIORS",
+                "id": "mdl-58116066",
+                "collective": false,
+                "defaultAmount": 1,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "infoLinks": [{"name": "Standard Bearer", "id": "badge-61261610", "hidden": false, "targetId": "role-70599803", "type": "infoGroup"}],
+                "selectionEntries": [
+                  {
+                    "name": "Rune-etched Weapons",
+                    "id": "wpn-40782867",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-82739185",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-74695041", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-48107316", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-79604725",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-61727196", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-07896645",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-60630999", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-26174285",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-01254860", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "CHAOS WARRIORS",
+                "id": "mdl-64673569",
+                "collective": false,
+                "defaultAmount": 7,
+                "hidden": false,
+                "import": true,
+                "type": "model",
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+                "selectionEntries": [
+                  {
+                    "name": "Rune-etched Weapons",
+                    "id": "wpn-02332260",
+                    "collective": true,
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                  }
+                ],
+                "selectionEntryGroups": [
+                  {
+                    "name": "COMMAND MODELS",
+                    "id": "cmd-40050450",
+                    "collective": false,
+                    "hidden": false,
+                    "import": true,
+                    "constraints": [
+                      {"id": "cmin-70971605", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+                      {"id": "cmax-19079171", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+                    ],
+                    "selectionEntries": [
+                      {
+                        "name": "Champion",
+                        "id": "cmo-23679354",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-65011457", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Musician",
+                        "id": "cmo-98370892",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-22181964", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      },
+                      {
+                        "name": "Standard Bearer",
+                        "id": "cmo-07258334",
+                        "collective": false,
+                        "hidden": false,
+                        "import": true,
+                        "type": "upgrade",
+                        "constraints": [{"id": "cmaxo-81558103", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "BRANDS OF THE DARK GODS",
+            "id": "brands-28151671",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {"id": "bmin-11205830", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+              {"id": "bmax-52582649", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "Brand of Apoplexy",
+                "id": "brand-04084808",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "brandmax-87023404", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 10}]
+              },
+              {
+                "name": "Brand of the Unaligned",
+                "id": "brand-93290004",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "brandmax-11085425", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 20}]
+              },
+              {
+                "name": "Brand of Unbreakable Bonds",
+                "id": "brand-68879356",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "brandmax-86674777", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 10}]
+              }
+            ]
+          },
+          {
+            "name": "ENSORCELLED BANNERS: SLAVES TO DARKNESS",
+            "id": "banners-19758435",
+            "collective": false,
+            "hidden": false,
+            "import": true,
+            "constraints": [
+              {"id": "ebmin-37004501", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 0},
+              {"id": "ebmax-22059178", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "selectionEntries": [
+              {
+                "name": "The Banner of Rage",
+                "id": "banner-96971442",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-07933011", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Banner of Screaming Flesh",
+                "id": "banner-32630424",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-81591495", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Blasted Standard",
+                "id": "banner-35499838",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-28233384", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Dread Banner",
+                "id": "banner-51396925",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-62824994", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              },
+              {
+                "name": "The Eroding Icon",
+                "id": "banner-03920441",
+                "collective": false,
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [{"id": "bannermax-59812781", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}]
+              }
+            ]
           }
         ]
       },
