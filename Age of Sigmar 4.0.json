@@ -3,7 +3,7 @@
     "name": "Age of Sigmar 4.0",
     "id": "sys-d02e-06f1-7615-b586",
     "battleScribeVersion": "2.03",
-    "revision": 9,
+    "revision": 10,
     "type": "gameSystem",
     "categoryEntries": [
       {"name": "Configuration", "id": "1e79-e99a-a7eb-9519", "hidden": false},
@@ -296,6 +296,26 @@
                     "shared": true,
                     "type": "max",
                     "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "name",
+                    "type": "set",
+                    "value": "HERO",
+                    "conditions": [
+                      {
+                        "childId": "9506-9a6e-5c52-bec8",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "percentValue": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "equalTo",
+                        "value": 0
+                      }
+                    ]
                   }
                 ]
               },
