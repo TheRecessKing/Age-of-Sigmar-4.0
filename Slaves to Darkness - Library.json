@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 9,
+    "revision": 10,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "8920-2cf0-bf8c-a65a", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -87,35 +87,17 @@
             "name": "Battle Damaged",
             "id": "0930-71d2-f81f-32f3",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Description",
-                "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of the Thanatorg's Claws and Fangs is 4.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [{"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "", "typeId": "6966-e542-1f6d-1e32"}]
           },
           {
             "name": "Warlord of the First Circle",
             "id": "e2c7-3bff-d917-4b2b",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Description",
-                "$text": "[Passive - Combat Phase] If a friendly Varanguard unit uses the 'Relentless Killers' ability while it is wholly within 12\" of this unit, that unit does not have STRIKE-LAST as a result of that ability.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [{"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "", "typeId": "6966-e542-1f6d-1e32"}]
           },
           {
             "name": "Roar of Domination",
@@ -124,7 +106,7 @@
             "typeId": "1a11-8f1f-e1da-5177",
             "typeName": "Ability (Activated)",
             "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase - Combat Phase", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Timing", "$text": "Once Per Turn (Army), Any Combat Phase ", "typeId": "301d-8711-7d64-a555"},
               {"name": "Declare", "$text": "Pick an enemy HERO in combat with this unit to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
                 "name": "Effect",
@@ -155,18 +137,9 @@
             "name": "Blood of Molten Varanite",
             "id": "8798-7342-e197-2910",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
-            "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Description",
-                "$text": "[Passive - Combat Phase] Roll a dice each time a damage point inflicted by a combat attack is allocated to this unit. On a 4+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
-            ]
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
+            "characteristics": [{"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "", "typeId": "6966-e542-1f6d-1e32"}]
           }
         ]
       },
@@ -533,17 +506,15 @@
             "name": "Battle Damaged",
             "id": "76e7-d774-b6b0-dbc2",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Blade of Shadows is 6.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -572,17 +543,15 @@
             "name": "Shadow Form",
             "id": "1975-2501-7f09-f766",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Ignore modifiers to save rolls for this unit (positive and negative).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1396,17 +1365,15 @@
             "name": "Impaling Charge",
             "id": "4daf-f3b3-056c-24e7",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] If this unit charged this turn, for the rest of the turn, add 1 to the Rend characteristic of its Cursed Lances.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2168,30 +2135,26 @@
             "name": "Beast",
             "id": "c48f-c0d7-2a0c-559f",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {"name": "Description", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
             "name": "Drawn to Power",
             "id": "c96f-fed6-6360-4c5c",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit is wholly within 12\" of a friendly Daemon Prince, you can re-roll the random characteristic rolls for this unit's Move and Attacks characteristics.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2257,17 +2220,15 @@
             "name": "Bringers of Desolation",
             "id": "a5c3-20fb-82bf-ca15",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to the Attacks characteristic of this unit's Rune-etched Weapons while it is contesting an objective you control.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2741,34 +2702,30 @@
             "name": "The Mounted Skulls of the Fallen",
             "id": "f918-4714-4073-75cc",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] If this unit has a Trophy Rack, its Hellforged Weapons also have Anti-HERO (+1 Rend).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
             "name": "Airborne Horror",
             "id": "0d28-8200-06f6-ce5f",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Movement Phase] If this unit has Wings, it has a Move characteristic of 10\" and has FLY.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2866,17 +2823,15 @@
             "name": "Fuelled By Sorcery",
             "id": "db17-2a39-c7de-c760",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] Each time a spell is successfully cast by a unit within 12\" of this MANIFESTATION, give this MANIFESTATION 1 ruinous energy point, to a maximum of 6.\n\nEach time this MANIFESTATION uses a SHOOT ability, add 1 to the Attacks characteristic of its Darkfire Torrent for each ruinous energy point it has.\n\nIf this MANIFESTATION is removed from play, all of its ruinous energy points are lost.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3050,17 +3005,15 @@
             "name": "Cavalry Warleader",
             "id": "33a4-5dc6-719d-450e",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Charge Phase] You can re-roll charge rolls for friendly DARKOATH CAVALRY units while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3210,17 +3163,15 @@
             "name": "Swift Attackers",
             "id": "aff0-25b4-d4ae-d8e3",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Subtract 1 from hit rolls for shooting attacks that target this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3634,30 +3585,26 @@
             "name": "Beast",
             "id": "4f1a-bb76-909e-7ab3",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {"name": "Description", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
             "name": "Feed on Flesh",
             "id": "687b-0150-1612-adef",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] Each time a model (friendly or enemy) is slain within 12\" of this unit, give this unit a sacrifice point, to a maximum of 6. If there are more than 1 friendly Darkoath Wilderfiend units within 12\" of the slain model, only 1 of them can be given a sacrifice point for that slain model.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3723,17 +3670,15 @@
             "name": "Empowered By Atrocity",
             "id": "748c-faef-6a56-f47b",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] If 2 or more units (friendly or enemy) were destroyed this turn, for the rest of the turn, add 1 to the Attacks characteristic of melee weapons used by friendly SLAVES TO DARKNESS units while they are wholly within 12\" of this MANIFESTATION.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5515,17 +5460,15 @@
             "name": "Battle Damaged",
             "id": "6a0b-052a-49ea-b76f",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Betentacled Maw is 8.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5750,17 +5693,15 @@
             "name": "Myrmidon Rage",
             "id": "7759-9101-c8d4-17af",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] While this unit is damaged, add 2 to the Attacks characteristic of its melee weapons.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6019,30 +5960,26 @@
             "name": "Beast",
             "id": "a29e-8614-1a59-6795",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {"name": "Description", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
             "name": "Crazed Flock",
             "id": "99ae-c6de-d013-b6d1",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] If this unit charged this turn, for the rest of the turn, add 1 to the Attacks characteristic of its melee weapons. This ability also affects Companion weapons.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6869,34 +6806,30 @@
             "name": "Swift As The Wind",
             "id": "4088-e48b-f299-d7cd",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Shooting Phase] Only critical hits score successful hits for shooting attacks that target this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
             "name": "Uncanny Shot",
             "id": "6a89-aa1d-0def-ae37",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Shooting Phase] Add 1 to the Rend characteristic of this unit's Singri's Warbow for attacks that target enemy units that are within 6\" of a friendly Gunnar Brand.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6979,17 +6912,15 @@
             "name": "Battle Damaged",
             "id": "2625-1f84-c766-11c6",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Razor-tipped Claws is 5.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7729,17 +7660,11 @@
             "name": "Broken Nadja",
             "id": "c168-f028-c015-0ddc",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {
-                "name": "Description",
-                "$text": "[Passive - Hero Phase] While this unit's Broken Nadja is on the battlefield, it has WIZARD (1).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Hero Phase] While this unit's Broken Nadja is on the battlefield, it has WIZARD (1).", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
