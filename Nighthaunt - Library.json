@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 7,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "12e2-2df4-f09c-4f77", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -276,7 +276,7 @@
           {"name": "INFANTRY", "id": "4db4-20a2-2cc6-12ff", "hidden": false, "primary": true, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "WARD (5+)", "id": "ce65-87be-8959-4cd1", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
         ],
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 200}],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 190}],
         "profiles": [
           {
             "name": "Bladegheist Revenants",
@@ -353,7 +353,7 @@
                 "value": 1
               }
             ],
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 200}]
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 190}]
           }
         ]
       },
@@ -749,7 +749,7 @@
           {"name": "FLY", "id": "1365-986f-3fd1-39ae", "hidden": false, "primary": false, "targetId": "7769-b10b-89ec-ecbf"},
           {"name": "WARD (5+)", "id": "b694-83f9-e078-faca", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
         ],
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}],
         "profiles": [
           {
             "name": "Dreadblade Harrows",
@@ -858,7 +858,7 @@
                 "value": 1
               }
             ],
-            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 120}]
+            "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 110}]
           }
         ]
       },
@@ -1456,7 +1456,7 @@
           {"name": "HERO", "id": "ce29-b471-9d54-9fc8", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"},
           {"name": "WARD (5+)", "id": "839e-293f-f1ec-31c3", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
         ],
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 140}],
         "profiles": [
           {
             "name": "Knight of Shrouds on Ethereal Steed",
@@ -1565,7 +1565,7 @@
           {"name": "INFANTRY", "id": "e7db-d791-0b6a-ce44", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "WARD (5+)", "id": "756f-10c4-5e09-28c4", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
         ],
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
         "profiles": [
           {
             "name": "Krulghast Cruciator",
@@ -1790,7 +1790,7 @@
             "value": 1
           }
         ],
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 320}],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 300}],
         "profiles": [
           {
             "name": "Lady Olynder, Mortarch of Grief",
@@ -1922,7 +1922,7 @@
           {"name": "INFANTRY", "id": "6ba7-93d4-524a-a71c", "hidden": false, "primary": false, "targetId": "40a9-d1d0-e3b9-509d"},
           {"name": "WARD (5+)", "id": "8ccb-0b33-65f2-e914", "hidden": false, "primary": false, "targetId": "ad97-5bca-5953-2b6c"}
         ],
-        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 160}],
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 150}],
         "profiles": [
           {
             "name": "Lord Executioner",
@@ -2598,7 +2598,7 @@
             "typeId": "1a11-8f1f-e1da-5177",
             "typeName": "Ability (Activated)",
             "characteristics": [
-              {"name": "Timing", "$text": "Once Per Turn (Army), End of Any Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Timing", "$text": "Once Per Turn (Army)", "typeId": "301d-8711-7d64-a555"},
               {
                 "name": "Declare",
                 "$text": "If this unit is contesting an objective, pick a visible enemy unit within 6\" of this unit to be the target.",
