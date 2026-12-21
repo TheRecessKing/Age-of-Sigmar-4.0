@@ -7,7 +7,6 @@
     "type": "gameSystem",
     "categoryEntries": [
       {"name": "Configuration", "id": "1e79-e99a-a7eb-9519", "hidden": false},
-      {"name": "Regiment Leader", "id": "02d8-e80a-f6c3-f41c", "hidden": false},
       {"name": "Regiment Unit", "id": "4c2f-b865-eed3-531c", "hidden": false},
       {"name": "Regimental Option (Sub-Hero)", "id": "4e85-ff7e-a832-726a", "hidden": false},
       {"name": "Battle Traits", "id": "03ea-e40c-7b7e-7d39", "hidden": false},
@@ -298,7 +297,8 @@
                     "type": "max",
                     "value": 1
                   }
-                ]
+                ],
+                "modifiers": [{"field": "name", "type": "set", "value": "HERO"}]
               },
               {
                 "name": "HERO",
