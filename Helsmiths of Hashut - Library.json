@@ -35,8 +35,8 @@
             "characteristics": [
               {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "4", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -46,11 +46,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Anti-CAVALRY (+1 Rend), Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -75,12 +75,14 @@
             "name": "Crush the Unworthy",
             "id": "a05d-5014-2183-d2fc",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Charge Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {"name": "Effect", "$text": "Add 1 to charge rolls for this unit for each daemonic power point it has.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {
+                "name": "Description",
+                "$text": "[Passive - Charge Phase] Add 1 to charge rolls for this unit for each daemonic power point it has.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           },
@@ -146,8 +148,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -157,11 +159,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -186,14 +188,12 @@
             "name": "Stoked Fanaticism",
             "id": "b60c-ebd2-a798-b16d",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Ignore the first damage point allocated to each friendly non-HOBGROT HELSMITHS OF HASHUT unit each phase while it is wholly within 6\" of this unit. Add 6\" to the range of this ability for each daemonic power point this unit has.",
+                "name": "Description",
+                "$text": "[Passive - Defensive reaction] Ignore the first damage point allocated to each friendly non-HOBGROT HELSMITHS OF HASHUT unit each phase while it is wholly within 6\" of this unit. Add 6\" to the range of this ability for each daemonic power point this unit has.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -241,8 +241,8 @@
             "characteristics": [
               {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "4", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -252,11 +252,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Charge (+1 Damage), Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -281,12 +281,14 @@
             "name": "Crush the Unworthy",
             "id": "5448-738b-e080-d86e",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Charge Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {"name": "Effect", "$text": "Add 1 to charge rolls for this unit for each daemonic power point it has.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {
+                "name": "Description",
+                "$text": "[Passive - Charge Phase] Add 1 to charge rolls for this unit for each daemonic power point it has.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           },
@@ -352,8 +354,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -379,11 +381,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -449,8 +451,8 @@
             "characteristics": [
               {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "15", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -476,11 +478,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -491,11 +493,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Charge (+1 Damage), Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -503,14 +505,12 @@
             "name": "Battle Damaged",
             "id": "4f87-98af-56a5-1f92",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Horns and Hooves is 4.",
+                "name": "Description",
+                "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Horns and Hooves is 4.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -520,14 +520,12 @@
             "name": "Unholy Stampede",
             "id": "ad5f-67f1-8333-0091",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "While a friendly HELSMITHS OF HASHUT CAVALRY unit is wholly within 12\" of this unit:\nThat unit can use a RETREAT ability and still use CHARGE abilities later in the turn.\nNo mortal damage is inflicted on that unit by RETREAT abilities.",
+                "name": "Description",
+                "$text": "[Passive - Start of Turn] While a friendly HELSMITHS OF HASHUT CAVALRY unit is wholly within 12\" of this unit:\nThat unit can use a RETREAT ability and still use CHARGE abilities later in the turn.\nNo mortal damage is inflicted on that unit by RETREAT abilities.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -537,14 +535,12 @@
             "name": "Daemonic Resilience",
             "id": "5bb7-fce2-a858-b3a8",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
+                "name": "Description",
+                "$text": "[Passive - Defensive reaction] Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -607,8 +603,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -634,11 +630,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -717,8 +713,8 @@
             "characteristics": [
               {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "2+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "2+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -728,11 +724,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -757,14 +753,12 @@
             "name": "Daemonic Strength",
             "id": "3cc5-995a-3885-72c4",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "For each daemonic power point this unit has:\nAdd 1\" to its Move characteristic.\nAdd 1 to the Attacks characteristic of its weapons.",
+                "name": "Description",
+                "$text": "[Passive - Start of Turn] For each daemonic power point this unit has:\nAdd 1\" to its Move characteristic.\nAdd 1 to the Attacks characteristic of its weapons.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -807,8 +801,8 @@
             "characteristics": [
               {"name": "Move", "$text": "6\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "10", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "2+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "2+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -834,11 +828,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -863,14 +857,12 @@
             "name": "Daemonic Strength",
             "id": "741e-4d7f-fb77-7dcd",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "For each daemonic power point this unit has:\nAdd 1\" to its Move characteristic.\nAdd 1 to the Attacks characteristic of its weapons.",
+                "name": "Description",
+                "$text": "[Passive - Start of Turn] For each daemonic power point this unit has:\nAdd 1\" to its Move characteristic.\nAdd 1 to the Attacks characteristic of its weapons.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -916,8 +908,8 @@
             "characteristics": [
               {"name": "Move", "$text": "5\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "5+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -927,11 +919,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "5+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -1011,8 +1003,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -1022,11 +1014,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -1034,14 +1026,12 @@
             "name": "Sacred Gongs",
             "id": "37cc-2ae1-5119-f287",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "This unit's Gong Carriers are tokens. There is 1 Gong Carrier for every MUSICIAN in this unit. If this unit uses the 'Rally' command, as a reaction, you can remove a Gong Carrier to make an additional rally roll of D6.",
+                "name": "Description",
+                "$text": "[Passive - Hero Phase] This unit's Gong Carriers are tokens. There is 1 Gong Carrier for every MUSICIAN in this unit. If this unit uses the 'Rally' command, as a reaction, you can remove a Gong Carrier to make an additional rally roll of D6.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1051,12 +1041,14 @@
             "name": "Disciplined March",
             "id": "2462-9570-ebf2-86cb",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Movement Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
-              {"name": "Effect", "$text": "When making run rolls for this unit, if you roll a 1-3, you can use a value of 4 instead.", "typeId": "2a8f-2fd7-eec2-1d75"},
+              {
+                "name": "Description",
+                "$text": "[Passive - Movement Phase] When making run rolls for this unit, if you roll a 1-3, you can use a value of 4 instead.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
             ]
           },
@@ -1064,14 +1056,12 @@
             "name": "Daemonic Resilience",
             "id": "5a74-92b3-5f89-1df3",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
+                "name": "Description",
+                "$text": "[Passive - Defensive reaction] Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1140,8 +1130,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -1151,11 +1141,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Anti-CAVALRY (+1 Rend), Anti-charge (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -1163,14 +1153,12 @@
             "name": "Sacred Gongs",
             "id": "ee27-dc06-0873-87b2",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "This unit's Gong Carriers are tokens. There is 1 Gong Carrier for every MUSICIAN in this unit. If this unit uses the 'Rally' command, as a reaction, you can remove a Gong Carrier to make an additional rally roll of D6.",
+                "name": "Description",
+                "$text": "[Passive - Hero Phase] This unit's Gong Carriers are tokens. There is 1 Gong Carrier for every MUSICIAN in this unit. If this unit uses the 'Rally' command, as a reaction, you can remove a Gong Carrier to make an additional rally roll of D6.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1201,14 +1189,12 @@
             "name": "Daemonic Resilience",
             "id": "6f88-adb0-5e9a-ae91",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
+                "name": "Description",
+                "$text": "[Passive - Defensive reaction] Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1275,8 +1261,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -1302,11 +1288,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -1335,14 +1321,12 @@
             "name": "Manglers of Metal",
             "id": "3e21-0b60-b311-d55f",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Add 1 to the Rend characteristic of this unit's ranged weapons for each daemonic power point this unit has.",
+                "name": "Description",
+                "$text": "[Passive - Shooting Phase] Add 1 to the Rend characteristic of this unit's ranged weapons for each daemonic power point this unit has.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1409,8 +1393,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -1436,11 +1420,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "1", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -1469,14 +1453,12 @@
             "name": "Manglers of Metal",
             "id": "4349-e2b8-bb28-3a31",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Add 1 to the Rend characteristic of this unit's ranged weapons for each daemonic power point this unit has.",
+                "name": "Description",
+                "$text": "[Passive - Shooting Phase] Add 1 to the Rend characteristic of this unit's ranged weapons for each daemonic power point this unit has.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1543,8 +1525,8 @@
             "characteristics": [
               {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "4", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -1554,11 +1536,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Anti-CAVALRY (+1 Rend), Charge (+1 Damage)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -1566,14 +1548,12 @@
             "name": "Zealous Acolytes",
             "id": "f286-616b-2cf8-b9b6",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Combat Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Add 1 to the Attacks characteristic of this unit's melee weapons while it is contesting an objective you do not control.\nAdd 10 to this unit's control score while it is contesting an objective you control.",
+                "name": "Description",
+                "$text": "[Passive - Combat Phase] Add 1 to the Attacks characteristic of this unit's melee weapons while it is contesting an objective you do not control.\nAdd 10 to this unit's control score while it is contesting an objective you control.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1583,14 +1563,12 @@
             "name": "Daemonic Resilience",
             "id": "6b25-1933-89e3-04ed",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
+                "name": "Description",
+                "$text": "[Passive - Defensive reaction] Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1664,8 +1642,8 @@
             "characteristics": [
               {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "15", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -1691,11 +1669,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -1706,11 +1684,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Charge (+1 Damage), Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -1718,14 +1696,12 @@
             "name": "Battle Damaged",
             "id": "a15a-4267-6aff-b578",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of its Horns and Hooves is 4.",
+                "name": "Description",
+                "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Horns and Hooves is 4.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1752,14 +1728,12 @@
             "name": "Daemonic Resilience",
             "id": "0032-5016-93e3-90aa",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
+                "name": "Description",
+                "$text": "[Passive - Defensive reaction] Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1826,8 +1800,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "1", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -1837,11 +1811,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Anti-INFANTRY (+1 Rend)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -1849,14 +1823,12 @@
             "name": "Sanctified Gongs",
             "id": "71b6-a3aa-7942-0e2d",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Hero Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "This unit's Gong Carriers are tokens. There is 1 Gong Carrier for every musician in this unit. If this unit uses the 'Rally' command, make 2 additional rally rolls of D6 for each Gong Carrier in this unit, but for each unmodified rally roll of 1, you must remove a Gong Carrier from this unit after the command has been resolved.",
+                "name": "Description",
+                "$text": "[Passive - Hero Phase] This unit's Gong Carriers are tokens. There is 1 Gong Carrier for every musician in this unit. If this unit uses the 'Rally' command, make 2 additional rally rolls of D6 for each Gong Carrier in this unit, but for each unmodified rally roll of 1, you must remove a Gong Carrier from this unit after the command has been resolved.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1887,14 +1859,12 @@
             "name": "Daemonic Resilience",
             "id": "7866-59cf-f210-dc51",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Defensive reaction", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
+                "name": "Description",
+                "$text": "[Passive - Defensive reaction] Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001714",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -1965,8 +1935,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -1976,11 +1946,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -2009,14 +1979,12 @@
             "name": "Triumph or Perish, You Vermin!",
             "id": "64aa-4ac4-cbbc-93c1",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "While this unit has any daemonic power points, friendly non-HOBGROT HELSMITHS OF HASHUT units, excluding War Despots, with 0 daemonic power points count as having 1 daemonic power point while they are wholly within 9\" of and visible to this unit.\n\nAdd 3\" to the range of this ability while this unit has 2 daemonic power points. Add 6\" to the range of this ability instead while this unit has 3 daemonic power points.\n\nDesigner's Note: If a friendly unit with 0 daemonic power points is affected by this ability and subsequently gains 1 or more daemonic power points, this",
+                "name": "Description",
+                "$text": "[Passive - Start of Turn] While this unit has any daemonic power points, friendly non-HOBGROT HELSMITHS OF HASHUT units, excluding War Despots, with 0 daemonic power points count as having 1 daemonic power point while they are wholly within 9\" of and visible to this unit.\n\nAdd 3\" to the range of this ability while this unit has 2 daemonic power points. Add 6\" to the range of this ability instead while this unit has 3 daemonic power points.\n\nDesigner's Note: If a friendly unit with 0 daemonic power points is affected by this ability and subsequently gains 1 or more daemonic power points, this",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -2079,8 +2047,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "2", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "1", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "4+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -2106,11 +2074,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -2121,11 +2089,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "2", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -2133,14 +2101,12 @@
             "name": "Infernal Empowerment",
             "id": "e05f-1de0-317d-600e",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Apply the effect(s) below that correspond with the number of daemonic power points (DPP) this unit has. These effects are cumulative.\n$000001715",
+                "name": "Description",
+                "$text": "[Passive - Start of Turn] Apply the effect(s) below that correspond with the number of daemonic power points (DPP) this unit has. These effects are cumulative.\n$000001715",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -2186,8 +2152,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "8", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -2213,11 +2179,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "3", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "4+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "-", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "1", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -2225,14 +2191,12 @@
             "name": "Calculated Trajectory",
             "id": "666c-975a-a67d-9080",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Shooting Phase", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Add 1 to hit rolls for this unit's shooting attacks that target an enemy unit with 5 or more models that is more than 12\" from this unit.",
+                "name": "Description",
+                "$text": "[Passive - Shooting Phase] Add 1 to hit rolls for this unit's shooting attacks that target an enemy unit with 5 or more models that is more than 12\" from this unit.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -2314,8 +2278,8 @@
             "characteristics": [
               {"name": "Move", "$text": "10\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "16", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "5", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -2341,11 +2305,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "4", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "D3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "-", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -2356,11 +2320,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "6", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "4+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "2+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "2", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "3", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Charge (+1 Damage), Companion, Battle Damaged", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -2368,14 +2332,12 @@
             "name": "Battle Damaged",
             "id": "619d-5bf3-f6e9-d218",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "While this unit has 10 or more damage points, the Attacks characteristic of Ghorrakos's Horns and Hooves is 4.",
+                "name": "Description",
+                "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of Ghorrakos's Horns and Hooves is 4.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -2385,14 +2347,12 @@
             "name": "Peerless Among Daemonsmiths",
             "id": "093d-58dc-8d2f-f5c4",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - Start of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001713",
+                "name": "Description",
+                "$text": "[Passive - Start of Turn] Apply the effect below that corresponds with the number of daemonic power points (DPP) this unit has:\n$000001713",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
@@ -2496,8 +2456,8 @@
             "characteristics": [
               {"name": "Move", "$text": "4\"", "typeId": "c69a-de32-7a66-b8ae"},
               {"name": "Health", "$text": "6", "typeId": "bdbe-417e-2808-c3a6"},
-              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"},
-              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"}
+              {"name": "Control", "$text": "2", "typeId": "1ff7-41ac-1c05-3dee"},
+              {"name": "Save", "$text": "3+", "typeId": "6e78-0031-6187-88a3"}
             ]
           },
           {
@@ -2507,11 +2467,11 @@
             "typeId": "efc5-2391-d26b-1c01",
             "typeName": "Melee Weapon",
             "characteristics": [
-              {"name": "ATK", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
-              {"name": "HIT", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
-              {"name": "WND", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
-              {"name": "RND", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
-              {"name": "DMG", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
+              {"name": "Attacks", "$text": "5", "typeId": "6282-e2cf-c958-8053"},
+              {"name": "Hit", "$text": "3+", "typeId": "6e7c-7a78-e44f-b582"},
+              {"name": "Wound", "$text": "3+", "typeId": "1e47-3c03-fed2-8b66"},
+              {"name": "Rend", "$text": "1", "typeId": "79f4-26a3-384c-c854"},
+              {"name": "Damage", "$text": "2", "typeId": "1a5b-ecbf-21de-90b9"},
               {"name": "Ability", "$text": "Crit (Mortal)", "typeId": "a38b-9f6b-2067-a4bd"}
             ]
           },
@@ -2519,14 +2479,12 @@
             "name": "Black-hearted Conqueror",
             "id": "d5b6-fc1e-8e5d-7b3e",
             "hidden": false,
-            "typeId": "1a11-8f1f-e1da-5177",
-            "typeName": "Ability (Activated)",
+            "typeId": "0f83-b827-0d7c-0997",
+            "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
-              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
               {
-                "name": "Effect",
-                "$text": "Add 3 to the control scores of friendly HELSMITHS OF HASHUT INFANTRY units while they are wholly within 6\" of this unit. Add 6\" to the range of this ability for each daemonic power point this unit has.",
+                "name": "Description",
+                "$text": "[Passive - End of Turn] Add 3 to the control scores of friendly HELSMITHS OF HASHUT INFANTRY units while they are wholly within 6\" of this unit. Add 6\" to the range of this ability for each daemonic power point this unit has.",
                 "typeId": "2a8f-2fd7-eec2-1d75"
               },
               {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
