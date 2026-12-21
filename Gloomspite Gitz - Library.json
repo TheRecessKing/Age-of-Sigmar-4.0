@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "f274-54f1-ec27-05d4", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -123,12 +123,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] When this unit is destroyed, before removing it from play, the players must roll off. The winner picks a point on the battlefield within 3\" of this unit. Inflict D3 mortal damage on each unit (friendly and enemy) within 3\" of that point that has a lower Health characteristic than this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -280,12 +280,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Chitinous Legs is 6.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -295,8 +295,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -306,12 +306,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Shooting Phase] If any attacks made with this unit's Flinger score a hit, after the SHOOT ability has been resolved, roll a dice. On a 2+, halve the Move characteristic of the target unit until the start of your next turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -441,12 +441,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Chitinous Legs is 6.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -456,8 +456,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -756,12 +756,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While this unit includes Uglug, ignore the first damage point allocated to it each phase.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1192,12 +1192,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While an enemy unit is within 6\" of this unit:\nSubtract 1 from hit rolls for that enemy unit's attacks.\nThat enemy unit cannot use the 'All-out Attack' command.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1338,12 +1338,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Shooting Phase] If any damage points are allocated to an enemy unit by attacks made with this unit's Noxious Vomit, that unit is drenched in vomit until the start of your next turn.\n\nWhile a unit is drenched in vomit:\nSubtract 1 from save rolls for that unit.\nIgnore positive modifiers to save rolls for that unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1449,12 +1449,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Friendly GITMOB units that are not Frazzlegit Shamans on War-Wheelas cannot be targeted by shooting attacks while they are wholly within 6\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1632,12 +1632,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] In the first battle round, this unit has WARD (4+). In the second battle round, this unit has WARD (5+). In the third and subsequent battle rounds, this unit has WARD (6+).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1905,12 +1905,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of The Dread Mace is 4 and this unit has a Control characteristic of 10.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1971,12 +1971,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] If this unit would be automatically destroyed, it is not automatically destroyed. Instead, allocate 6 damage points to it (ward rolls cannot be made for those damage points).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2270,12 +2270,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Huge Fang-filled Gobs is 6.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2302,12 +2302,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] If this unit is destroyed, before removing it from play, roll a dice for each enemy unit within this unit's combat range. On a 4+, inflict D3 mortal damage on that unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2429,12 +2429,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] If a friendly MOONCLAN INFANTRY unit wholly within 12\" of this unit uses the 'Rally' command, you can make 3 additional rally rolls of D6. However, friendly MOONCLAN INFANTRY units cannot use RETREAT abilities while they are within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2538,8 +2538,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Combat Phase] This unit has STRIKE-FIRST.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Combat Phase] This unit has STRIKE-FIRST.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -2706,12 +2706,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While friendly GLOOMSPITE GITZ units are wholly within 12\" of this MANIFESTATION they are affected by all four faces of the Bad Moon (Grinnin', Scowlin', Sulkin' and Cacklin').",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2809,12 +2809,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Huge Fang-filled Gobs is 6.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2824,12 +2824,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] If this unit is destroyed, before removing it from play, roll a dice for each enemy unit within this unit's combat range. On a 4+, inflict D3 mortal damage on that unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2956,12 +2956,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] This unit's Bat Squig, Spiteshroom and Stalagsquig are tokens. After setting up this unit on the battlefield for the first time, place its tokens next to it.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2971,12 +2971,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] This unit has WARD (5+) while any of its tokens are on the battlefield.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3486,12 +3486,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to the Rend characteristic of this unit's Wolfgit Weapons while it contests an objective you control that is not contested by any other friendly units.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4065,12 +4065,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Subtract 1 from the Attacks characteristic of weapons used by enemy units while they are in combat with this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4288,8 +4288,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -4360,12 +4360,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {
-                "name": "Description",
-                "$text": "[Passive - Movement Phase] This MANIFESTATION can pass across terrain features as if it had FLY.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Movement Phase] This MANIFESTATION can pass across terrain features as if it had FLY.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -4375,12 +4371,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] This unit has WARD (4+) while it is wholly within 12\" of any friendly ARACHNAROK units.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4462,8 +4458,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -4723,12 +4719,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Charge Phase] Add 2 to charge rolls for friendly GITMOB CAVALRY units while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5103,12 +5099,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - End of Turn] If this unit charged this turn, add 5 to its control score for the rest of the turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5360,8 +5356,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -5463,12 +5459,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] Add 1 to the Attacks characteristic of melee weapons used by other friendly MOONCLAN units while they are wholly within 12\" of this unit.\n\nSubtract 1 from the Attacks characteristic of melee weapons used by enemy units while they are in combat with this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5590,12 +5586,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Each time a model in this unit is slain by a combat attack and that model was in combat with the attacking unit, roll a dice. On a 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5605,8 +5601,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -6061,12 +6057,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, when it uses the 'Malfunctioning Leystone' ability, roll 1 dice instead of 3.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6349,12 +6345,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Chitinous Legs is 6.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6364,8 +6360,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Movement Phase] This unit can pass across terrain features as if it had FLY.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -6375,12 +6371,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] Add 1 to casting rolls for friendly SPIDERFANG WIZARDS while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6494,12 +6490,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While a friendly Snarlboss is within this unit's combat range, both this unit and that Snarlboss have WARD (5+).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6615,8 +6611,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Hero Phase] While this unit's Zarbag is on the battlefield, it has WIZARD (1).", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Hero Phase] While this unit's Zarbag is on the battlefield, it has WIZARD (1).", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {

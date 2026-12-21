@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "3f71-13d5-a2d5-f608", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -61,8 +61,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -311,12 +311,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of Bilespurter's Claws is 3.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -478,12 +478,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] If this unit has 2 models and would be automatically destroyed, it is not automatically destroyed. Instead, 1 model in this unit is slain.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -773,12 +773,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] Each time a friendly MAGGOTKIN OF NURGLE DAEMON unit wholly within 12\" of this terrain feature uses the 'Rally' command, you can make 1 additional rally roll of D6. If that unit is a non-HERO unit, you can make 3 additional rally rolls of D6 instead.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -788,12 +788,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Friendly ROTBRINGERS units have WARD (5+) while they are wholly within 12\" of this terrain feature",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -907,12 +907,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of Gathoblyt's Fanged Maw is 3.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1071,12 +1071,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While a friendly MAGGOTKIN OF NURGLE unit is wholly within 6\" of a POLLUTED terrain feature, each time that unit uses or is the target of an ability that would heal 1 or more damage points, add 1 to the number of damage points healed.\n\nWhile an enemy unit is within 6\" of a POLLUTED terrain feature, each time that unit uses or is the target of an ability that would heal 1 or more damage points, subtract 1 from the number of damage points healed, to a minimum of 0.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1197,12 +1197,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] When using the 'Blessed by the Plaguefather' ability, if you choose to infect an enemy unit, you can pick an enemy unit that is contesting an objective that is seeded with rot.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1304,12 +1304,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Colossal Blight Weapons is 3.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2029,12 +2029,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to wound rolls for combat attacks made by friendly Rotswords units that did not charge this turn while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2171,12 +2171,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of Tripletongue's Claws is 3.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2186,12 +2186,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While any friendly Nurglings units are wholly within 12\" of this unit:\nIgnore the first damage point that would be allocated to that Nurglings unit each phase.\nThat Nurglings unit can ignore the effect of the 'Beast' ability.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2292,8 +2292,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -2445,12 +2445,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of Whippermaw's Claws is 3.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2460,12 +2460,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Each time you make an unmodified save roll of 1 for a combat attack that targets this unit, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2556,12 +2556,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to the Rend characteristic of this unit's melee weapons while it is not within enemy territory.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2670,8 +2670,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Start of Turn] This unit has a coherency range of 2\".", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Start of Turn] This unit has a coherency range of 2\".", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -2681,12 +2681,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Movement Phase] This unit can use CHARGE abilities even if it used a RETREAT ability in the same turn. In addition, no mortal damage is inflicted on this unit by RETREAT abilities.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2779,12 +2779,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Subtract 1 from hit rolls for attacks that target this unit while it is contesting an objective you control.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2875,12 +2875,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] This unit's Mire Kelpies are tokens. There are 6 Mire Kelpies for every 14 models in this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3087,8 +3087,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Start of Turn] This unit has a coherency range of 2\".", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Start of Turn] This unit has a coherency range of 2\".", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -3098,12 +3098,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to the Rend characteristic of this unit's FLYRIDER'S ARSENAL for attacks that target units contesting an objective.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3209,8 +3209,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Start of Turn] This unit has a coherency range of 2\".", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Start of Turn] This unit has a coherency range of 2\".", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -3220,12 +3220,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to the Rend characteristic of this unit's Flyrider's Arsenal for attacks that target units contesting an objective.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3506,12 +3506,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Gnarlrod is 3.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3521,12 +3521,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] Add 1 to casting rolls for friendly MAGGOTKIN OF NURGLE units while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3657,12 +3657,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - End of Turn] When picking an enemy unit to be the target of the 'Infect' effect of the 'Blessed by the Plaguefather' ability, you can pick an enemy unit that had any damage points allocated to it by this unit's shooting attacks this turn to be the target, even if that unit is not within 7\" of any friendly MAGGOTKIN OF NURGLE units. You cannot pick a MANIFESTATION or terrain feature.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4131,12 +4131,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Gnarlrod is 3.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4146,12 +4146,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Subtract 1 from save rolls for enemy units while they are within 6\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4179,8 +4179,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Hero Phase] Add 1 to casting rolls for this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Hero Phase] Add 1 to casting rolls for this unit.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -4737,12 +4737,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of Ghurk's Tentacle is 3.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4774,12 +4774,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - End of Turn] Subtract 5 from the control scores of enemy units while they are in combat with this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4920,12 +4920,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] While this unit's Fecula Flyblown is on the battlefield, it has WIZARD (1).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {

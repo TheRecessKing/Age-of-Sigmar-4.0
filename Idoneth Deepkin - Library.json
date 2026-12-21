@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "0bcf-3040-2e61-4e1b", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -79,12 +79,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to hit rolls for attacks made by friendly IDONETH DEEPKIN MANIFESTATIONS that target an ensnared enemy unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -199,12 +199,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to the Attacks characteristic of this unit's Allopex's Ferocious Bite while it is within 6\" of any damaged enemy units or while it is within 6\" of any enemy units that had any models slain in the same turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -311,8 +311,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Defensive reaction] This unit has WARD (5+) if it charged in the same turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Defensive reaction] This unit has WARD (5+) if it charged in the same turn.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -564,12 +564,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Friendly IDONETH DEEPKIN units have WARD (5+) while they are wholly within 6\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -596,12 +596,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Leviadon's Scythed Fins and Crushing Jaws is 5.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -785,12 +785,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Melee weapons used by friendly NAMARTI units have Crit (2 Hits) while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -908,12 +908,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] While this unit's Cyreni of the Abyss is on the battlefield, it has WIZARD (1).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1021,8 +1021,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Hero Phase] Add 1 to casting rolls for this unit.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Hero Phase] Add 1 to casting rolls for this unit.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -1067,12 +1067,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - End of Turn] Ignore negative modifiers to the control scores of friendly IDONETH DEEPKIN units while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1146,12 +1146,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Movement Phase] This unit can use CHARGE abilities even if it used a RETREAT ability in the same turn. In addition, no mortal damage is inflicted on this unit by RETREAT abilities.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1174,12 +1174,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to wound rolls for combat attacks made by friendly IDONETH DEEPKIN units while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1377,12 +1377,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Add 1 to save rolls for friendly IDONETH DEEPKIN INFANTRY and CAVALRY units while they are wholly within 6\" of this terrain feature.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1392,12 +1392,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Models can pass through this terrain feature but cannot be set up on or end moves on any part of this terrain feature.\n\nEach time an enemy unit ends a move that passed through or across this terrain feature, roll a D3. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1465,12 +1465,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Movement Phase] This unit can use a RUN ability and still use CHARGE abilities later in the turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1563,12 +1563,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] Enemy units cannot use RETREAT abilities while they are in combat with this unit.\n\nFriendly units that use a RETREAT ability while they are wholly within 12\" of this unit can still use SHOOT and/or CHARGE abilities later in the turn.\nNo mortal damage is inflicted on friendly IDONETH DEEPKIN units by RETREAT abilities while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1658,12 +1658,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] When this MANIFESTATION is removed from play, each friendly Abyssal Tendril on the battlefield is automatically removed from play.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1673,12 +1673,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Each time this MANIFESTATION is targeted by the 'Banish Manifestation' ability, if it would be banished, it is not banished. Instead, allocate 6 damage points to it (ward rolls cannot be made for those damage points).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2052,12 +2052,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] Each time an enemy unit is destroyed, give this unit a soul-quota token.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2324,12 +2324,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Shooting Phase] This unit can use SHOOT abilities even if it used a RUN or RETREAT ability in the same turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2716,12 +2716,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Subtract 1 from the Rend characteristic of weapons used for attacks that target this unit and friendly NAMARTI units while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2946,12 +2946,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] This unit has WARD (3+) against mortal damage inflicted by SPELL abilities, PRAYER abilities or abilities used by MANIFESTATIONS.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2961,12 +2961,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to hit rolls for combat attacks made by other friendly AKHELIAN units while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {

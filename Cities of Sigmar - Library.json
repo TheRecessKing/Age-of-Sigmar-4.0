@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "9420-b26c-a641-9ee7", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -158,12 +158,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Shooting Phase] While this unit is under orders, each time a shooting attack made by this unit scores a critical hit, subtract 1\" from the target unit's Move characteristic until the start of your next turn (this effect is cumulative). This ability cannot reduce the target unit's Move characteristic below half its starting value.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -375,12 +375,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] If this unit is under orders and has not charged this turn, ignore the effect of the Charge (+1 Damage) ability for combat attacks made by enemy units that target this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -780,12 +780,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While this unit is within the combat range of a friendly INFANTRY unit that has 5 or more models and there are no enemy units within this unit's combat range, this unit is not visible to enemy units.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1079,12 +1079,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Griffon's Razor Claws and Twin Beaks is 4.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1221,12 +1221,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Shooting Phase] Each time this unit attacks with its Searing Beam of Light, pick a point on the battlefield within range to be the target. If the attack scores a hit, draw a straight line between that point and the closest point on this unit's base. Inflict D3 mortal damage on each visible unit (friendly and enemy) that the line passes across.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1496,12 +1496,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While any friendly CITIES OF SIGMAR AELF INFANTRY HEROES are wholly within this unit's combat range, both this unit and those friendly units have WARD (5+).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1712,12 +1712,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] The first time this unit would be destroyed, before removing it from the battlefield, roll a dice. On a 3+, this unit is not destroyed and any remaining damage points inflicted on it have no effect. Then, Heal (5) this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1815,12 +1815,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Each time a combat attack made by this unit scores a critical hit, you can pick an enemy unit within 6\" of this unit that was not the target of that combat attack. Inflict 1 mortal damage on that enemy unit after the FIGHT ability has been resolved.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -1830,12 +1830,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {
-                "name": "Description",
-                "$text": "[Passive - Hero Phase] While this unit's Pater Filius is on the battlefield, it has PRIEST (1).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Hero Phase] While this unit's Pater Filius is on the battlefield, it has PRIEST (1).", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -1974,12 +1970,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Double the Damage characteristic of this unit's melee weapons for attacks that target the enemy mark.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2098,12 +2094,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points:\nThe Attacks characteristic of its Crushing Iron Feet is 3.\nIt has a Control characteristic of 5.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2130,12 +2126,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] Immediately after resolving this unit's 'Full Power!' ability, you must roll a number of dice equal to the number of heat tokens this unit has. For each 5+, allocate 1 damage point to this unit (ward rolls cannot be made for those damage points), then remove 1 of this unit's heat tokens.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2451,12 +2447,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points:\nThe Attacks characteristic of its Crushing Iron Feet is 3.\nIt has a Control characteristic of 5.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2483,12 +2479,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] Immediately after resolving this unit's 'Full Charge!' ability, you must roll a number of dice equal to the number of heat tokens this unit has. For each 5+, allocate 1 damage point to this unit (ward rolls cannot be made for those damage points), then remove 1 of this unit's heat tokens.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3288,12 +3284,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Black Dragon's Jaws Claws is 4.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3303,12 +3299,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Charge Phase] Add 1 to charge rolls for friendly CITIES OF SIGMAR AELF CAVALRY units while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3529,12 +3525,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] While this unit is in combat with 2 or more enemy units, this unit's Runic Axes have Crit (2 Hits).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3636,12 +3632,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Subtract 1 from the Rend characteristic of weapons used for attacks that target friendly INFANTRY HEROES while those friendly units are within 3\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3651,12 +3647,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Each time you make an unmodified save roll of 1 for a combat attack that targets this unit, inflict 1 mortal damage on the attacking unit after that FIGHT ability has been resolved.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3970,12 +3966,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] While a friendly SIGMARITE PRIEST is wholly within this unit's combat range, add 1 to wound rolls for this unit's combat attacks.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4503,12 +4499,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] This unit cannot use or be picked to be the target of the 'Form Up!' ability.\n\nWhile this unit is within the combat range of a friendly SIGMARITE INFANTRY unit that has 3 or more models and there are no other friendly Whisperblades within that unit's combat range, this unit cannot be picked to be the target of shooting attacks or combat attacks.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4596,12 +4592,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit is under orders:\nThis unit's ranged weapons have Shoot in Combat.\nSubtract 1 from the Rend characteristic of weapons used for attacks that target this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4713,12 +4709,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] If this unit has not charged this turn, add 1 to the Attacks characteristic and Damage characteristic of this unit's melee weapons.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4728,12 +4724,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] While this unit is under orders, the melee weapons of other visible friendly SIGMARITE units, excluding Freeguild Gallants units, have Anti-charge (+1 Rend) while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5075,12 +5071,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Griffon's Razor Claws and Deadly Beak is 4.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5427,8 +5423,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Defensive reaction] While this unit contains 2 models, it has WARD (5+).", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Defensive reaction] While this unit contains 2 models, it has WARD (5+).", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -5873,12 +5869,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While any friendly Warden Kings are wholly within this unit's combat range, both this unit and those friendly Warden Kings have WARD (5+).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6167,12 +6163,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points:\nThe Attacks characteristic of its Crushing Iron Feet is 3.\nIt has a Control characteristic of 5.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6199,12 +6195,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] Immediately after resolving this unit's 'Power to Maximum!' ability, you must roll a number of dice equal to the number of heat tokens this unit has. For each 5+, allocate 1 damage point to this unit (ward rolls cannot be made for those damage points), then remove 1 of this unit's heat tokens.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6400,12 +6396,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] If this unit has not used a MOVE ability this turn and was not set up this turn, attacks that target this unit cannot score critical hits (treat them as regular hits instead).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6868,12 +6864,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While this unit's Thexa is next to an enemy unit, that enemy unit's attacks cannot score critical hits (treat them as regular hits instead).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7088,12 +7084,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points:\nThe Attacks characteristic of its Crushing Iron Feet is 3.\nIt has a Control characteristic of 5.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7158,12 +7154,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] Immediately after resolving this unit's 'Output to Maximum!' ability, you must roll a number of dice equal to the number of heat tokens this unit has. For each 5+, allocate 1 damage point to this unit (ward rolls cannot be made for those damage points), then remove 1 of this unit's heat tokens.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7373,12 +7369,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Shooting Phase] Each time this unit attacks with its Searing Beam of Light, pick a point on the battlefield within range to be the target. If the attack scores a hit, draw a straight line between that point and the closest point on this unit's base. Inflict D3 mortal damage on each visible unit (friendly and enemy) that the line passes across.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7558,12 +7554,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Each time a model in a visible friendly SIGMARITE unit wholly within 12\" of this unit is slain by a combat attack and that model was in combat with the attacking unit, make a number of zealotry rolls of D6 equal to that model's Health characteristic. For each 6+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7653,8 +7649,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Hero Phase] This unit can use the 'Unbind' ability as if it had WIZARD (1).", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Hero Phase] This unit can use the 'Unbind' ability as if it had WIZARD (1).", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -7856,12 +7852,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] If this unit would be destroyed, before removing it from play, this unit can immediately use the 'Sigmar's Blessing' ability below as if it were your hero phase. If it does so:\nThat prayer does not count towards the number of PRAYER abilities this unit can use this phase.\nInstead of making a chanting roll for that prayer, you must use a value of 10 for the roll that cannot be modified.\nThe effect of that prayer applies for the rest of the battle instead of until the start of your next turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -8438,12 +8434,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Black Dragon's Claws is 4.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -8453,12 +8449,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {
-                "name": "Description",
-                "$text": "[Passive - Hero Phase] Add 1 to casting rolls for this unit for each dark sorcery token it has.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Hero Phase] Add 1 to casting rolls for this unit for each dark sorcery token it has.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -8876,12 +8868,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of Infernadine's Leonine Jaws is 2.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -9049,12 +9041,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While a friendly Callis and Toll unit is within this unit's combat range, both this unit and that friendly unit have WARD (5+).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -9476,12 +9468,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] Each time a friendly Jacobus Vyne uses a SPELL or SHOOT ability, you can measure range and visibility from this MANIFESTATION instead of from that friendly unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {

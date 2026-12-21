@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": true,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "catalogueLinks": [{"name": "❖ Lores", "id": "8920-2cf0-bf8c-a65a", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"}],
     "sharedSelectionEntries": [
@@ -89,7 +89,14 @@
             "hidden": false,
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
-            "characteristics": [{"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "", "typeId": "6966-e542-1f6d-1e32"}]
+            "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of the Thanatorg's Claws and Fangs is 4.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
           },
           {
             "name": "Warlord of the First Circle",
@@ -97,7 +104,14 @@
             "hidden": false,
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
-            "characteristics": [{"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "", "typeId": "6966-e542-1f6d-1e32"}]
+            "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "[Passive - Combat Phase] If a friendly Varanguard unit uses the 'Relentless Killers' ability while it is wholly within 12\" of this unit, that unit does not have STRIKE-LAST as a result of that ability.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
           },
           {
             "name": "Roar of Domination",
@@ -139,7 +153,14 @@
             "hidden": false,
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
-            "characteristics": [{"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"}, {"name": "Effect", "$text": "", "typeId": "6966-e542-1f6d-1e32"}]
+            "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {
+                "name": "Effect",
+                "$text": "[Passive - Combat Phase] Roll a dice each time a damage point inflicted by a combat attack is allocated to this unit. On a 4+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
+                "typeId": "6966-e542-1f6d-1e32"
+              }
+            ]
           }
         ]
       },
@@ -242,12 +263,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of Dorghar's Claws and Tails is 4.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -274,12 +295,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Each time this unit uses a FIGHT ability, if the unmodified wound roll for 2 or more attacks made with The Slayer of Kings that target the same HERO is 6, that HERO is automatically destroyed.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -678,8 +699,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -1859,12 +1880,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - End of Turn] Add 2 to the control scores of friendly WARRIORS OF CHAOS units while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2335,12 +2356,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Flailing Fists is 4.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2350,12 +2371,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Friendly WARRIORS OF CHAOS units have WARD (6+) while they are wholly within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -2609,8 +2630,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - Combat Phase] This unit has STRIKE-FIRST if it charged in the same turn.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - Combat Phase] This unit has STRIKE-FIRST if it charged in the same turn.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -3280,12 +3301,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] While this unit is wholly within 12\" of any friendly DARKOATH HEROES, each time a model in this unit is slain by a combat attack and that model was in combat with the attacking unit, roll a dice. On a 5+, inflict 1 mortal damage on the attacking unit after the FIGHT ability has been resolved.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3871,12 +3892,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Add 1 to the Damage characteristic of this unit's melee weapons for attacks that target HEROES or MONSTERS.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3962,12 +3983,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] Subtract 1 from casting rolls and unbinding rolls for enemy WIZARDS while they are within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -3977,8 +3998,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -4596,12 +4617,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] While this unit's Theddra Skull-scryer is on the battlefield, it has WIZARD (1).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4716,12 +4737,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - End of Turn] When this unit uses the 'Power Through' command, inflict an additional D3 mortal damage on the target and add 3\" to the distance this unit can move as part of that ability.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -4949,12 +4970,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Movement Phase] When this unit moves, it can pass through models in enemy INFANTRY units and can pass through the combat ranges of enemy INFANTRY units, but it cannot end a move in combat unless specified in the ability used.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5157,12 +5178,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] While this unit includes an Ogor Breacher, ignore the first damage point that would be allocated to this unit in each phase.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5172,12 +5193,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Add 1 to save rolls for this unit if it has not used a MOVE ability in the same turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5285,12 +5306,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] While this unit's Zarshia Bittersoul is on the battlefield, it has WIZARD (1).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5300,12 +5321,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] This unit has WARD (5+) while it is contesting an objective you control.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -5870,12 +5891,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Defensive reaction] Subtract 1 from hit rolls for shooting attacks that target this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6161,12 +6182,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Shooting Phase] Add 1 to the Damage characteristic of this unit's Flameburst Pots and Infernal Fires for attacks that target WAR MACHINES or INFANTRY units with 10 or more models.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6510,12 +6531,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of The Thanatorg's Claws and Fangs is 4.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -6673,8 +6694,8 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
-              {"name": "Description", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "2a8f-2fd7-eec2-1d75"},
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
+              {"name": "Effect", "$text": "[Passive - End of Turn] This unit has a maximum control score of 1.", "typeId": "6966-e542-1f6d-1e32"}
             ]
           },
           {
@@ -7073,12 +7094,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] While this unit has 10 or more damage points, the Attacks characteristic of its Piston-driven Legs and Daemonic Blade or Claw is 6.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7088,12 +7109,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Charge Phase] This unit can use CHARGE abilities even if it used a RUN ability in the same turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7178,12 +7199,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] The first time each turn that this unit is picked to use a FIGHT ability in the combat phase, if this unit is wholly within 12\" of any friendly SLAVES TO DARKNESS HEROES, add 1 to the Attacks characteristic of this unit's melee weapons for the rest of the turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7278,12 +7299,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Combat Phase] Each time this unit uses a FIGHT ability, if its attacks score 2 or more critical hits against the same enemy unit, that unit has STRIKE-LAST for the rest of the turn.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7542,12 +7563,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Hero Phase] While this unit's Sarrakkar Blackwing is on the battlefield, it has WIZARD (1).",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -7773,12 +7794,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - Start of Turn] Enemy units cannot use the 'Redeploy' or 'Rally' commands while they are within 12\" of this unit.",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           },
           {
@@ -8159,12 +8180,12 @@
             "typeId": "0f83-b827-0d7c-0997",
             "typeName": "Ability (Passive)",
             "characteristics": [
+              {"name": "Keywords", "$text": "-", "typeId": "7d47-42fb-682d-b9a3"},
               {
-                "name": "Description",
+                "name": "Effect",
                 "$text": "[Passive - End of Turn] While there is at least 1 friendly WARRIORS OF CHAOS HERO and 1 other friendly DAEMON HERO or DARKOATH HERO on the battlefield, add 2 to the control scores of friendly SLAVES TO DARKNESS units while they are contesting an objective",
-                "typeId": "2a8f-2fd7-eec2-1d75"
-              },
-              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+                "typeId": "6966-e542-1f6d-1e32"
+              }
             ]
           }
         ]
