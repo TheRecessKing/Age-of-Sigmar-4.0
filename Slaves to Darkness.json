@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 30,
+    "revision": 31,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "0d34-c6fb-4daf-f4a0", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -30,13 +30,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "2d82-d073-93c5-7642",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "2d82-d073-93c5-7642",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -67,11 +89,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "2d82-d073-93c5-7642",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -95,13 +117,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "aa64-2b86-7036-9096",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "aa64-2b86-7036-9096",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -132,11 +176,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "aa64-2b86-7036-9096",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -160,13 +204,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "2614-5f46-22f4-4494",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "2614-5f46-22f4-4494",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -197,11 +263,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "2614-5f46-22f4-4494",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -225,13 +291,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "5ebc-7b80-d558-3833",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "5ebc-7b80-d558-3833",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -262,11 +350,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "5ebc-7b80-d558-3833",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -293,13 +381,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "2e04-d58c-c89c-9a50",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "2e04-d58c-c89c-9a50",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -330,11 +440,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "2e04-d58c-c89c-9a50",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -363,13 +473,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "eada-c67c-5e09-1cd3",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "eada-c67c-5e09-1cd3",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -386,13 +518,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "4e2b-da84-b47d-9274",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "4e2b-da84-b47d-9274",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -409,13 +563,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "4262-62c3-9d9f-fd2a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "4262-62c3-9d9f-fd2a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -432,13 +608,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "0c33-976a-4288-00f5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "0c33-976a-4288-00f5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -469,11 +667,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "0c33-976a-4288-00f5",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -497,13 +695,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "ca84-7f57-964e-7b64",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "ca84-7f57-964e-7b64",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -520,13 +740,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "8052-0342-0f4a-1465",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "8052-0342-0f4a-1465",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -557,11 +799,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "8052-0342-0f4a-1465",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -587,13 +829,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "aec3-8667-4a1e-83df",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "aec3-8667-4a1e-83df",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -624,11 +888,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "aec3-8667-4a1e-83df",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -654,13 +918,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "07f5-5425-3779-d0fe",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "07f5-5425-3779-d0fe",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -691,11 +977,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "07f5-5425-3779-d0fe",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -719,13 +1005,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "98f3-9245-3be9-14ca",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "98f3-9245-3be9-14ca",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -756,11 +1064,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "98f3-9245-3be9-14ca",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -784,13 +1092,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "49bc-6aa6-4ff6-bac2",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "49bc-6aa6-4ff6-bac2",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -821,11 +1151,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "49bc-6aa6-4ff6-bac2",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -852,13 +1182,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "c659-cd0d-6a75-ee59",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "c659-cd0d-6a75-ee59",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -889,11 +1241,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "c659-cd0d-6a75-ee59",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -918,13 +1270,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "923a-7a55-32f7-6bba",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "923a-7a55-32f7-6bba",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -955,11 +1329,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "923a-7a55-32f7-6bba",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -983,13 +1357,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "f0c9-cd10-891a-132f",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "f0c9-cd10-891a-132f",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -1009,13 +1405,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "e25b-06d0-47f1-9281",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "e25b-06d0-47f1-9281",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -1046,11 +1464,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "e25b-06d0-47f1-9281",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -1074,13 +1492,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "eae2-4a2d-5bc4-0d53",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "eae2-4a2d-5bc4-0d53",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -1111,11 +1551,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "eae2-4a2d-5bc4-0d53",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -1141,13 +1581,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "1565-022d-365f-6e5e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "1565-022d-365f-6e5e",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -1178,11 +1640,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "1565-022d-365f-6e5e",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -1213,13 +1675,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "89c9-40d4-0143-2ddd",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "89c9-40d4-0143-2ddd",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -1240,13 +1724,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "3674-1def-1292-463d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "3674-1def-1292-463d",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -1277,11 +1783,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "3674-1def-1292-463d",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
@@ -1313,13 +1819,35 @@
             "field": "category",
             "type": "add",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "9a97-c6c7-ffbb-9f8b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "category",
             "type": "set-primary",
             "value": "9506-9a6e-5c52-bec8",
-            "conditions": [{"childId": "any", "field": "selections", "scope": "self", "shared": true, "type": "atLeast", "value": 1}]
+            "conditions": [
+              {
+                "childId": "9a97-c6c7-ffbb-9f8b",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           },
           {
             "field": "hidden",
@@ -1350,11 +1878,11 @@
                     "value": 1
                   },
                   {
-                    "childId": "any",
+                    "childId": "9a97-c6c7-ffbb-9f8b",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "self",
+                    "scope": "force",
                     "shared": true,
                     "type": "equalTo",
                     "value": 0
