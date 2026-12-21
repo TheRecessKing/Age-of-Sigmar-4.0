@@ -6,7 +6,7 @@
     "gameSystemId": "sys-d02e-06f1-7615-b586",
     "gameSystemRevision": 6,
     "library": false,
-    "revision": 10,
+    "revision": 11,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "❖ Lores", "id": "0d34-c6fb-4daf-f4a0", "importRootEntries": false, "targetId": "e318-c8db-ac91-40fb", "type": "catalogue"},
@@ -62,55 +62,6 @@
         "categoryLinks": [
           {"name": "HERO", "id": "400c-0915-c986-4424", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
           {"name": "Regimental Leader", "id": "df6e-22ba-3297-b6cb", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Abraxia, Spear of the Everchosen",
-        "id": "6971-5a05-e542-410a",
-        "hidden": false,
-        "import": true,
-        "targetId": "2d82-d073-93c5-7642",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "47d4-0037-6998-4ba2", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -123,55 +74,6 @@
         "categoryLinks": [
           {"name": "HERO", "id": "df1a-0e0d-d7ef-4078", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
           {"name": "Regimental Leader", "id": "d95f-1323-9518-9103", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Archaon, the Everchosen",
-        "id": "032b-9c50-b535-4671",
-        "hidden": false,
-        "import": true,
-        "targetId": "aa64-2b86-7036-9096",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "8d83-1579-d2f4-492c", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -184,55 +86,6 @@
         "categoryLinks": [
           {"name": "HERO", "id": "f56d-498a-3ac7-433e", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
           {"name": "Regimental Leader", "id": "e66c-ce43-223d-7ea0", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Athol Khul",
-        "id": "6cf1-8382-a554-4f10",
-        "hidden": false,
-        "import": true,
-        "targetId": "2614-5f46-22f4-4494",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "3a38-e07b-bf53-4177", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -245,55 +98,6 @@
         "categoryLinks": [
           {"name": "HERO", "id": "0138-3350-d5a0-4e47", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
           {"name": "Regimental Leader", "id": "402c-84aa-16d7-5723", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Be'lakor, the Dark Master",
-        "id": "f2b0-27d2-04a2-437a",
-        "hidden": false,
-        "import": true,
-        "targetId": "5ebc-7b80-d558-3833",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "1b4c-7954-801f-4ef2", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -641,60 +445,6 @@
           {"name": "Heroic Traits", "id": "26fb-b2ab-d512-9be1", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "9bf8-a2b2-fe73-caee", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "f530-29d0-577b-c37a", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Centaurion Marshal",
-        "id": "fa3b-4da3-9239-4638",
-        "hidden": false,
-        "import": true,
-        "targetId": "2e04-d58c-c89c-9a50",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "b65e-54d7-4781-41b3", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "26fb-b2ab-d512-9be1", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "9bf8-a2b2-fe73-caee", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "f530-29d0-577b-c37a", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -1262,60 +1012,6 @@
           {"name": "Heroic Traits", "id": "d10b-b509-5607-166d", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "aeca-6594-03f1-7777", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "0be2-684f-8220-fd49", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chaos Lord",
-        "id": "8b07-d50c-ac24-421f",
-        "hidden": false,
-        "import": true,
-        "targetId": "eada-c67c-5e09-1cd3",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "782d-007f-9fcd-4036", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "d10b-b509-5607-166d", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "aeca-6594-03f1-7777", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "0be2-684f-8220-fd49", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -1333,60 +1029,6 @@
           {"name": "Heroic Traits", "id": "ef69-fb14-3442-d07e", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "9cec-d351-9bd6-e785", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "9a45-8e25-22c2-1f04", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chaos Lord on Daemonic Mount",
-        "id": "eae7-d85e-f91f-40ff",
-        "hidden": false,
-        "import": true,
-        "targetId": "4e2b-da84-b47d-9274",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "18fa-adfb-1157-44bd", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "ef69-fb14-3442-d07e", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "9cec-d351-9bd6-e785", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "9a45-8e25-22c2-1f04", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -1404,60 +1046,6 @@
           {"name": "Heroic Traits", "id": "f868-dfe1-547a-9e53", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "9115-500f-4266-b9a6", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "2a10-a652-0007-2e5a", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chaos Lord on Karkadrak",
-        "id": "fc9a-05e6-b0ba-4ad4",
-        "hidden": false,
-        "import": true,
-        "targetId": "4262-62c3-9d9f-fd2a",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "9bb6-78a0-732b-4427", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "f868-dfe1-547a-9e53", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "9115-500f-4266-b9a6", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "2a10-a652-0007-2e5a", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -1475,60 +1063,6 @@
           {"name": "Heroic Traits", "id": "7e84-22f0-fa91-266b", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "b216-52fe-652b-272c", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "bf4f-2c97-af0e-20f7", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chaos Lord on Manticore",
-        "id": "625d-bd3b-25b5-422f",
-        "hidden": false,
-        "import": true,
-        "targetId": "0c33-976a-4288-00f5",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "9873-b1ed-f0f6-4935", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "7e84-22f0-fa91-266b", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "b216-52fe-652b-272c", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "bf4f-2c97-af0e-20f7", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -1546,60 +1080,6 @@
           {"name": "Heroic Traits", "id": "9602-8d9b-c812-b310", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "6a9a-4664-dbb8-b968", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "a723-6362-d24c-3799", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chaos Sorcerer Lord",
-        "id": "e0ff-9a06-a759-4bf8",
-        "hidden": false,
-        "import": true,
-        "targetId": "ca84-7f57-964e-7b64",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "fe7c-5251-4857-4464", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "9602-8d9b-c812-b310", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "6a9a-4664-dbb8-b968", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "a723-6362-d24c-3799", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -1617,60 +1097,6 @@
           {"name": "Heroic Traits", "id": "7d1c-03dd-43d9-ad1c", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "30d3-f2ac-9d58-a854", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "a774-4228-31e2-37fe", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chaos Sorcerer Lord on Manticore",
-        "id": "fda1-b775-80d8-4618",
-        "hidden": false,
-        "import": true,
-        "targetId": "8052-0342-0f4a-1465",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "4a16-950c-007b-4d82", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "7d1c-03dd-43d9-ad1c", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "30d3-f2ac-9d58-a854", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "a774-4228-31e2-37fe", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -1908,60 +1334,6 @@
           {"name": "Heroic Traits", "id": "cade-4fe2-784a-2f6c", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "08bd-3ba0-4d81-e525", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "ec56-1b38-8dad-a3ff", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chaos Warshrine",
-        "id": "42d9-ea11-ecc2-499a",
-        "hidden": false,
-        "import": true,
-        "targetId": "aec3-8667-4a1e-83df",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "11e4-d4cc-8472-4424", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "cade-4fe2-784a-2f6c", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "08bd-3ba0-4d81-e525", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "ec56-1b38-8dad-a3ff", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -2199,60 +1571,6 @@
           {"name": "Heroic Traits", "id": "5315-1ff8-d028-f686", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "fb23-34c9-c677-763d", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "d7eb-bf70-134f-1640", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Daemon Prince",
-        "id": "0986-0b3d-c07c-4c7d",
-        "hidden": false,
-        "import": true,
-        "targetId": "07f5-5425-3779-d0fe",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "79ec-c104-12f6-48f3", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "5315-1ff8-d028-f686", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "fb23-34c9-c677-763d", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "d7eb-bf70-134f-1640", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -2270,60 +1588,6 @@
           {"name": "Heroic Traits", "id": "a6d5-8823-7bb6-1914", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "1f2e-1a13-6ae7-3550", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "afa7-4f64-0333-c5e6", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Darkoath Chieftain",
-        "id": "9029-6d5e-6465-47f2",
-        "hidden": false,
-        "import": true,
-        "targetId": "98f3-9245-3be9-14ca",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "a289-1418-d192-4c9e", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "a6d5-8823-7bb6-1914", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "1f2e-1a13-6ae7-3550", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "afa7-4f64-0333-c5e6", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -2341,60 +1605,6 @@
           {"name": "Heroic Traits", "id": "4710-c474-7c61-965c", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "b2e7-e819-df56-c849", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "8e23-36b9-ce95-f671", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Darkoath Chieftain on Warsteed",
-        "id": "7a16-6b69-8e3d-4ce4",
-        "hidden": false,
-        "import": true,
-        "targetId": "49bc-6aa6-4ff6-bac2",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "20ea-2b1a-f204-4b8e", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "4710-c474-7c61-965c", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "b2e7-e819-df56-c849", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "8e23-36b9-ce95-f671", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -2742,60 +1952,6 @@
           {"name": "Heroic Traits", "id": "0d32-b21d-ef36-ee28", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "b23c-4a5e-0b15-1174", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "d489-2863-d582-1668", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Darkoath Warqueen",
-        "id": "8cfa-1c84-a8a9-4589",
-        "hidden": false,
-        "import": true,
-        "targetId": "c659-cd0d-6a75-ee59",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "c005-ec28-7d43-4675", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "0d32-b21d-ef36-ee28", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "b23c-4a5e-0b15-1174", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "d489-2863-d582-1668", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -2918,55 +2074,6 @@
         "categoryLinks": [
           {"name": "HERO", "id": "08a4-51e3-776d-465f", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
           {"name": "Regimental Leader", "id": "81d2-1a8b-1fa9-7e6e", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Eternus, Blade of the First Prince",
-        "id": "0ba1-0f26-3a62-4c4b",
-        "hidden": false,
-        "import": true,
-        "targetId": "923a-7a55-32f7-6bba",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "8cae-0d5c-d147-4ef6", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -2984,60 +2091,6 @@
           {"name": "Heroic Traits", "id": "4c45-19df-5fa0-5d86", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "07a7-bc75-ea38-9840", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "734a-dd9f-de65-c73c", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Exalted Hero of Chaos",
-        "id": "71dc-2d7a-0088-4175",
-        "hidden": false,
-        "import": true,
-        "targetId": "f0c9-cd10-891a-132f",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "af95-9cc8-b261-4e9d", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "4c45-19df-5fa0-5d86", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "07a7-bc75-ea38-9840", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "734a-dd9f-de65-c73c", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -3385,60 +2438,6 @@
           {"name": "Heroic Traits", "id": "a0fa-8cb7-c312-07d0", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "698c-894d-4a85-508d", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "052d-9d78-cd65-4d39", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Gaunt Summoner",
-        "id": "85d0-6cc2-bbcc-4075",
-        "hidden": false,
-        "import": true,
-        "targetId": "e25b-06d0-47f1-9281",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "e388-d893-13f3-4e64", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "a0fa-8cb7-c312-07d0", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "698c-894d-4a85-508d", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "052d-9d78-cd65-4d39", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -3456,60 +2455,6 @@
           {"name": "Heroic Traits", "id": "b73b-ac67-cb49-49e4", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "8ca4-a3b3-ab85-bcbd", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "981a-431c-f71f-3ab2", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Gaunt Summoner on Disc of Tzeentch",
-        "id": "eb7d-9457-8a6a-41d8",
-        "hidden": false,
-        "import": true,
-        "targetId": "eae2-4a2d-5bc4-0d53",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "a4ca-d24c-fd03-452f", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "b73b-ac67-cb49-49e4", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "8ca4-a3b3-ab85-bcbd", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "981a-431c-f71f-3ab2", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -3742,55 +2687,6 @@
         "categoryLinks": [
           {"name": "HERO", "id": "7c39-f147-a2ff-4266", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
           {"name": "Regimental Leader", "id": "e300-b83e-9206-ba47", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Gunnar Brand",
-        "id": "40c7-9953-da69-4d87",
-        "hidden": false,
-        "import": true,
-        "targetId": "1565-022d-365f-6e5e",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "1300-77c0-1209-4580", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -4477,60 +3373,6 @@
           {"name": "Heroic Traits", "id": "7612-2a49-a296-91c3", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "5aef-400e-3508-0e97", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "cf03-39fe-3fdc-7c22", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Ogroid Myrmidon",
-        "id": "ab66-c3ab-d43c-428a",
-        "hidden": false,
-        "import": true,
-        "targetId": "89c9-40d4-0143-2ddd",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "3419-9112-4d97-4e5b", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "7612-2a49-a296-91c3", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "5aef-400e-3508-0e97", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "cf03-39fe-3fdc-7c22", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -4988,60 +3830,6 @@
           {"name": "Heroic Traits", "id": "0c53-691a-f260-ccbd", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
           {"name": "Artefacts of Power", "id": "fb70-bdfe-cdf3-0f5c", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
           {"name": "Ensorcelled Banners", "id": "7e81-9e7b-b72f-6263", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Scourge of Aqshy Chaos Lord on Karkadrak",
-        "id": "43e7-0279-b159-4854",
-        "hidden": false,
-        "import": true,
-        "targetId": "3674-1def-1292-463d",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "7b0f-deda-454b-4118", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "entryLinks": [
-          {"name": "Heroic Traits", "id": "0c53-691a-f260-ccbd", "hidden": false, "import": true, "targetId": "eded-5179-1153-57a2", "type": "selectionEntryGroup"},
-          {"name": "Artefacts of Power", "id": "fb70-bdfe-cdf3-0f5c", "hidden": false, "import": true, "targetId": "dc6d-46ea-ae28-f957", "type": "selectionEntryGroup"},
-          {"name": "Ensorcelled Banners", "id": "7e81-9e7b-b72f-6263", "hidden": false, "import": true, "targetId": "e25d-cf6d-258e-1b55", "type": "selectionEntryGroup"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -5164,55 +3952,6 @@
         "categoryLinks": [
           {"name": "HERO", "id": "4d58-538b-1791-4073", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
           {"name": "Regimental Leader", "id": "df6d-0278-dcdb-2af4", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Scourge of Ghyran Abraxia, Spear of the Everchosen",
-        "id": "019f-37fc-78fa-4f55",
-        "hidden": false,
-        "import": true,
-        "targetId": "9a97-c6c7-ffbb-9f8b",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "95f3-c110-7fb6-49a6", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
@@ -5335,55 +4074,6 @@
         "categoryLinks": [
           {"name": "HERO", "id": "f082-c293-43f6-4cb4", "hidden": false, "primary": false, "targetId": "a6f9-b31c-f3f8-15be"},
           {"name": "Regimental Leader", "id": "23e2-6a3d-3a75-666c", "hidden": false, "primary": true, "targetId": "9506-9a6e-5c52-bec8"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "equalTo",
-                "value": 0
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Singri Brand",
-        "id": "c502-77f2-2fe9-451b",
-        "hidden": false,
-        "import": true,
-        "targetId": "1a46-f615-ad09-e817",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "HERO", "id": "3462-b00a-0b63-4ec8", "hidden": false, "primary": true, "targetId": "a6f9-b31c-f3f8-15be"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "9506-9a6e-5c52-bec8",
-                "field": "selections",
-                "includeChildForces": false,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "scope": "f497-dfa8-fe5f-2668",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          }
         ]
       },
       {
