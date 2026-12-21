@@ -8106,10 +8106,86 @@
           }
         ],
         "entryLinks": [
-          {"name": "Darkoath Horde", "id": "b443-599e-41d6-7e24", "hidden": false, "import": true, "targetId": "4255-a2ee-75a5-70ef", "type": "selectionEntry"},
-          {"name": "Despoilers", "id": "d8ef-d429-f915-6b0b", "hidden": false, "import": true, "targetId": "fdad-3078-9355-6994", "type": "selectionEntry"},
-          {"name": "Godswrath Warband", "id": "0b69-ef6c-c4b7-d03e", "hidden": false, "import": true, "targetId": "5cbd-c11c-f5ab-6126", "type": "selectionEntry"},
-          {"name": "Legion of Chaos", "id": "ef56-80fc-355f-26f9", "hidden": false, "import": true, "targetId": "a847-84a2-6104-b079", "type": "selectionEntry"}
+          {
+            "name": "Darkoath Horde",
+            "id": "b443-599e-41d6-7e24",
+            "hidden": false,
+            "import": true,
+            "targetId": "4255-a2ee-75a5-70ef",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "43d9-7a5d-ef7b-32d3",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Despoilers",
+            "id": "d8ef-d429-f915-6b0b",
+            "hidden": false,
+            "import": true,
+            "targetId": "fdad-3078-9355-6994",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "a96d-92cc-0370-61d5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Godswrath Warband",
+            "id": "0b69-ef6c-c4b7-d03e",
+            "hidden": false,
+            "import": true,
+            "targetId": "5cbd-c11c-f5ab-6126",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "84a9-09f8-966e-e31f",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Legion of Chaos",
+            "id": "ef56-80fc-355f-26f9",
+            "hidden": false,
+            "import": true,
+            "targetId": "a847-84a2-6104-b079",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "bd0f-b715-fb36-94be",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -8142,20 +8218,146 @@
           }
         ],
         "entryLinks": [
-          {"name": "Twilit Sorceries", "id": "1371-5396-549c-91dc", "hidden": false, "import": true, "targetId": "9a2f-7476-f5b3-6ee4", "type": "selectionEntry"},
-          {"name": "Primal Energy", "id": "26bd-ce3a-6985-2d89", "hidden": false, "import": true, "targetId": "2961-c83f-beed-4132", "type": "selectionEntry"},
-          {"name": "Morbid Conjuration", "id": "7d9d-b5cc-a5be-4fdc", "hidden": false, "import": true, "targetId": "5797-fa57-83c2-f064", "type": "selectionEntry"},
+          {
+            "name": "Twilit Sorceries",
+            "id": "1371-5396-549c-91dc",
+            "hidden": false,
+            "import": true,
+            "targetId": "9a2f-7476-f5b3-6ee4",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "0486-2c21-792d-c141",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Primal Energy",
+            "id": "26bd-ce3a-6985-2d89",
+            "hidden": false,
+            "import": true,
+            "targetId": "2961-c83f-beed-4132",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "04ab-e153-8a01-b8bd",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Morbid Conjuration",
+            "id": "7d9d-b5cc-a5be-4fdc",
+            "hidden": false,
+            "import": true,
+            "targetId": "5797-fa57-83c2-f064",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "495b-acbb-7d3e-ceef",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
           {
             "name": "Manifestations of Malevolence",
             "id": "6643-75c1-d098-05fa",
             "hidden": false,
             "import": true,
             "targetId": "8b4c-bf5c-64f2-1c54",
-            "type": "selectionEntry"
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "27c4-133a-8561-88af",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
           },
-          {"name": "Krondspine Incarnate", "id": "a215-65e4-d898-06e8", "hidden": false, "import": true, "targetId": "97eb-33bd-caad-c7a5", "type": "selectionEntry"},
-          {"name": "Forbidden Power", "id": "1951-c1a0-e195-335e", "hidden": false, "import": true, "targetId": "db18-963e-7e35-a11b", "type": "selectionEntry"},
-          {"name": "Aetherwrought Machineries", "id": "e4d6-4a48-3d14-2c55", "hidden": false, "import": true, "targetId": "4fb4-a281-90c1-96ea", "type": "selectionEntry"}
+          {
+            "name": "Krondspine Incarnate",
+            "id": "a215-65e4-d898-06e8",
+            "hidden": false,
+            "import": true,
+            "targetId": "97eb-33bd-caad-c7a5",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "8ec4-c9d5-e6c3-6cd5",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Forbidden Power",
+            "id": "1951-c1a0-e195-335e",
+            "hidden": false,
+            "import": true,
+            "targetId": "db18-963e-7e35-a11b",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "02ad-094d-1e47-4e9a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Aetherwrought Machineries",
+            "id": "e4d6-4a48-3d14-2c55",
+            "hidden": false,
+            "import": true,
+            "targetId": "4fb4-a281-90c1-96ea",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "3649-88f7-a554-8f9a",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
