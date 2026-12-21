@@ -5593,7 +5593,7 @@
         "categoryLinks": [
           {"name": "CHAOS", "id": "f1f6-9f8d-234a-f316", "hidden": false, "primary": false, "targetId": "64ef-b899-ebd0-c4ee"},
           {"name": "SLAVES TO DARKNESS", "id": "4fbd-77c6-3591-b48c", "hidden": false, "primary": false, "targetId": "a30b-4025-e60e-f53c"},
-          {"name": "FACTION TERRAIN", "id": "8122-1b17-f96a-ca37", "hidden": false, "primary": false, "targetId": "73f1-dd31-f3d3-99f6"}
+          {"name": "Faction Terrain", "id": "8122-1b17-f96a-ca37", "hidden": false, "primary": false, "targetId": "73f1-dd31-f3d3-99f6"}
         ],
         "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
         "profiles": [
@@ -8131,6 +8131,126 @@
               }
             ],
             "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 290}]
+          }
+        ]
+      },
+      {
+        "name": "Darkoath Horde",
+        "id": "4255-a2ee-75a5-70ef",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "RALLY THE TRIBES",
+            "id": "50fa-50be-52dc-d1ef",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), Your Movement Phase - Movement Phase (1 CP)", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "If there is a friendly DARKOATH HERO on the battlefield, pick a friendly non-HERO non-UNIQUE DARKOATH unit that has been destroyed to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Set up a replacement unit with half the number of models from the target unit (rounding up) on the battlefield, wholly within 6\" of a battlefield edge and more th",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Despoilers",
+        "id": "fdad-3078-9355-6994",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "YOU WILL SERVE!",
+            "id": "0376-6aaf-47e2-cdeb",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {
+                "name": "Declare",
+                "$text": "Pick a friendly Daemon Prince to use this ability. Then, pick a visible friendly non-DAEMON non-UNIQUE SLAVES TO DARKNESS unit that does not have an Ensorcelled Banner wholly within 12\" of this unit to be the target.",
+                "typeId": "e0c8-881c-1dbe-1cd6"
+              },
+              {
+                "name": "Effect",
+                "$text": "Remove any Pledge to Chaos keywords the target has. Then, the target gains any Pledge to Chaos keywords this unit has.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Godswrath Warband",
+        "id": "5cbd-c11c-f5ab-6126",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "IRONCLAD ONSLAUGHT",
+            "id": "f3b8-d9c0-ad45-b612",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Once Per Turn (Army), End of Your Turn - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "Pick an objective that is contested by any friendly units to be the target.", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "Place a defiled token next to the target objective. Then, roll a D3 for each enemy unit contesting an objective that has a friendly defiled token. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Legion of Chaos",
+        "id": "a847-84a2-6104-b079",
+        "collective": false,
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "costs": [{"name": "pts", "typeId": "df1c-9cfa-2ada-6b99", "value": 0}],
+        "profiles": [
+          {
+            "name": "UNITED IN DARKNESS",
+            "id": "1330-a956-4a6c-cdd9",
+            "hidden": false,
+            "typeId": "1a11-8f1f-e1da-5177",
+            "typeName": "Ability (Activated)",
+            "characteristics": [
+              {"name": "Timing", "$text": "Passive - End of Turn", "typeId": "301d-8711-7d64-a555"},
+              {"name": "Declare", "$text": "-", "typeId": "e0c8-881c-1dbe-1cd6"},
+              {
+                "name": "Effect",
+                "$text": "While there is at least 1 friendly WARRIORS OF CHAOS HERO and 1 other friendly DAEMON HERO or DARKOATH HERO on the battlefield, add 2 to the control scores of friendly SLAVES TO DARKNESS units while they are contesting an objective",
+                "typeId": "2a8f-2fd7-eec2-1d75"
+              },
+              {"name": "Keywords", "$text": "-", "typeId": "e318-eb66-07a6-2b0c"}
+            ]
           }
         ]
       }
